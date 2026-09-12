@@ -1,272 +1,816 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Hedge Pensions — Secure provident fund management, retirement planning, and pension services for individuals and corporate clients in Ghana." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <title>Hedge Pensions — Securing Your Future</title>
-    <script data-arena-recording="true">(function(){
-"use strict";
-var SK="__arena_rec",RRWEB_CDN="https://cdn.jsdelivr.net/npm/rrweb@2.0.0-alpha.4/dist/rrweb.min.js";
-var MAX_RECORDING_MS=600000,MAX_RRWEB_EVENTS=30000,MAX_INTERACTIONS=5000,MAX_CURSOR_POINTS=10000,recStopped=false;
-var stored=null;try{var raw=sessionStorage.getItem(SK);if(raw)stored=JSON.parse(raw);}catch(ex){}
-var meta=stored?stored.m||null:null,rrwebEvents=stored?stored.r||[]:[],rrwebStarted=false,startTime=stored?stored.st||Date.now():Date.now();
-var interactions=stored?stored.i||[]:[],cursorPath=stored?stored.c||[]:[],lastCursorSample=0,lastScrollSample=0;
-var pageHeight=document.documentElement.scrollHeight;
-var viewport={width:window.innerWidth,height:window.innerHeight};
-function isCapped(){if(recStopped)return true;if(Date.now()-startTime>=MAX_RECORDING_MS){recStopped=true;return true;}return false;}
-function persist(){try{var d=JSON.stringify({r:rrwebEvents,i:interactions,c:cursorPath,m:meta,st:startTime});sessionStorage.setItem(SK,d);}catch(ex){rrwebEvents=rrwebEvents.slice(Math.floor(rrwebEvents.length/2));try{sessionStorage.setItem(SK,JSON.stringify({r:rrwebEvents,i:interactions,c:cursorPath,m:meta,st:startTime}));}catch(ex2){}}}
-setInterval(persist,5000);
-window.addEventListener("resize",function(){viewport={width:window.innerWidth,height:window.innerHeight};pageHeight=document.documentElement.scrollHeight;});
-document.addEventListener("click",function(e){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;var el=e.target;var tag=el.tagName?el.tagName.toLowerCase():"";var text=(el.textContent||"").trim().substring(0,80);var classes=el.className&&typeof el.className==="string"?el.className.substring(0,120):"";interactions.push({type:"click",t:Date.now()-startTime,x:Math.round(e.clientX),y:Math.round(e.clientY),element:{tag:tag,text:text,classes:classes}});},true);
-window.addEventListener("scroll",function(){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;var now=Date.now();if(now-lastScrollSample<200)return;lastScrollSample=now;var scrollY=Math.round(window.scrollY||window.pageYOffset||0);var depthPct=pageHeight>viewport.height?Math.min(100,Math.round(((scrollY+viewport.height)/pageHeight)*100)):100;interactions.push({type:"scroll",t:now-startTime,y:scrollY,depth_pct:depthPct});},{passive:true});
-document.addEventListener("mousemove",function(e){if(isCapped()||cursorPath.length>=MAX_CURSOR_POINTS)return;var now=Date.now();if(now-lastCursorSample<250)return;lastCursorSample=now;cursorPath.push([Math.round(e.clientX),Math.round(e.clientY),now-startTime]);},{passive:true});
-document.addEventListener("keydown",function(e){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;if(e.target&&(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA"))return;interactions.push({type:"keydown",t:Date.now()-startTime,key:e.key});},true);
-function buildAnalytics(){if(!meta)return null;var ph=document.documentElement.scrollHeight;var maxScroll=0,clickElements={},firstClick=null,firstScroll=null,totalDistance=0;for(var i=0;i<interactions.length;i++){var ev=interactions[i];if(ev.type==="scroll"){if(ev.depth_pct>maxScroll)maxScroll=ev.depth_pct;if(!firstScroll)firstScroll=ev.t;}if(ev.type==="click"){if(!firstClick)firstClick=ev.t;var key=ev.element.tag+":"+ev.element.text.substring(0,30);clickElements[key]=true;}}for(var j=1;j<cursorPath.length;j++){var dx=cursorPath[j][0]-cursorPath[j-1][0];var dy=cursorPath[j][1]-cursorPath[j-1][1];totalDistance+=Math.sqrt(dx*dx+dy*dy);}var duration=Date.now()-startTime;var clickHeatmap=[];for(var k=0;k<interactions.length;k++){if(interactions[k].type==="click")clickHeatmap.push([interactions[k].x,interactions[k].y]);}return{generation_id:meta.generationId,tournament_id:meta.tournamentId,started_at:new Date(startTime).toISOString(),ended_at:new Date().toISOString(),duration_ms:duration,viewport:viewport,page_height:ph,interactions:interactions,cursor_path:cursorPath,click_heatmap:clickHeatmap,summary:{total_clicks:clickHeatmap.length,total_scrolls:interactions.filter(function(e){return e.type==="scroll";}).length,max_scroll_depth_pct:maxScroll,unique_elements_clicked:Object.keys(clickElements).length,time_to_first_click_ms:firstClick,time_to_first_scroll_ms:firstScroll,cursor_distance_px:Math.round(totalDistance),active_time_ms:duration}};}
-function loadRrweb(){if(rrwebStarted)return;rrwebStarted=true;var s=document.createElement("script");s.src=RRWEB_CDN;s.onload=function(){var rec=(window.rrweb&&window.rrweb.record)||window.rrwebRecord;if(!rec)return;rec({emit:function(event){if(rrwebEvents.length>=MAX_RRWEB_EVENTS||isCapped())return;rrwebEvents.push(event);}});};s.onerror=function(){};document.head.appendChild(s);}
-window.addEventListener("message",function(e){if(!e.data||typeof e.data.type!=="string")return;if(e.data.type==="arena:init"){if(!meta)startTime=Date.now();meta={generationId:e.data.generationId||e.data.modelId,tournamentId:e.data.tournamentId};persist();loadRrweb();if(e.source)e.source.postMessage({type:"arena:init-ack",generationId:meta.generationId},"*");}if(e.data.type==="arena:flush"){var resp={type:"arena:recording-data",generationId:meta?meta.generationId:null,rrwebEvents:rrwebEvents,analytics:buildAnalytics()};try{sessionStorage.removeItem(SK);}catch(ex){}if(e.source)e.source.postMessage(resp,"*");}});
-loadRrweb();
-})();</script>
-  <script data-arena-views="true">(function(){var isTop=false;try{isTop=window.self===window.top;}catch(e){}if(!isTop)return;window.__ARENA_META={generationId:"glm-5.2",tournamentId:"930bd97b-9325-4f82-8759-d766d11d46be"};var payload={tournamentId:"930bd97b-9325-4f82-8759-d766d11d46be",modelId:"glm-5.2"};try{var r=document.referrer;if(r){var u=new URL(r);payload.referrerDomain=u.hostname;}}catch(e){}try{var vid=null;try{vid=localStorage.getItem('arena_vid');}catch(e){}if(!vid){vid=typeof crypto!=="undefined"&&crypto.randomUUID?crypto.randomUUID():(Date.now().toString(36)+Math.random().toString(36).slice(2)).slice(0,32);try{localStorage.setItem('arena_vid',vid);}catch(e){}}if(vid)payload.viewerId=vid;}catch(e){}try{fetch("https://www.designarena.ai/api/agon/page-views",{"method":"POST","headers":{"Content-Type":"application/json"},"body":JSON.stringify(payload),"keepalive":true});}catch(e){}})();</script>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hedge Pensions Trust | Securing Your Future With Dignified Retirement Planning</title>
+  <meta name="description"
+    content="Premier corporate pension trustee in Ghana managing Tier 2 mandatory occupational schemes, Tier 3 voluntary provident funds, and Pempamsie housing solutions.">
+  <link rel="icon" type="image/png" href="./assets/images/logo.png">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN + Sovereign Trust Configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-primary": "#0F172A", "surface-container-low": "#f6f3f5", "on-error-container": "#93000a", "primary-fixed": "#dae2fd", "brand-navy-midnight": "#090D16", "text-muted": "#94A3B8", "secondary-fixed": "#ffdcc3", "tertiary-fixed-dim": "#bcc7de", "border-subtle": "#E2E8F0", "tertiary-container": "#111c2d", "brand-gold-bright": "#F59E0B", "outline": "#76777d", "primary": "#000000", "surface": "#fcf8fa", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#ffb77d", "surface-bright": "#fcf8fa", "primary-fixed-dim": "#bec6e0", "danger": "#DC2626", "on-tertiary-container": "#79849a", "on-secondary-container": "#663500", "inverse-on-surface": "#f3f0f2", "background": "#fcf8fa", "error-container": "#ffdad6", "inverse-surface": "#303032", "on-primary-fixed-variant": "#3f465c", "surface-dim": "#dcd9db", "on-surface-variant": "#45464d", "secondary": "#904d00", "outline-variant": "#c6c6cd", "tertiary-fixed": "#d8e3fb", "surface-variant": "#e4e2e4", "surface-card": "#FFFFFF", "secondary-container": "#fe932c", "on-primary-fixed": "#131b2e", "surface-tint": "#565e74", "on-background": "#1b1b1d", "on-primary": "#ffffff", "surface-glass": "rgba(255, 255, 255, 0.82)", "surface-container-lowest": "#ffffff", "border-gold": "#FDE68A", "inverse-primary": "#bec6e0", "on-surface": "#1b1b1d", "on-secondary": "#ffffff", "surface-container": "#f0edef", "on-primary-container": "#7c839b", "on-tertiary-fixed": "#111c2d", "text-secondary": "#475569", "on-error": "#ffffff", "surface-container-high": "#eae7e9", "error": "#ba1a1a", "primary-container": "#131b2e", "success": "#059669", "on-tertiary-fixed-variant": "#3c475a", "surface-container-highest": "#e4e2e4", "brand-gold-light": "#FEF3C7", "brand-gold-deep": "#B45309", "on-secondary-fixed": "#2f1500", "surface-canvas": "#F8FAFC", "on-secondary-fixed-variant": "#6e3900", "tertiary": "#000000" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "2rem", "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-sm": ["Plus Jakarta Sans"], "body-xl": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "stat-numeric": ["Plus Jakarta Sans"], "label-caps": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"] }, "fontSize": { "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "stat-numeric": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "800" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };
+  </script>
+
+  <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+
 </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-      <script data-element-picker>/**
- * Agon Element Picker — injected into the preview iframe.
- *
- * Listens for postMessage from the parent to toggle inspect mode.
- * In inspect mode, hovering highlights elements and clicking sends
- * the element's source location (from data-source-loc) back to the parent.
- *
- * Protocol:
- *   Parent -> iframe:  { type: 'inspect:mode', enabled: true/false }
- *   iframe -> Parent:  { type: 'element:selected', file, line, column, tag, text, classes, id }
- */
-(function () {
-  'use strict';
 
-  var inspectEnabled = false;
-  var overlay = null;
-  var label = null;
-  var currentTarget = null;
+<body class="bg-surface-canvas text-text-primary antialiased min-h-screen flex flex-col font-sans">
 
-  function createOverlay() {
-    if (overlay) return;
 
-    overlay = document.createElement('div');
-    overlay.id = '__picker-overlay';
-    overlay.style.cssText = [
-      'position: fixed',
-      'pointer-events: none',
-      'z-index: 2147483647',
-      'border: 2px solid #3b82f6',
-      'background: rgba(59, 130, 246, 0.08)',
-      'transition: all 0.05s ease-out',
-      'display: none',
-      'box-sizing: border-box',
-    ].join(';');
 
-    label = document.createElement('div');
-    label.id = '__picker-label';
-    label.style.cssText = [
-      'position: fixed',
-      'pointer-events: none',
-      'z-index: 2147483647',
-      'background: #1e40af',
-      'color: #fff',
-      'font: 11px/1.4 monospace',
-      'padding: 2px 6px',
-      'border-radius: 3px',
-      'white-space: nowrap',
-      'display: none',
-      'max-width: 400px',
-      'overflow: hidden',
-      'text-overflow: ellipsis',
-    ].join(';');
 
-    document.body.appendChild(overlay);
-    document.body.appendChild(label);
-  }
+  <!-- Sticky Glass Navigation Header -->
+  <header class="header-wrapper">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-identity" aria-label="Hedge Pensions Trust Homepage">
+        <img src="./assets/images/logo.png" alt="Hedge Pensions Trust Logo" class="brand-logo-img">
+        <div class="brand-text-lockup">
+          <span class="brand-name">HEDGE PENSIONS TRUST</span>
+          <span class="brand-tagline">Sovereign Trust &amp; Stewardship</span>
+        </div>
+      </a>
 
-  function removeOverlay() {
-    if (overlay) { overlay.remove(); overlay = null; }
-    if (label) { label.remove(); label = null; }
-  }
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+          <li><a href="./schemes.html" class="nav-link">Schemes & Services</a></li>
+          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li><a href="./contact.html" class="nav-link">Regional Branches</a></li>
 
-  function findSourceAttr(el) {
-    while (el && el !== document.body && el !== document.documentElement) {
-      var src = el.getAttribute('data-source-loc');
-      if (src) return { element: el, source: src };
-      el = el.parentElement;
-    }
-    return null;
-  }
+        </ul>
+      </nav>
 
-  function parseSource(sourceStr) {
-    // Format: "relative/path.tsx:line:col"
-    var parts = sourceStr.split(':');
-    if (parts.length < 3) return { file: sourceStr, line: 0, column: 0 };
-    var col = parseInt(parts.pop(), 10);
-    var line = parseInt(parts.pop(), 10);
-    var file = parts.join(':'); // rejoin in case path has colons (unlikely but safe)
-    return { file: file, line: line, column: col };
-  }
+      <div class="header-actions">
+        <a href="./portal.html" class="btn-portal js-open-portal-modal">
+          <span class="material-symbols-outlined" style="font-size: 18px;">lock</span>
+          <span>Portal Login</span>
+        </a>
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open Navigation Drawer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-  function highlightElement(el) {
-    if (!overlay || !el) return;
+  <!-- Mobile Drawer -->
+  <div id="drawerOverlay" class="mobile-drawer-overlay"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Drawer Navigation">
+    <div class="drawer-header">
+      <div class="brand-identity">
+        <img src="./assets/images/logo.png" alt="Hedge Pensions Trust" style="height: 36px;">
+        <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
+      </div>
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close Drawer">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="./index.html" class="drawer-nav-link active" aria-current="page"><span>Home</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+      <a href="./schemes.html" class="drawer-nav-link"><span>Schemes & Services</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
 
-    var rect = el.getBoundingClientRect();
-    overlay.style.top = rect.top + 'px';
-    overlay.style.left = rect.left + 'px';
-    overlay.style.width = rect.width + 'px';
-    overlay.style.height = rect.height + 'px';
-    overlay.style.display = 'block';
+      <a href="./portal.html" class="drawer-nav-link" style="color: var(--color-amber-primary); font-weight: 700;">
+        <span class="material-symbols-outlined">login</span>
+        <span>Member &amp; Employer Portal</span>
+      </a>
+      <div
+        style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+        <p><strong>Direct Helpline:</strong> +233 302 666 581</p>
+        <p style="margin-top: 0.35rem;"><strong>Ministries Enclave:</strong> Accra, Ghana</p>
+      </div>
+    </div>
+  </aside>
 
-    var tag = el.tagName.toLowerCase();
-    var src = el.getAttribute('data-source-loc');
-    var labelText = '<' + tag + '>';
-    if (src) {
-      var parsed = parseSource(src);
-      labelText += '  ' + parsed.file + ':' + parsed.line;
-    }
-    label.textContent = labelText;
+  <main class="flex-grow">
+    <div class="flex flex-col w-full">
+      <!-- Top Ambient Halo & Hero Section -->
+      <section class="relative w-full overflow-hidden bg-surface-container-lowest">
+        <!-- Subtle architectural background gradient -->
+        <div
+          class="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_80%_60%_at_50%_-20%,rgba(245,158,11,0.12),rgba(255,255,255,0))]">
+        </div>
+        <div class="max-w-[1320px] mx-auto px-6 lg:px-12 pt-8 pb-20 lg:pt-14 lg:pb-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+            <!-- Left Column: Copy, Badges & CTA -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-6">
 
-    // Position label above the element, or below if too close to top
-    var labelTop = rect.top - 22;
-    if (labelTop < 4) labelTop = rect.bottom + 4;
-    label.style.top = labelTop + 'px';
-    label.style.left = Math.max(4, rect.left) + 'px';
-    label.style.display = 'block';
-  }
+              <!-- Master Headline -->
+              <h1
+                class="font-display-hero text-headline-xl sm:text-display-hero text-text-primary tracking-tight font-extrabold max-w-2xl">
+                Securing Your Future With Dignified Retirement Planning.
+              </h1>
+              <!-- Body Description -->
+              <p class="font-body-xl text-body-xl text-text-secondary max-w-xl">
+                Premier corporate pension trustee managing Tier 2 mandatory occupational schemes, Tier 3 voluntary
+                provident funds, and tailored mortgage equity solutions for Ghana's civil servants and workforce.
+              </p>
+              <!-- Primary Actions Hub -->
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-deep text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+                  href="./index.html#growth-estimator">
+                  <span class="material-symbols-outlined text-[20px]">support_agent</span>
+                  <span>Talk to a Pension Advisor</span>
+                </a>
+                <a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-low text-text-primary font-label-lg text-label-lg hover:bg-surface-container transition-all"
+                  href="./schemes.html">
+                  <span>Explore Schemes &amp; Tiers</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+                <a class="inline-flex items-center gap-1.5 text-text-secondary hover:text-text-primary font-label-md text-label-md py-2 px-1 transition-colors"
+                  href="./downloads.html">
+                  <span class="material-symbols-outlined text-[18px] text-brand-gold-deep">download</span>
+                  <span>Download Member Forms</span>
+                </a>
+              </div>
 
-  function hideOverlay() {
-    if (overlay) overlay.style.display = 'none';
-    if (label) label.style.display = 'none';
-    currentTarget = null;
-  }
+            </div>
+            <!-- Right Column: Visual Anchor with authentic Photography & Overlaid Stat Panels -->
+            <div class="lg:col-span-5 relative flex justify-center">
+              <!-- Ambient Glow Circle -->
+              <div
+                class="absolute -top-6 -right-6 w-72 h-72 rounded-full bg-brand-gold-bright/10 blur-3xl pointer-events-none">
+              </div>
+              <!-- Main Framed Photographic Masterpiece -->
+              <div class="relative w-full rounded-2xl overflow-hidden shadow-2xl bg-surface-card aspect-[4/5] max-w-md">
+                <img class="w-full h-full object-cover"
+                  data-alt="An authentic, high-quality photograph of a joyful Ghanaian senior couple laughing together happily in the sun-dappled lush green garden of their private suburban home. They are dressed in elegant traditional Ghanaian attire with rich warm gold and indigo motifs, relaxing on natural wooden veranda chairs with porcelain tea cups on a small table. Soft morning sunlight filters through tropical foliage, conveying financial security, lasting dignity, and effortless retirement peace."
+                  src="./assets/images/hero-couple.png" />
+                <!-- Gradient Overlay for Legibility -->
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-brand-navy-midnight/80 via-brand-navy-midnight/20 to-transparent">
+                </div>
 
-  function onMouseOver(e) {
-    if (!inspectEnabled) return;
-    var target = e.target;
 
-    // Skip our own overlay elements
-    if (target === overlay || target === label) return;
-    if (target.id === '__picker-overlay' || target.id === '__picker-label') return;
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Quick Member & Employer Access Hub (Fast Services Strip) -->
+      <section class="w-full bg-surface-canvas py-10 relative -mt-6 z-20">
+        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Card 1: Member Portal -->
+            <a class="group p-6 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between hover:-translate-y-1"
+              href="#">
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-12 h-12 rounded-lg bg-brand-gold-light text-brand-gold-deep flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[26px]">account_circle</span>
+                </div>
+                <span
+                  class="material-symbols-outlined text-text-muted group-hover:text-brand-gold-deep group-hover:translate-x-1 transition-all text-[20px]">north_east</span>
+              </div>
+              <div class="mt-5 flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Member Portal</h3>
+                <p class="font-body-sm text-body-sm text-text-secondary">Instant balance lookup, statement downloads,
+                  and bio-data updates.</p>
+              </div>
+              <span class="mt-4 font-label-caps text-label-caps text-brand-gold-deep uppercase">Access Portal →</span>
+            </a>
+            <!-- Card 2: Employer Portal -->
+            <a class="group p-6 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between hover:-translate-y-1"
+              href="#">
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container-high text-primary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[26px]">corporate_fare</span>
+                </div>
+                <span
+                  class="material-symbols-outlined text-text-muted group-hover:text-text-primary group-hover:translate-x-1 transition-all text-[20px]">north_east</span>
+              </div>
+              <div class="mt-5 flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Employer Portal</h3>
+                <p class="font-body-sm text-body-sm text-text-secondary">Remit mandatory Tier 2 schedules smoothly with
+                  automated reconciliation.</p>
+              </div>
+              <span class="mt-4 font-label-caps text-label-caps text-text-primary uppercase">Employer Access →</span>
+            </a>
+            <!-- Card 3: Download Kits -->
+            <a class="group p-6 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between hover:-translate-y-1"
+              href="./downloads.html">
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container text-text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[26px]">folder_zip</span>
+                </div>
+                <span
+                  class="material-symbols-outlined text-text-muted group-hover:text-brand-gold-deep group-hover:translate-x-1 transition-all text-[20px]">arrow_downward</span>
+              </div>
+              <div class="mt-5 flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Tier 2 &amp; 3 Forms</h3>
+                <p class="font-body-sm text-body-sm text-text-secondary">Official printable member enrollment kits,
+                  beneficiary forms, and transfer packs.</p>
+              </div>
+              <span class="mt-4 font-label-caps text-label-caps text-brand-gold-deep uppercase">Download PDFs →</span>
+            </a>
+            <!-- Card 4: Claim & Benefit Processing -->
+            <a class="group p-6 rounded-xl bg-primary-container text-on-primary shadow-sm hover:shadow-md transition-all flex flex-col justify-between hover:-translate-y-1"
+              href="#inquiry-section">
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-12 h-12 rounded-lg bg-on-primary-container/20 text-brand-gold-bright flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[26px]">payments</span>
+                </div>
+                <span
+                  class="material-symbols-outlined text-on-primary-container group-hover:text-on-primary group-hover:translate-x-1 transition-all text-[20px]">check_circle</span>
+              </div>
+              <div class="mt-5 flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-on-primary font-bold">Benefit Claims</h3>
+                <p class="font-body-sm text-body-sm text-on-primary-container">Fast-track lump sum disbursement, medical
+                  grounds, or survivor benefits.</p>
+              </div>
+              <span class="mt-4 font-label-caps text-label-caps text-brand-gold-bright uppercase">Track &amp; File Claim
+                →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- Key Trust Metrics Band -->
+      <section class="w-full bg-brand-navy-midnight text-on-primary py-12 relative">
+        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-y-0 text-center md:text-left">
+            <div class="flex flex-col gap-1.5 items-center md:items-start">
+              <span class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Active Trust
+                Base</span>
+              <span
+                class="font-stat-numeric text-stat-numeric text-on-primary font-extrabold tracking-tight">6,000+</span>
+              <span class="font-body-sm text-body-sm text-text-muted">Civil servants and local government
+                contributors</span>
+            </div>
+            <div class="flex flex-col gap-1.5 items-center md:items-start">
+              <span class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Lump-Sum
+                Delivery</span>
+              <span
+                class="font-stat-numeric text-stat-numeric text-on-primary font-extrabold tracking-tight">100%</span>
+              <span class="font-body-sm text-body-sm text-text-muted">Prompt statutory retirement
+                disbursements</span>
+            </div>
+            <div class="flex flex-col gap-1.5 items-center md:items-start">
+              <span class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Regional
+                Presence</span>
+              <span class="font-stat-numeric text-stat-numeric text-on-primary font-extrabold tracking-tight">10</span>
+              <span class="font-body-sm text-body-sm text-text-muted">Administrative Regions with desk
+                secretariats</span>
+            </div>
+            <div class="flex flex-col gap-1.5 items-center md:items-start">
+              <span class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Direct
+                Advisory</span>
+              <span
+                class="font-stat-numeric text-stat-numeric text-on-primary font-extrabold tracking-tight">24/7</span>
+              <span class="font-body-sm text-body-sm text-text-muted">Dedicated member &amp; pensioner concierge
+                team</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Core Schemes & Services (Consolidated Bento Cards) -->
+      <section class="w-full bg-surface-canvas py-20 lg:py-28" id="schemes-section">
+        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+          <!-- Section Heading -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider">Pensions
+                Regulated Under Act 766</span>
+              <h2
+                class="font-headline-lg text-headline-lg md:text-headline-xl text-text-primary font-bold tracking-tight">
+                Institutional Rigor. Personalized Dignity.
+              </h2>
+              <p class="font-body-lg text-body-lg text-text-secondary">
+                Every pension scheme managed by Hedge Pensions Trust conforms directly to statutory custodian safety,
+                professional fund management, and guaranteed tax-exempt retirement capital preservation.
+              </p>
+            </div>
 
-    var found = findSourceAttr(target);
-    if (found) {
-      currentTarget = found.element;
-      highlightElement(found.element);
-    } else {
-      currentTarget = target;
-      highlightElement(target);
-    }
-  }
+          </div>
+          <!-- Bento Grid Schemes -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Scheme Card 1: Tier 2 Mandatory Scheme -->
+            <div
+              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps uppercase">Mandatory
+                    Tier 2</span>
+                  <span class="material-symbols-outlined text-text-muted text-[24px]">verified_user</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Occupational Pension Scheme
+                </h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  The primary 5% basic salary mandatory contribution managed under strict guidelines. Ensures a fully funded, segregated lump-sum cash payoff upon mandatory or early retirement.
+                </p>
+                <ul class="flex flex-col gap-2.5 pt-3 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>100% Tax-Exempt Lump Sum Capital</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Segregated Institutional Bank Custody</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Portability across public &amp; private sectors</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-8">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep group-hover:text-secondary font-semibold"
+                  href="./downloads.html">
+                  <span>Download Form HPT-E2</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Scheme Card 2: Tier 3 Voluntary Scheme -->
+            <div
+              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Voluntary
+                    Tier 3</span>
+                  <span class="material-symbols-outlined text-text-muted text-[24px]">trending_up</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Voluntary Provident Fund &amp;
+                  Personal Pensions</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Empower your retirement with supplementary contributions up to an additional 16.5% of monthly salary
+                  enjoying full statutory income tax relief and compounding returns.
+                </p>
+                <ul class="flex flex-col gap-2.5 pt-3 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Up to 16.5% Direct Salary Tax Deduction</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Partial withdrawal liquidity after lock-in</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>High-yield sovereign fixed-income portfolio</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-8">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-text-primary group-hover:text-brand-gold-deep font-semibold"
+                  href="./downloads.html">
+                  <span>View Tier 3 Voluntary Guidelines</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Scheme Card 3: Pempamsie Housing Scheme (Special Feature Bento Card) -->
+            <div
+              class="p-8 rounded-2xl bg-surface-container-low shadow-sm hover:shadow-md transition-all flex flex-col justify-between group relative overflow-hidden">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="px-3 py-1 rounded-full bg-brand-gold-deep text-on-primary font-label-caps text-label-caps uppercase">Proprietary
+                    Solution</span>
+                  <span class="material-symbols-outlined text-brand-gold-deep text-[24px]">real_estate_agent</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Pempamsie Housing Scheme</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Turn your pension savings into real property today. Under Act 766, members can assign accumulated
+                  Tier 2 and Tier 3 funds as direct mortgage collateral for residential property acquisition or primary
+                  home construction.
+                </p>
+                <!-- Inset Image Box representing completed home -->
+                <div class="relative w-full h-36 rounded-xl overflow-hidden shadow-sm mt-1">
+                  <img class="w-full h-full object-cover"
+                    data-alt="Modern Ghanaian residential property exterior with landscaped garden and paved driveway under bright natural sunlight. A newly built bungalow residence for retired civil servants in Accra, Ghana, showcasing the realized benefits of the Pempamsie Housing Scheme with serene tropical architecture."
+                    src="./assets/images/housing-pempamsie.jpg" />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-text-primary/70 via-transparent to-transparent flex items-end p-3">
+                    <span class="font-label-caps text-label-caps text-on-primary">Collateral Assignment Permitted by
+                      Law</span>
+                  </div>
+                </div>
+                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">cottage</span>
+                    <span>Zero pre-liquidation penalties on retirement nest egg</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-6">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-bold"
+                  href="./downloads.html">
+                  <span>Apply for Mortgage Collateral Certification</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Interactive Retirement Growth Estimator -->
+      <section class="w-full bg-surface-container-lowest py-20" id="growth-estimator">
+        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+          <div class="p-8 lg:p-12 rounded-3xl bg-surface-card shadow-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+              <!-- Simulator Form Controls -->
+              <div class="lg:col-span-6 flex flex-col gap-6">
+                <div class="flex flex-col gap-2">
+                  <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">Retirement Nest Egg
+                    Estimator</h2>
+                  <p class="font-body-md text-body-md text-text-secondary">
+                    Calculate how your Tier 2 statutory balance and optional Tier 3 voluntary contributions multiply
+                    over your civil service career.
+                  </p>
+                </div>
+                <!-- Slider 1: Monthly Basic Salary -->
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <label class="font-label-md text-label-md text-text-primary font-semibold"
+                      for="salary-slider">Monthly Basic Salary (GH₵)</label>
+                    <span class="font-headline-sm text-headline-sm text-brand-gold-deep font-bold" id="salary-val">GH₵
+                      6,500</span>
+                  </div>
+                  <input
+                    class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-brand-gold-deep"
+                    id="salary-slider" max="25000" min="1000" step="250" type="range" value="6500" />
+                  <div class="flex justify-between text-xs text-text-muted">
+                    <span>GH₵ 1,000</span>
+                    <span>GH₵ 25,000+</span>
+                  </div>
+                </div>
+                <!-- Slider 2: Years to Retirement -->
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="years-slider">Years
+                      Until Retirement</label>
+                    <span class="font-headline-sm text-headline-sm text-brand-gold-deep font-bold" id="years-val">18
+                      Years</span>
+                  </div>
+                  <input
+                    class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-brand-gold-deep"
+                    id="years-slider" max="35" min="3" step="1" type="range" value="18" />
+                  <div class="flex justify-between text-xs text-text-muted">
+                    <span>3 Years</span>
+                    <span>35 Years</span>
+                  </div>
+                </div>
+                <!-- Slider 3: Tier 3 Voluntary % -->
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <label class="font-label-md text-label-md text-text-primary font-semibold"
+                      for="tier3-slider">Voluntary Tier 3 Contribution</label>
+                    <span class="font-headline-sm text-headline-sm text-brand-gold-deep font-bold"
+                      id="tier3-val">5.0%</span>
+                  </div>
+                  <input
+                    class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-brand-gold-deep"
+                    id="tier3-slider" max="16.5" min="0" step="0.5" type="range" value="5.0" />
+                  <div class="flex justify-between text-xs text-text-muted">
+                    <span>0% (Tier 2 only)</span>
+                    <span>16.5% (Max Tax Shield)</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Dynamic Results Box -->
+              <div
+                class="lg:col-span-6 p-8 lg:p-10 rounded-2xl bg-primary-container text-on-primary flex flex-col justify-between gap-8 shadow-inner">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Projected
+                    Lump Sum Payout</span>
+                  <span class="material-symbols-outlined text-brand-gold-bright text-[22px]">savings</span>
+                </div>
+                <div class="flex flex-col gap-2">
+                  <span class="text-xs text-on-primary-container">Estimated Tax-Free Cash at Age 60</span>
+                  <span
+                    class="font-stat-numeric text-[36px] sm:text-[44px] leading-tight font-extrabold text-on-primary tracking-tight"
+                    id="projected-lump">GH₵ 418,290</span>
+                  <span class="text-xs text-on-primary-container">Assuming 12.5% conservative historical compounding
+                    yield</span>
+                </div>
+                <!-- Mini Breakdown Grid -->
+                <div class="grid grid-cols-2 gap-4 pt-4">
+                  <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col">
+                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Tier 2
+                      Occupational</span>
+                    <span class="text-lg font-bold text-on-primary" id="t2-portion">GH₵ 209,145</span>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col">
+                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Tier 3 Voluntary
+                      Fund</span>
+                    <span class="text-lg font-bold text-brand-gold-bright" id="t3-portion">GH₵ 209,145</span>
+                  </div>
+                </div>
+                <!-- Action Prompt -->
+                <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+                  <a class="w-full sm:w-auto text-center px-6 py-3 rounded-lg bg-brand-gold-deep text-on-primary font-label-md text-label-md hover:bg-secondary transition-colors font-bold shadow-sm"
+                    href="#inquiry-section">
+                    Lock in This Plan Today
+                  </a>
+                  <span class="text-xs text-on-primary-container">Certified by HPT Actuarial Office</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Institutional Heritage & The 3 Pillars of Confidentiality -->
+      <section class="w-full bg-surface-canvas py-20">
+        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left: Story & Heritage -->
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold tracking-tight">
+                The 3 Pillars of Member Confidentiality
+              </h2>
+              <p class="font-body-md text-body-md text-text-secondary">
+                Hedge Pensions Trust was chartered with an absolute covenant: to protect civil servants and public
+                sector personnel against unauthorized intrusion or payroll leakage.
+              </p>
 
-  function onMouseOut(e) {
-    if (!inspectEnabled) return;
-    var related = e.relatedTarget;
-    if (related === overlay || related === label) return;
-    if (!e.relatedTarget || e.relatedTarget === document) {
-      hideOverlay();
-    }
-  }
+            </div>
+            <!-- Right: 3 Pillar Cards -->
+            <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-6">
+              <!-- Pillar 1 -->
+              <div class="p-6 rounded-xl bg-surface-card shadow-sm flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-brand-gold-deep font-extrabold text-lg">
+                  01
+                </div>
+                <h4 class="font-headline-sm text-base text-text-primary font-bold">Remuneration Disclosures</h4>
+                <p class="font-body-sm text-body-sm text-text-secondary">
+                  Strict end-to-end encryption of basic wage tiers and automated Controller and Accountant-General
+                  (CAGD) payroll schedules. Zero unauthorized external access.
+                </p>
+              </div>
+              <!-- Pillar 2 -->
+              <div class="p-6 rounded-xl bg-surface-card shadow-sm flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-brand-gold-deep font-extrabold text-lg">
+                  02
+                </div>
+                <h4 class="font-headline-sm text-base text-text-primary font-bold">Contributor Records</h4>
+                <p class="font-body-sm text-body-sm text-text-secondary">
+                  Tamper-proof historical employment tracking, SSNIT verification numbers, and ministry transfer
+                  histories kept intact across all public career moves.
+                </p>
+              </div>
+              <!-- Pillar 3 -->
+              <div class="p-6 rounded-xl bg-surface-card shadow-sm flex flex-col gap-3">
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-brand-gold-deep font-extrabold text-lg">
+                  03
+                </div>
+                <h4 class="font-headline-sm text-base text-text-primary font-bold">Beneficiary Schedules</h4>
+                <p class="font-body-sm text-body-sm text-text-secondary">
+                  Sealed vault custody for your designated next-of-kin declarations to safeguard dependents and entirely
+                  prevent estate disputes upon unforeseen events.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-  function onClick(e) {
-    if (!inspectEnabled) return;
 
-    e.preventDefault();
-    e.stopPropagation();
-    e.stopImmediatePropagation();
+      <!-- Interactive Pension Simulator Script -->
+      <script>
+        (function () {
+          const salarySlider = document.getElementById('salary-slider');
+          const yearsSlider = document.getElementById('years-slider');
+          const tier3Slider = document.getElementById('tier3-slider');
 
-    var target = e.target;
-    if (target === overlay || target === label) return;
+          const salaryVal = document.getElementById('salary-val');
+          const yearsVal = document.getElementById('years-val');
+          const tier3Val = document.getElementById('tier3-val');
 
-    var found = findSourceAttr(target);
-    var element = found ? found.element : target;
-    var sourceStr = found ? found.source : null;
+          const projectedLump = document.getElementById('projected-lump');
+          const t2Portion = document.getElementById('t2-portion');
+          const t3Portion = document.getElementById('t3-portion');
 
-    var info = {
-      type: 'element:selected',
-      tag: element.tagName.toLowerCase(),
-      text: (element.textContent || '').trim().substring(0, 200),
-      classes: element.className && typeof element.className === 'string'
-        ? element.className.substring(0, 300) : '',
-      id: element.id || '',
-      file: null,
-      line: null,
-      column: null,
-    };
+          function calculateNestEgg() {
+            const salary = parseFloat(salarySlider.value);
+            const years = parseFloat(yearsSlider.value);
+            const t3Percent = parseFloat(tier3Slider.value);
 
-    if (sourceStr) {
-      var parsed = parseSource(sourceStr);
-      info.file = parsed.file;
-      info.line = parsed.line;
-      info.column = parsed.column;
-    }
+            salaryVal.textContent = 'GH₵ ' + salary.toLocaleString('en-US');
+            yearsVal.textContent = years + (years === 1 ? ' Year' : ' Years');
+            tier3Val.textContent = t3Percent.toFixed(1) + '%';
 
-    // Send to parent
-    if (window.parent && window.parent !== window) {
-      window.parent.postMessage(info, '*');
-    }
-    // Also log locally for standalone testing
-    console.log('[element-picker] Selected:', info);
-  }
+            // Monthly Tier 2: 5% of basic salary
+            const monthlyT2 = salary * 0.05;
+            // Monthly Tier 3: voluntary % of basic salary
+            const monthlyT3 = salary * (t3Percent / 100);
 
-  function enableInspect() {
-    if (inspectEnabled) return;
-    inspectEnabled = true;
-    createOverlay();
-    document.addEventListener('mouseover', onMouseOver, true);
-    document.addEventListener('mouseout', onMouseOut, true);
-    document.addEventListener('click', onClick, true);
-    document.body.style.cursor = 'crosshair';
-    console.log('[element-picker] Inspect mode ON');
-  }
+            // Annualized conservative compounding rate of 12.5%
+            const annualRate = 0.125;
+            const monthlyRate = annualRate / 12;
+            const totalMonths = years * 12;
 
-  function disableInspect() {
-    if (!inspectEnabled) return;
-    inspectEnabled = false;
-    document.removeEventListener('mouseover', onMouseOver, true);
-    document.removeEventListener('mouseout', onMouseOut, true);
-    document.removeEventListener('click', onClick, true);
-    hideOverlay();
-    removeOverlay();
-    document.body.style.cursor = '';
-    console.log('[element-picker] Inspect mode OFF');
-  }
+            // Future Value of monthly contributions: FV = P * [((1 + r)^n - 1) / r]
+            function getFV(monthlyDeposit) {
+              if (monthlyDeposit <= 0) return 0;
+              return monthlyDeposit * ((Math.pow(1 + monthlyRate, totalMonths) - 1) / monthlyRate);
+            }
 
-  // Listen for commands from parent
-  window.addEventListener('message', function (e) {
-    if (!e.data || typeof e.data.type !== 'string') return;
+            const fvT2 = Math.round(getFV(monthlyT2));
+            const fvT3 = Math.round(getFV(monthlyT3));
+            const totalFV = fvT2 + fvT3;
 
-    if (e.data.type === 'inspect:mode') {
-      if (e.data.enabled) {
-        enableInspect();
-      } else {
-        disableInspect();
-      }
-    }
-  });
+            projectedLump.textContent = 'GH₵ ' + totalFV.toLocaleString('en-US');
+            t2Portion.textContent = 'GH₵ ' + fvT2.toLocaleString('en-US');
+            t3Portion.textContent = 'GH₵ ' + fvT3.toLocaleString('en-US');
+          }
 
-  // Also support toggling via keyboard (Alt+Shift+I) for standalone testing
-  document.addEventListener('keydown', function (e) {
-    if (e.altKey && e.shiftKey && e.key === 'I') {
-      if (inspectEnabled) {
-        disableInspect();
-      } else {
-        enableInspect();
-      }
-    }
-  });
+          if (salarySlider && yearsSlider && tier3Slider) {
+            salarySlider.addEventListener('input', calculateNestEgg);
+            yearsSlider.addEventListener('input', calculateNestEgg);
+            tier3Slider.addEventListener('input', calculateNestEgg);
+            calculateNestEgg();
+          }
+        })();
+      </script>
+    </div>
+  </main>
 
-  console.log('[element-picker] Loaded. Waiting for inspect-mode command (or press Alt+Shift+I).');
-})();
-</script>
-  </body>
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <img src="./assets/images/logo.png" alt="Hedge Pensions Trust" class="footer-logo">
+            <div>
+              <div style="font-size: 1.1rem; font-weight: 800; color: #FFFFFF;">HEDGE PENSIONS TRUST</div>
+              <span class="label-caps" style="color: var(--color-amber-bright);">Corporate Trustee</span>
+            </div>
+          </div>
+          <p class="body-md" style="color: var(--color-text-inverse-muted);">
+            Established under Ghanaian law to offer short and long-term financial, pension, and provident fund
+            management services for staff of the Civil Service and Local Government Service of Ghana (CLOGSAG).
+          </p>
+
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Pension Schemes</h4>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#tier-2">Tier 2 Occupational Scheme</a></li>
+            <li><a href="./schemes.html#tier-3">Tier 3 Provident Fund</a></li>
+            <li><a href="./schemes.html#pempamsie">Pempamsie Housing Scheme</a></li>
+            <li><a href="./schemes.html#personal">Personal &amp; Micro Pensions</a></li>
+            <li><a href="./schemes.html#corporate">Corporate Scheme Administration</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Member Services</h4>
+          <ul class="footer-links">
+            <li><a href="./downloads.html">Download Official Claim Forms</a></li>
+            <li><a href="./downloads.html#enrollment">Enrollment &amp; Bio-Data Forms</a></li>
+            <li><a href="./portal.html">Member Self-Service Portal</a></li>
+            <li><a href="./portal.html#employer">Employer Remittance Desk</a></li>
+            <li><a href="./about.html#faq">Governance &amp; Statutory FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Headquarters</h4>
+          <address
+            style="font-style: normal; display: flex; flex-direction: column; gap: 0.6rem; color: var(--color-text-inverse-muted);">
+            <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">location_on</span>
+              <span>CLOGSAG Building, Ministries Enclave, Accra, Ghana</span>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">call</span>
+              <a href="tel:+233302666581">+233 302 666 581</a>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">mail</span>
+              <a href="mailto:info@hedgepensions.com.gh">info@hedgepensions.com.gh</a>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">schedule</span>
+              <span>Mon - Fri: 8:00 AM - 5:00 PM</span>
+            </div>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Hedge Pensions Trust. All Rights Reserved.
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="./about.html">Governance</a>
+          <a href="./about.html#faq">Regulatory FAQs</a>
+          <a href="./contact.html">10 Regional Branches</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PORTAL QUICK-ACCESS MODAL -->
+  <div id="portalModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <button id="closePortalModal" class="modal-close-btn" aria-label="Close Portal Modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+        <div class="bento-icon-wrapper navy" style="width: 44px; height: 44px;">
+          <span class="material-symbols-outlined">lock</span>
+        </div>
+        <div>
+          <h3 class="headline-md">Hedge Pensions Trust Digital Portals</h3>
+          <span class="body-sm">Select your authenticated access gateway</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <a href="https://software.hedgepensions.com.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">person</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Member Self-Service Portal</div>
+              <span class="body-sm">Check Tier 2 &amp; 3 balances and formal statements</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">domain</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Employer Administration Portal</div>
+              <span class="body-sm">Upload contribution schedules &amp; employee data</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
+        </a>
+
+        <div
+          style="background: var(--color-amber-light); border-radius: var(--radius-md); padding: 1rem; border: 1px solid rgba(217,119,6,0.2);">
+          <div
+            style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--color-amber-hover); font-size: 0.9rem;">
+            <span class="material-symbols-outlined" style="font-size: 18px;">smartphone</span>
+            <span>Mobile USSD &amp; SMS Balance Service</span>
+          </div>
+          <p class="body-sm" style="color: var(--color-text-secondary); margin-top: 0.25rem;">
+            Members can dial <strong>*714*55#</strong> on MTN, Telecel, or AT from their registered phone to check
+            real-time pension balances.
+          </p>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="./portal.html"
+          style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
+          Need Portal Registration Guide or Password Reset? Learn More &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to Top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/calculator.js"></script>
+</body>
+
 </html>
