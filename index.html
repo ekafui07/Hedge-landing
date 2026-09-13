@@ -41,7 +41,7 @@
         <img src="./assets/images/logo.png" alt="Hedge Pensions Trust Logo" class="brand-logo-img">
         <div class="brand-text-lockup">
           <span class="brand-name">HEDGE PENSIONS TRUST</span>
-          <span class="brand-tagline">Sovereign Trust &amp; Stewardship</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
         </div>
       </a>
 
@@ -49,10 +49,23 @@
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link active" aria-current="page">Home</a></li>
           <li><a href="./about.html" class="nav-link">About Us</a></li>
-          <li><a href="./schemes.html" class="nav-link">Schemes & Services</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="./schemes.html#provident-fund" class="dropdown-item">Provident Fund Management</a></li>
+              <li><a href="./schemes.html#administrative-services" class="dropdown-item">Administrative Services</a></li>
+              <li><a href="./schemes.html#investment-returns" class="dropdown-item">Investment Returns</a></li>
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing Scheme</a></li>
+            </ul>
+          </li>
           <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
           <li><a href="./contact.html" class="nav-link">Regional Branches</a></li>
-
         </ul>
       </nav>
 
@@ -83,7 +96,18 @@
     <div class="drawer-body">
       <a href="./index.html" class="drawer-nav-link active" aria-current="page"><span>Home</span></a>
       <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
-      <a href="./schemes.html" class="drawer-nav-link"><span>Schemes & Services</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#provident-fund" class="drawer-sublink">Provident Fund Management</a>
+          <a href="./schemes.html#administrative-services" class="drawer-sublink">Administrative Services</a>
+          <a href="./schemes.html#investment-returns" class="drawer-sublink">Investment Returns</a>
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink" style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
       <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
       <a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
 
@@ -93,7 +117,8 @@
       </a>
       <div
         style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
-        <p><strong>Direct Helpline:</strong> +233 302 666 581</p>
+        <p><strong>Direct Helpline:</strong> +233 (0)302 631 583</p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:info@hedgepensions.com.gh" style="color: inherit;">info@hedgepensions.com.gh</a></p>
         <p style="margin-top: 0.35rem;"><strong>Ministries Enclave:</strong> Accra, Ghana</p>
       </div>
     </div>
@@ -107,7 +132,7 @@
         <div
           class="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_80%_60%_at_50%_-20%,rgba(245,158,11,0.12),rgba(255,255,255,0))]">
         </div>
-        <div class="max-w-[1320px] mx-auto px-6 lg:px-12 pt-8 pb-20 lg:pt-14 lg:pb-28">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 pt-8 pb-20 lg:pt-14 lg:pb-28">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
             <!-- Left Column: Copy, Badges & CTA -->
             <div class="lg:col-span-7 flex flex-col items-start gap-6">
@@ -119,22 +144,21 @@
               </h1>
               <!-- Body Description -->
               <p class="font-body-xl text-body-xl text-text-secondary max-w-xl">
-                Premier corporate pension trustee managing Tier 2 mandatory occupational schemes, Tier 3 voluntary
-                provident funds, and tailored mortgage equity solutions for Ghana's civil servants and workforce.
+                Premier corporate pension trustee providing provident fund management, administrative services, investment returns, retirement planning, personal pensions, corporate pensions, and the Pempamsie Housing Scheme for Ghana's civil servants and national workforce.
               </p>
               <!-- Primary Actions Hub -->
-              <div class="flex flex-wrap items-center gap-4 pt-2">
-                <a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-deep text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+              <div class="flex flex-wrap items-center gap-3.5 pt-2 w-full">
+                <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-deep text-on-primary font-label-lg text-label-lg hover:bg-secondary transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
                   href="./index.html#growth-estimator">
                   <span class="material-symbols-outlined text-[20px]">support_agent</span>
                   <span>Talk to a Pension Advisor</span>
                 </a>
-                <a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-low text-text-primary font-label-lg text-label-lg hover:bg-surface-container transition-all"
+                <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-low text-text-primary font-label-lg text-label-lg hover:bg-surface-container transition-all"
                   href="./schemes.html">
-                  <span>Explore Schemes &amp; Tiers</span>
+                  <span>Explore What We Do</span>
                   <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
                 </a>
-                <a class="inline-flex items-center gap-1.5 text-text-secondary hover:text-text-primary font-label-md text-label-md py-2 px-1 transition-colors"
+                <a class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-text-secondary hover:text-text-primary font-label-md text-label-md py-2 px-1 transition-colors"
                   href="./downloads.html">
                   <span class="material-symbols-outlined text-[18px] text-brand-gold-deep">download</span>
                   <span>Download Member Forms</span>
@@ -166,7 +190,7 @@
       </section>
       <!-- Quick Member & Employer Access Hub (Fast Services Strip) -->
       <section class="w-full bg-surface-canvas py-10 relative -mt-6 z-20">
-        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
             <!-- Card 1: Member Portal -->
             <a class="group p-6 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between hover:-translate-y-1"
@@ -246,7 +270,7 @@
       </section>
       <!-- Key Trust Metrics Band -->
       <section class="w-full bg-brand-navy-midnight text-on-primary py-12 relative">
-        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
           <div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-y-0 text-center md:text-left">
             <div class="flex flex-col gap-1.5 items-center md:items-start">
               <span class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Active Trust
@@ -282,144 +306,238 @@
           </div>
         </div>
       </section>
-      <!-- Core Schemes & Services (Consolidated Bento Cards) -->
+      <!-- What We Do: Core Services & Schemes Section -->
       <section class="w-full bg-surface-canvas py-20 lg:py-28" id="schemes-section">
-        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
           <!-- Section Heading -->
           <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
             <div class="flex flex-col gap-3 max-w-2xl">
-              <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider">Pensions
-                Regulated Under Act 766</span>
-              <h2
-                class="font-headline-lg text-headline-lg md:text-headline-xl text-text-primary font-bold tracking-tight">
-                Institutional Rigor. Personalized Dignity.
+              <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider">What We Do • Act 766 Regulated</span>
+              <h2 class="font-headline-lg text-headline-lg md:text-headline-xl text-text-primary font-bold tracking-tight">
+                Comprehensive Pension Services &amp; Schemes
               </h2>
               <p class="font-body-lg text-body-lg text-text-secondary">
-                Every pension scheme managed by Hedge Pensions Trust conforms directly to statutory custodian safety,
-                professional fund management, and guaranteed tax-exempt retirement capital preservation.
+                Hedge Pensions Trust delivers specialized corporate trustee administration, prudent fund management, personalized retirement roadmaps, and statutory mortgage collateralization for Ghanaian workers.
               </p>
             </div>
-
+            <a href="./schemes.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container text-text-primary font-label-md text-label-md font-semibold transition-colors">
+              <span>View All 7 Services</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
           </div>
-          <!-- Bento Grid Schemes -->
+
+          <!-- Services Grid -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Scheme Card 1: Tier 2 Mandatory Scheme -->
-            <div
-              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <!-- 1. Provident Fund Management -->
+            <div class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div class="flex flex-col gap-4">
                 <div class="flex items-center justify-between">
-                  <span
-                    class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps uppercase">Mandatory
-                    Tier 2</span>
-                  <span class="material-symbols-outlined text-text-muted text-[24px]">verified_user</span>
+                  <span class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps uppercase">Statutory &amp; Voluntary</span>
+                  <span class="material-symbols-outlined text-brand-gold-deep text-[24px]">savings</span>
                 </div>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Occupational Pension Scheme
-                </h3>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Provident Fund Management</h3>
                 <p class="font-body-md text-body-md text-text-secondary">
-                  The primary 5% basic salary mandatory contribution managed under strict guidelines. Ensures a fully funded, segregated lump-sum cash payoff upon mandatory or early retirement.
+                  Efficient management of mandatory Tier 2 occupational pensions and voluntary Tier 3 funds, ensuring prompt lump-sum payouts upon retirement, death, or invalidity.
                 </p>
-                <ul class="flex flex-col gap-2.5 pt-3 font-body-sm text-body-sm text-text-secondary">
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>100% Tax-Exempt Lump Sum Capital</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Segregated Institutional Bank Custody</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Portability across public &amp; private sectors</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="pt-8">
-                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep group-hover:text-secondary font-semibold"
-                  href="./downloads.html">
-                  <span>Download Form HPT-E2</span>
-                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-            <!-- Scheme Card 2: Tier 3 Voluntary Scheme -->
-            <div
-              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
-              <div class="flex flex-col gap-4">
-                <div class="flex items-center justify-between">
-                  <span
-                    class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Voluntary
-                    Tier 3</span>
-                  <span class="material-symbols-outlined text-text-muted text-[24px]">trending_up</span>
-                </div>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Voluntary Provident Fund &amp;
-                  Personal Pensions</h3>
-                <p class="font-body-md text-body-md text-text-secondary">
-                  Empower your retirement with supplementary contributions up to an additional 16.5% of monthly salary
-                  enjoying full statutory income tax relief and compounding returns.
-                </p>
-                <ul class="flex flex-col gap-2.5 pt-3 font-body-sm text-body-sm text-text-secondary">
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Up to 16.5% Direct Salary Tax Deduction</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Partial withdrawal liquidity after lock-in</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>High-yield sovereign fixed-income portfolio</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="pt-8">
-                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-text-primary group-hover:text-brand-gold-deep font-semibold"
-                  href="./downloads.html">
-                  <span>View Tier 3 Voluntary Guidelines</span>
-                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-            <!-- Scheme Card 3: Pempamsie Housing Scheme (Special Feature Bento Card) -->
-            <div
-              class="p-8 rounded-2xl bg-surface-container-low shadow-sm hover:shadow-md transition-all flex flex-col justify-between group relative overflow-hidden">
-              <div class="flex flex-col gap-4">
-                <div class="flex items-center justify-between">
-                  <span
-                    class="px-3 py-1 rounded-full bg-brand-gold-deep text-on-primary font-label-caps text-label-caps uppercase">Proprietary
-                    Solution</span>
-                  <span class="material-symbols-outlined text-brand-gold-deep text-[24px]">real_estate_agent</span>
-                </div>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Pempamsie Housing Scheme</h3>
-                <p class="font-body-md text-body-md text-text-secondary">
-                  Turn your pension savings into real property today. Under Act 766, members can assign accumulated
-                  Tier 2 and Tier 3 funds as direct mortgage collateral for residential property acquisition or primary
-                  home construction.
-                </p>
-                <!-- Inset Image Box representing completed home -->
-                <div class="relative w-full h-36 rounded-xl overflow-hidden shadow-sm mt-1">
-                  <img class="w-full h-full object-cover"
-                    data-alt="Modern Ghanaian residential property exterior with landscaped garden and paved driveway under bright natural sunlight. A newly built bungalow residence for retired civil servants in Accra, Ghana, showcasing the realized benefits of the Pempamsie Housing Scheme with serene tropical architecture."
-                    src="./assets/images/housing-pempamsie.jpg" />
-                  <div
-                    class="absolute inset-0 bg-gradient-to-t from-text-primary/70 via-transparent to-transparent flex items-end p-3">
-                    <span class="font-label-caps text-label-caps text-on-primary">Collateral Assignment Permitted by
-                      Law</span>
-                  </div>
-                </div>
                 <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
                   <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">cottage</span>
-                    <span>Zero pre-liquidation penalties on retirement nest egg</span>
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>100% Tax-Exempt Lump Sum Distribution</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Life-cycle features tailored to career stage</span>
                   </li>
                 </ul>
               </div>
               <div class="pt-6">
-                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-bold"
-                  href="./downloads.html">
-                  <span>Apply for Mortgage Collateral Certification</span>
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary" href="./schemes.html#provident-fund">
+                  <span>Learn More</span>
                   <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
                 </a>
+              </div>
+            </div>
+
+            <!-- 2. Administrative Services -->
+            <div class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Operations</span>
+                  <span class="material-symbols-outlined text-text-muted text-[24px]">admin_panel_settings</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Administrative Services</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Robust front and back-office administration with capacity for 70,000+ member accounts, accurate bio-data capture, quarterly statements, and full NPRA compliance.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Instant USSD (*714*55#) &amp; Web Statements</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Annual Scheme Meetings (AGM) Coordination</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-6">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary" href="./schemes.html#administrative-services">
+                  <span>Learn More</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 3. Investment Returns -->
+            <div class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Asset Stewardship</span>
+                  <span class="material-symbols-outlined text-brand-gold-bright text-[24px]">trending_up</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Investment Returns</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Contributions are strategically invested in optimal financial assets by licensed fund advisors to maximize compounding dividends while maintaining risk containment.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Quarterly &amp; Annual Fund Performance Audits</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Equitable Dividend Allocation by Contribution</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-6">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary" href="./schemes.html#investment-returns">
+                  <span>Learn More</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 4. Retirement Planning -->
+            <div class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Advisory</span>
+                  <span class="material-symbols-outlined text-brand-gold-deep text-[24px]">event_repeat</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Retirement Planning</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Early career planning that turns modest regular savings into substantial retirement capital. We make planning a breeze, ensuring a comfortable post-career transition.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Compound interest modeling for all age groups</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Certified pension transition counseling</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-6">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary" href="./schemes.html#retirement-planning">
+                  <span>Learn More</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 5. Personal Pensions -->
+            <div class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Individual</span>
+                  <span class="material-symbols-outlined text-text-muted text-[24px]">person_check</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Personal Pensions</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Structured personal and micro-pension schemes for self-employed persons in both formal and informal sectors desiring disciplined savings with full statutory tax exemptions.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Flexible contributions via Mobile Money</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Tax-free retirement accumulation vehicles</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-6">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary" href="./schemes.html#personal-pensions">
+                  <span>Learn More</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 6. Corporate Pensions -->
+            <div class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Institutional</span>
+                  <span class="material-symbols-outlined text-brand-navy-midnight text-[24px]">corporate_fare</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Corporate Pensions</h3>
+                <p class="font-body-md text-body-md text-text-secondary">
+                  Master-trust occupational and provident fund schemes that fulfill employer obligations under Act 766, giving corporate organizations a decisive edge in talent retention.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Tier 2 &amp; Tier 3 Employer Sponsorship</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
+                    <span>Automated payroll &amp; CAGD reconciliation</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-6">
+                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary" href="./schemes.html#corporate-pensions">
+                  <span>Learn More</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Featured Hero Bento Card: Pempamsie Housing Scheme -->
+          <div class="mt-8 p-8 lg:p-10 rounded-3xl bg-surface-container-low border border-surface-container-high shadow-sm hover:shadow-md transition-all">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7 flex flex-col gap-4">
+                <div class="flex items-center gap-3">
+                  <span class="px-3 py-1 rounded-full bg-brand-gold-deep text-on-primary font-label-caps text-label-caps uppercase">Statutory Mortgage Collateral</span>
+                  <span class="text-xs text-text-muted font-medium">Act 766 Sections 103(2) &amp; 114(2)</span>
+                </div>
+                <h3 class="font-headline-xl text-headline-lg lg:text-headline-xl text-text-primary font-bold">
+                  Pempamsie Housing Scheme
+                </h3>
+                <p class="font-body-lg text-body-lg text-text-secondary">
+                  Why wait until age 60 to secure your family's home? Under the National Pensions Act, Hedge Pensions Trust facilitates the assignment of your Tier 2 occupational, Tier 3 voluntary, or CLOGSAG Fund benefits as direct collateral to purchase land, build, or complete your primary residence today—with zero pre-liquidation penalties on your compounding pension fund.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <a href="./schemes.html#pempamsie" class="px-6 py-3 rounded-lg bg-brand-gold-deep hover:bg-secondary text-on-primary font-label-md text-label-md font-bold transition-colors shadow-sm">
+                    Explore Pempamsie Guidelines
+                  </a>
+                  <a href="./assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf" download="PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf" class="px-6 py-3 rounded-lg bg-surface-card border border-surface-container-high hover:bg-surface-container text-text-primary font-label-md text-label-md font-semibold transition-colors inline-flex items-center gap-2">
+                    <span class="material-symbols-outlined text-[18px]">download</span>
+                    Download Pempamsie Application Form
+                  </a>
+                </div>
+              </div>
+              <div class="lg:col-span-5 relative rounded-2xl overflow-hidden shadow-md h-64 lg:h-72">
+                <img src="./assets/images/housing-pempamsie.jpg" alt="Pempamsie Housing Scheme Residence in Ghana" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-navy-midnight/70 via-transparent to-transparent flex items-end p-5">
+                  <span class="text-surface-container-lowest font-label-md text-label-md font-semibold">Realizing Dignified Home Ownership for Public Servants</span>
+                </div>
               </div>
             </div>
           </div>
@@ -427,65 +545,116 @@
       </section>
       <!-- Interactive Retirement Growth Estimator -->
       <section class="w-full bg-surface-container-lowest py-20" id="growth-estimator">
-        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
           <div class="p-8 lg:p-12 rounded-3xl bg-surface-card shadow-xl">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               <!-- Simulator Form Controls -->
               <div class="lg:col-span-6 flex flex-col gap-6">
                 <div class="flex flex-col gap-2">
-                  <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">Retirement Nest Egg
-                    Estimator</h2>
+                  <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider font-semibold">Actuarial Pension Calculator</span>
+                  <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">Hedge Pensions Pensions Tier Returns Estimator</h2>
                   <p class="font-body-md text-body-md text-text-secondary">
-                    Calculate how your Tier 2 statutory balance and optional Tier 3 voluntary contributions multiply
-                    over your civil service career.
+                    Enter your monthly basic salary and retirement horizon below to project your statutory Tier 2 lump sum and optional Tier 3 voluntary returns.
                   </p>
                 </div>
-                <!-- Slider 1: Monthly Basic Salary -->
+                
+                <!-- Input 1: Monthly Basic Salary -->
                 <div class="flex flex-col gap-2">
                   <div class="flex items-center justify-between">
-                    <label class="font-label-md text-label-md text-text-primary font-semibold"
-                      for="salary-slider">Monthly Basic Salary (GH₵)</label>
-                    <span class="font-headline-sm text-headline-sm text-brand-gold-deep font-bold" id="salary-val">GH₵
-                      6,500</span>
+                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="salary-input">
+                      Monthly Basic Salary (GH₵)
+                    </label>
+                    <span class="text-xs text-text-muted font-medium">Act 766 Tier 2: 5%</span>
                   </div>
-                  <input
-                    class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-brand-gold-deep"
-                    id="salary-slider" max="25000" min="1000" step="250" type="range" value="6500" />
-                  <div class="flex justify-between text-xs text-text-muted">
-                    <span>GH₵ 1,000</span>
-                    <span>GH₵ 25,000+</span>
+                  <div class="relative flex items-center">
+                    <span class="absolute left-4 text-text-secondary font-bold text-base pointer-events-none select-none">GH₵</span>
+                    <input
+                      type="number"
+                      id="salary-input"
+                      name="salary"
+                      min="100"
+                      max="500000"
+                      step="100"
+                      value="6500"
+                      class="w-full pl-16 pr-4 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
+                      placeholder="e.g. 6500"
+                      aria-label="Monthly Basic Salary in Ghana Cedis"
+                    />
+                  </div>
+                  <!-- Quick Preset Chips -->
+                  <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
+                    <span class="text-text-muted font-medium mr-1">Quick select:</span>
+                    <button type="button" class="calc-preset-chip js-salary-chip" data-val="3500">GH₵ 3,500</button>
+                    <button type="button" class="calc-preset-chip js-salary-chip chip-active" data-val="6500">GH₵ 6,500</button>
+                    <button type="button" class="calc-preset-chip js-salary-chip" data-val="12000">GH₵ 12,000</button>
+                    <button type="button" class="calc-preset-chip js-salary-chip" data-val="20000">GH₵ 20,000</button>
                   </div>
                 </div>
-                <!-- Slider 2: Years to Retirement -->
+
+                <!-- Input 2: Years to Retirement -->
                 <div class="flex flex-col gap-2">
                   <div class="flex items-center justify-between">
-                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="years-slider">Years
-                      Until Retirement</label>
-                    <span class="font-headline-sm text-headline-sm text-brand-gold-deep font-bold" id="years-val">18
-                      Years</span>
+                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="years-input">
+                      Years Until Retirement
+                    </label>
+                    <span class="text-xs text-text-muted font-medium">Standard Retirement Age: 60</span>
                   </div>
-                  <input
-                    class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-brand-gold-deep"
-                    id="years-slider" max="35" min="3" step="1" type="range" value="18" />
-                  <div class="flex justify-between text-xs text-text-muted">
-                    <span>3 Years</span>
-                    <span>35 Years</span>
+                  <div class="relative flex items-center">
+                    <input
+                      type="number"
+                      id="years-input"
+                      name="years"
+                      min="1"
+                      max="45"
+                      step="1"
+                      value="18"
+                      class="w-full pl-4 pr-20 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
+                      placeholder="e.g. 18"
+                      aria-label="Years Until Retirement"
+                    />
+                    <span class="absolute right-4 text-text-secondary font-semibold text-sm pointer-events-none select-none">Years</span>
+                  </div>
+                  <!-- Quick Preset Chips -->
+                  <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
+                    <span class="text-text-muted font-medium mr-1">Quick select:</span>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="5">5 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="10">10 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip chip-active" data-val="18">18 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="25">25 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="30">30 Yrs</button>
                   </div>
                 </div>
-                <!-- Slider 3: Tier 3 Voluntary % -->
+
+                <!-- Input 3: Tier 3 Voluntary % -->
                 <div class="flex flex-col gap-2">
                   <div class="flex items-center justify-between">
-                    <label class="font-label-md text-label-md text-text-primary font-semibold"
-                      for="tier3-slider">Voluntary Tier 3 Contribution</label>
-                    <span class="font-headline-sm text-headline-sm text-brand-gold-deep font-bold"
-                      id="tier3-val">5.0%</span>
+                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="tier3-input">
+                      Voluntary Tier 3 Contribution Rate (%)
+                    </label>
+                    <span class="text-xs text-brand-gold-deep font-semibold">Max Tax Shield: 16.5%</span>
                   </div>
-                  <input
-                    class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-brand-gold-deep"
-                    id="tier3-slider" max="16.5" min="0" step="0.5" type="range" value="5.0" />
-                  <div class="flex justify-between text-xs text-text-muted">
-                    <span>0% (Tier 2 only)</span>
-                    <span>16.5% (Max Tax Shield)</span>
+                  <div class="relative flex items-center">
+                    <input
+                      type="number"
+                      id="tier3-input"
+                      name="tier3"
+                      min="0"
+                      max="50"
+                      step="0.5"
+                      value="5.0"
+                      class="w-full pl-4 pr-16 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
+                      placeholder="e.g. 5.0"
+                      aria-label="Voluntary Tier 3 Contribution Percentage"
+                    />
+                    <span class="absolute right-4 text-text-secondary font-semibold text-base pointer-events-none select-none">%</span>
+                  </div>
+                  <!-- Quick Preset Chips -->
+                  <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
+                    <span class="text-text-muted font-medium mr-1">Quick select:</span>
+                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="0">0% (Tier 2 only)</button>
+                    <button type="button" class="calc-preset-chip js-tier3-chip chip-active" data-val="5.0">5.0%</button>
+                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="10.0">10.0%</button>
+                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="16.5">16.5% (Max Relief)</button>
                   </div>
                 </div>
               </div>
@@ -502,7 +671,7 @@
                   <span class="text-xs text-on-primary-container">Estimated Tax-Free Cash at Age 60</span>
                   <span
                     class="font-stat-numeric text-[36px] sm:text-[44px] leading-tight font-extrabold text-on-primary tracking-tight"
-                    id="projected-lump">GH₵ 418,290</span>
+                    id="projected-lump">GH₵ 522,784</span>
                   <span class="text-xs text-on-primary-container">Assuming 12.5% conservative historical compounding
                     yield</span>
                 </div>
@@ -511,13 +680,18 @@
                   <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col">
                     <span class="text-[11px] text-on-primary-container uppercase font-semibold">Tier 2
                       Occupational</span>
-                    <span class="text-lg font-bold text-on-primary" id="t2-portion">GH₵ 209,145</span>
+                    <span class="text-lg font-bold text-on-primary" id="t2-portion">GH₵ 261,392</span>
                   </div>
                   <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col">
                     <span class="text-[11px] text-on-primary-container uppercase font-semibold">Tier 3 Voluntary
                       Fund</span>
-                    <span class="text-lg font-bold text-brand-gold-bright" id="t3-portion">GH₵ 209,145</span>
+                    <span class="text-lg font-bold text-brand-gold-bright" id="t3-portion">GH₵ 261,392</span>
                   </div>
+                </div>
+                <!-- Combined Monthly Contribution Banner -->
+                <div class="p-3 rounded-xl bg-surface-container-highest/10 flex items-center justify-between text-xs">
+                  <span class="text-on-primary-container font-medium">Combined Monthly Contribution:</span>
+                  <span class="font-bold text-on-primary" id="monthly-deposit-total">GH₵ 650 / month</span>
                 </div>
                 <!-- Action Prompt -->
                 <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
@@ -534,7 +708,7 @@
       </section>
       <!-- Institutional Heritage & The 3 Pillars of Confidentiality -->
       <section class="w-full bg-surface-canvas py-20">
-        <div class="max-w-[1320px] mx-auto px-6 lg:px-12">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <!-- Left: Story & Heritage -->
             <div class="lg:col-span-5 flex flex-col gap-5">
@@ -589,65 +763,6 @@
           </div>
         </div>
       </section>
-
-
-      <!-- Interactive Pension Simulator Script -->
-      <script>
-        (function () {
-          const salarySlider = document.getElementById('salary-slider');
-          const yearsSlider = document.getElementById('years-slider');
-          const tier3Slider = document.getElementById('tier3-slider');
-
-          const salaryVal = document.getElementById('salary-val');
-          const yearsVal = document.getElementById('years-val');
-          const tier3Val = document.getElementById('tier3-val');
-
-          const projectedLump = document.getElementById('projected-lump');
-          const t2Portion = document.getElementById('t2-portion');
-          const t3Portion = document.getElementById('t3-portion');
-
-          function calculateNestEgg() {
-            const salary = parseFloat(salarySlider.value);
-            const years = parseFloat(yearsSlider.value);
-            const t3Percent = parseFloat(tier3Slider.value);
-
-            salaryVal.textContent = 'GH₵ ' + salary.toLocaleString('en-US');
-            yearsVal.textContent = years + (years === 1 ? ' Year' : ' Years');
-            tier3Val.textContent = t3Percent.toFixed(1) + '%';
-
-            // Monthly Tier 2: 5% of basic salary
-            const monthlyT2 = salary * 0.05;
-            // Monthly Tier 3: voluntary % of basic salary
-            const monthlyT3 = salary * (t3Percent / 100);
-
-            // Annualized conservative compounding rate of 12.5%
-            const annualRate = 0.125;
-            const monthlyRate = annualRate / 12;
-            const totalMonths = years * 12;
-
-            // Future Value of monthly contributions: FV = P * [((1 + r)^n - 1) / r]
-            function getFV(monthlyDeposit) {
-              if (monthlyDeposit <= 0) return 0;
-              return monthlyDeposit * ((Math.pow(1 + monthlyRate, totalMonths) - 1) / monthlyRate);
-            }
-
-            const fvT2 = Math.round(getFV(monthlyT2));
-            const fvT3 = Math.round(getFV(monthlyT3));
-            const totalFV = fvT2 + fvT3;
-
-            projectedLump.textContent = 'GH₵ ' + totalFV.toLocaleString('en-US');
-            t2Portion.textContent = 'GH₵ ' + fvT2.toLocaleString('en-US');
-            t3Portion.textContent = 'GH₵ ' + fvT3.toLocaleString('en-US');
-          }
-
-          if (salarySlider && yearsSlider && tier3Slider) {
-            salarySlider.addEventListener('input', calculateNestEgg);
-            yearsSlider.addEventListener('input', calculateNestEgg);
-            tier3Slider.addEventListener('input', calculateNestEgg);
-            calculateNestEgg();
-          }
-        })();
-      </script>
     </div>
   </main>
 
@@ -671,13 +786,15 @@
         </div>
 
         <div>
-          <h4 class="footer-heading">Pension Schemes</h4>
+          <h4 class="footer-heading">What We Do</h4>
           <ul class="footer-links">
-            <li><a href="./schemes.html#tier-2">Tier 2 Occupational Scheme</a></li>
-            <li><a href="./schemes.html#tier-3">Tier 3 Provident Fund</a></li>
+            <li><a href="./schemes.html#provident-fund">Provident Fund Management</a></li>
+            <li><a href="./schemes.html#administrative-services">Administrative Services</a></li>
+            <li><a href="./schemes.html#investment-returns">Investment Returns</a></li>
+            <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
+            <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
             <li><a href="./schemes.html#pempamsie">Pempamsie Housing Scheme</a></li>
-            <li><a href="./schemes.html#personal">Personal &amp; Micro Pensions</a></li>
-            <li><a href="./schemes.html#corporate">Corporate Scheme Administration</a></li>
           </ul>
         </div>
 
@@ -704,7 +821,7 @@
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
                 style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">call</span>
-              <a href="tel:+233302666581">+233 302 666 581</a>
+              <a href="tel:+233302631583">+233 (0)302 631 583</a>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
@@ -751,7 +868,7 @@
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 1rem;">
-        <a href="https://software.hedgepensions.com.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+        <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
           style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
           class="bento-card">
           <div style="display: flex; align-items: center; gap: 1rem;">

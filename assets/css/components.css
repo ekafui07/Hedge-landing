@@ -313,6 +313,49 @@
   letter-spacing: -0.01em;
 }
 
+/* Quick Select Preset Chips */
+.calc-preset-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: var(--color-surface-container, #E9EEF4);
+  color: var(--color-text-secondary, #475569);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  user-select: none;
+}
+
+.calc-preset-chip:hover {
+  background-color: var(--color-surface-container-high, #DEE3EB);
+  color: var(--color-text-primary, #0F172A);
+}
+
+.calc-preset-chip.chip-active,
+.calc-preset-chip.active-chip,
+.chip-active,
+.active-chip {
+  background-color: var(--color-amber-primary, #C88A22) !important;
+  color: #0F172A !important;
+  font-weight: 700 !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Polished number inputs */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
 /* Custom Styled Range Sliders */
 input[type="range"] {
   -webkit-appearance: none;
@@ -666,3 +709,143 @@ input[type="range"]::-moz-range-thumb {
   opacity: 1;
   pointer-events: auto;
 }
+
+/* ==========================================================================
+   MOBILE RESPONSIVE COMPONENT RULES
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* Bento Cards */
+  .bento-card {
+    padding: 1.5rem 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .bento-grid {
+    gap: 1.15rem;
+  }
+
+  /* Retirement Calculator */
+  .calc-container {
+    border-radius: var(--radius-lg);
+  }
+
+  .calc-inputs-panel {
+    padding: 1.75rem 1.25rem;
+    gap: 1.5rem;
+  }
+
+  .calc-results-panel {
+    padding: 1.75rem 1.25rem;
+    gap: 1.5rem;
+  }
+
+  /* Touch-friendly Range Sliders on Mobile */
+  input[type="range"]::-webkit-slider-thumb {
+    width: 28px;
+    height: 28px;
+  }
+
+  input[type="range"]::-moz-range-thumb {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Modals */
+  .modal-overlay {
+    padding: 0.85rem;
+  }
+
+  .modal-dialog {
+    padding: 1.35rem 1.15rem;
+    border-radius: var(--radius-lg);
+    max-height: 88vh;
+  }
+
+  .modal-close-btn {
+    top: 0.85rem;
+    right: 0.85rem;
+  }
+
+  /* Mobile Form Controls: Prevent iOS Safari Auto-Zoom with 16px font-size */
+  .form-input,
+  .form-select,
+  .form-textarea,
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="search"],
+  select,
+  textarea {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+
+  /* Table and Matrix Scrolling */
+  .matrix-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .matrix-table {
+    min-width: 580px;
+  }
+
+  /* Filter Pills Horizontal Carousel */
+  .filter-pills-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.5rem;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .filter-pills-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-pill {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Buttons on Mobile */
+  .btn-lg {
+    padding: 0.85rem 1.5rem;
+    font-size: 0.98rem;
+  }
+
+  /* Toast Notification */
+  .toast-container {
+    width: 90%;
+    max-width: 360px;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .bento-card {
+    padding: 1.25rem 1rem;
+  }
+
+  .calc-inputs-panel,
+  .calc-results-panel {
+    padding: 1.35rem 1rem;
+  }
+
+  .accordion-trigger {
+    padding: 1.15rem 1rem;
+    font-size: 0.98rem;
+  }
+
+  .accordion-body {
+    padding: 0 1rem;
+  }
+
+  .accordion-item.active .accordion-body {
+    padding-bottom: 1.15rem;
+  }
+}
+

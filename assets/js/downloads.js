@@ -133,50 +133,48 @@ function initDownloadCenter() {
   });
 }
 
-// Download generator with instant feedback
+// Download official statutory PDF with instant feedback
 function triggerFormDownload(formTitle, formCode) {
-  // Generate downloadable text representation of the official form
-  const safeFilename = (formTitle.replace(/[^a-zA-Z0-9]/g, '_') + '.pdf');
-  
-  // Create a structured summary text blob formatted as official notice
-  const fileContent = `================================================================================
-HEDGE PENSIONS TRUST (GHANA)
-OFFICIAL STATUTORY DOCUMENT / MEMBER FORM
-Licensed Corporate Trustee | Act 766 Statutory Scheme Administration
-================================================================================
+  let fileUrl = './assets/docs/Tier_2_Enrollment_Form.pdf';
+  let filename = 'Tier_2_Enrollment_Form.pdf';
 
-FORM TITLE: ${formTitle}
-FORM CODE:  ${formCode}
-DATE ISSUED: ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
-STATUS:     CURRENT & STATUTORILY VALIDATED
+  const key = ((formTitle || '') + ' ' + (formCode || '')).toLowerCase();
+  if (key.includes('tier 3') || key.includes('e3') || key.includes('provident')) {
+    fileUrl = './assets/docs/Tier_3_Enrollment_Form.pdf';
+    filename = 'Tier_3_Enrollment_Form.pdf';
+  } else if (key.includes('survivor') || key.includes('sc2') || key.includes('estate') || key.includes('probate')) {
+    fileUrl = './assets/docs/Survivors_Claim_Form.pdf';
+    filename = 'Survivors_Claim_Form.pdf';
+  } else if (key.includes('claim') || key.includes('c1') || key.includes('discharge')) {
+    fileUrl = './assets/docs/Tier_2_Claim_Form.pdf';
+    filename = 'Tier_2_Claim_Form.pdf';
+  } else if (key.includes('update') || key.includes('mu4') || key.includes('record') || key.includes('bio')) {
+    fileUrl = './assets/docs/Member_Update_Form.pdf';
+    filename = 'Member_Update_Form.pdf';
+  } else if (key.includes('pempamsie') || key.includes('housing') || key.includes('phs')) {
+    fileUrl = './assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf';
+    filename = 'PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf';
+  } else if (key.includes('guide') || key.includes('manual') || key.includes('portal')) {
+    fileUrl = './assets/docs/Online_Portal_Guide.pdf';
+    filename = 'Online_Portal_Guide.pdf';
+  } else if (key.includes('tier 2') || key.includes('e2')) {
+    fileUrl = './assets/docs/Tier_2_Enrollment_Form.pdf';
+    filename = 'Tier_2_Enrollment_Form.pdf';
+  }
 
-SUBMISSION GUIDELINES:
-1. Complete all sections of this form in BLOCK LETTERS using blue or black ink.
-2. Attach a certified copy of your valid Ghana Card (National Identification).
-3. Attach certified copies of your last three (3) months' pay slips.
-4. For claims: Attach formal retirement notice / employer clearance letter.
-5. Submit directly to any of Hedge Pensions Trust's 10 Regional Secretariats or upload via the Member Portal (https://member.hedgepensions.com.gh).
-
-HEADQUARTERS CONTACT:
-CLOGSAG Building, Ministries Enclave, Accra, Ghana
-Telephone: +233 302 666 581 / +233 20 201 9888
-Email: info@hedgepensions.com.gh | Website: https://hedgepensions.com.gh
-================================================================================
-`;
-
-  const blob = new Blob([fileContent], { type: 'text/plain;charset=utf-8' });
-  const downloadUrl = URL.createObjectURL(blob);
   const tempLink = document.createElement('a');
-  tempLink.href = downloadUrl;
-  tempLink.download = safeFilename;
+  tempLink.href = fileUrl;
+  tempLink.download = filename;
   document.body.appendChild(tempLink);
   tempLink.click();
   document.body.removeChild(tempLink);
-  URL.revokeObjectURL(downloadUrl);
 
-  if (typeof window.showToast === 'function') {
-    window.showToast(`Downloaded: ${formTitle}`, 'file_download_done');
+  if (typeof window.triggerDownload === 'function') {
+    window.triggerDownload(filename);
+  } else if (typeof window.showToast === 'function') {
+    window.showToast(`Downloading: ${formTitle || filename}`, 'file_download_done');
   }
 }
 
 window.triggerFormDownload = triggerFormDownload;
+

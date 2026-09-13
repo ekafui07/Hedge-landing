@@ -21,9 +21,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const btnId = button.id;
       let selectedFilter = 'all';
-      if (btnId === 'filter-mand') selectedFilter = 'mand';
-      else if (btnId === 'filter-vol') selectedFilter = 'vol';
-      else if (btnId === 'filter-inst') selectedFilter = 'inst';
+      if (btnId === 'filter-pensions') selectedFilter = 'pensions';
+      else if (btnId === 'filter-admin') selectedFilter = 'admin';
+      else if (btnId === 'filter-housing') selectedFilter = 'housing';
 
       cards.forEach(card => {
         const category = card.getAttribute('data-category') || '';

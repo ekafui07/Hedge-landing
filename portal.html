@@ -1,29 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Member & Employer Digital Gateway | Hedge Pensions Trust</title>
-  <meta name="description" content="Access the Hedge Pensions Trust Member Self-Service Portal, Employer Administration Portal, and learn how to use USSD *714*55# mobile balance checks.">
+  <meta name="description"
+    content="Access the Hedge Pensions Trust Member Self-Service Portal, Employer Administration Portal, and learn how to use USSD *714*55# mobile balance checks.">
   <link rel="icon" type="image/png" href="./assets/images/logo.png">
-  
+
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
+
   <!-- Tailwind CSS CDN + Sovereign Trust Configuration -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script id="tailwind-config">
-tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-primary": "#0F172A", "surface-container-low": "#f6f3f5", "on-error-container": "#93000a", "primary-fixed": "#dae2fd", "brand-navy-midnight": "#090D16", "text-muted": "#94A3B8", "secondary-fixed": "#ffdcc3", "tertiary-fixed-dim": "#bcc7de", "border-subtle": "#E2E8F0", "tertiary-container": "#111c2d", "brand-gold-bright": "#F59E0B", "outline": "#76777d", "primary": "#000000", "surface": "#fcf8fa", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#ffb77d", "surface-bright": "#fcf8fa", "primary-fixed-dim": "#bec6e0", "danger": "#DC2626", "on-tertiary-container": "#79849a", "on-secondary-container": "#663500", "inverse-on-surface": "#f3f0f2", "background": "#fcf8fa", "error-container": "#ffdad6", "inverse-surface": "#303032", "on-primary-fixed-variant": "#3f465c", "surface-dim": "#dcd9db", "on-surface-variant": "#45464d", "secondary": "#904d00", "outline-variant": "#c6c6cd", "tertiary-fixed": "#d8e3fb", "surface-variant": "#e4e2e4", "surface-card": "#FFFFFF", "secondary-container": "#fe932c", "on-primary-fixed": "#131b2e", "surface-tint": "#565e74", "on-background": "#1b1b1d", "on-primary": "#ffffff", "surface-glass": "rgba(255, 255, 255, 0.82)", "surface-container-lowest": "#ffffff", "border-gold": "#FDE68A", "inverse-primary": "#bec6e0", "on-surface": "#1b1b1d", "on-secondary": "#ffffff", "surface-container": "#f0edef", "on-primary-container": "#7c839b", "on-tertiary-fixed": "#111c2d", "text-secondary": "#475569", "on-error": "#ffffff", "surface-container-high": "#eae7e9", "error": "#ba1a1a", "primary-container": "#131b2e", "success": "#059669", "on-tertiary-fixed-variant": "#3c475a", "surface-container-highest": "#e4e2e4", "brand-gold-light": "#FEF3C7", "brand-gold-deep": "#B45309", "on-secondary-fixed": "#2f1500", "surface-canvas": "#F8FAFC", "on-secondary-fixed-variant": "#6e3900", "tertiary": "#000000" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "2rem", "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-sm": ["Plus Jakarta Sans"], "body-xl": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "stat-numeric": ["Plus Jakarta Sans"], "label-caps": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"] }, "fontSize": { "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "stat-numeric": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "800" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };
+    tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-primary": "#0F172A", "surface-container-low": "#f6f3f5", "on-error-container": "#93000a", "primary-fixed": "#dae2fd", "brand-navy-midnight": "#090D16", "text-muted": "#94A3B8", "secondary-fixed": "#ffdcc3", "tertiary-fixed-dim": "#bcc7de", "border-subtle": "#E2E8F0", "tertiary-container": "#111c2d", "brand-gold-bright": "#F59E0B", "outline": "#76777d", "primary": "#000000", "surface": "#fcf8fa", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#ffb77d", "surface-bright": "#fcf8fa", "primary-fixed-dim": "#bec6e0", "danger": "#DC2626", "on-tertiary-container": "#79849a", "on-secondary-container": "#663500", "inverse-on-surface": "#f3f0f2", "background": "#fcf8fa", "error-container": "#ffdad6", "inverse-surface": "#303032", "on-primary-fixed-variant": "#3f465c", "surface-dim": "#dcd9db", "on-surface-variant": "#45464d", "secondary": "#904d00", "outline-variant": "#c6c6cd", "tertiary-fixed": "#d8e3fb", "surface-variant": "#e4e2e4", "surface-card": "#FFFFFF", "secondary-container": "#fe932c", "on-primary-fixed": "#131b2e", "surface-tint": "#565e74", "on-background": "#1b1b1d", "on-primary": "#ffffff", "surface-glass": "rgba(255, 255, 255, 0.82)", "surface-container-lowest": "#ffffff", "border-gold": "#FDE68A", "inverse-primary": "#bec6e0", "on-surface": "#1b1b1d", "on-secondary": "#ffffff", "surface-container": "#f0edef", "on-primary-container": "#7c839b", "on-tertiary-fixed": "#111c2d", "text-secondary": "#475569", "on-error": "#ffffff", "surface-container-high": "#eae7e9", "error": "#ba1a1a", "primary-container": "#131b2e", "success": "#059669", "on-tertiary-fixed-variant": "#3c475a", "surface-container-highest": "#e4e2e4", "brand-gold-light": "#FEF3C7", "brand-gold-deep": "#B45309", "on-secondary-fixed": "#2f1500", "surface-canvas": "#F8FAFC", "on-secondary-fixed-variant": "#6e3900", "tertiary": "#000000" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "2rem", "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-sm": ["Plus Jakarta Sans"], "body-xl": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "stat-numeric": ["Plus Jakarta Sans"], "label-caps": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"] }, "fontSize": { "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "stat-numeric": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "800" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };
   </script>
-  
+
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
-  
+
 </head>
+
 <body class="bg-surface-canvas text-text-primary antialiased min-h-screen flex flex-col font-sans">
 
 
@@ -36,18 +41,31 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
         <img src="./assets/images/logo.png" alt="Hedge Pensions Trust Logo" class="brand-logo-img">
         <div class="brand-text-lockup">
           <span class="brand-name">HEDGE PENSIONS TRUST</span>
-          <span class="brand-tagline">Sovereign Trust &amp; Stewardship</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
         </div>
       </a>
 
       <nav aria-label="Main Navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-<li><a href="./about.html" class="nav-link">About Us</a></li>
-<li><a href="./schemes.html" class="nav-link">Schemes & Services</a></li>
-<li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
-<li><a href="./contact.html" class="nav-link">Regional Branches</a></li>
-
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="./schemes.html#provident-fund" class="dropdown-item">Provident Fund Management</a></li>
+              <li><a href="./schemes.html#administrative-services" class="dropdown-item">Administrative Services</a></li>
+              <li><a href="./schemes.html#investment-returns" class="dropdown-item">Investment Returns</a></li>
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing Scheme</a></li>
+            </ul>
+          </li>
+          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li><a href="./contact.html" class="nav-link">Regional Branches</a></li>
         </ul>
       </nav>
 
@@ -77,145 +95,193 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
     </div>
     <div class="drawer-body">
       <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
-<a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
-<a href="./schemes.html" class="drawer-nav-link"><span>Schemes & Services</span></a>
-<a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
-<a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#provident-fund" class="drawer-sublink">Provident Fund Management</a>
+          <a href="./schemes.html#administrative-services" class="drawer-sublink">Administrative Services</a>
+          <a href="./schemes.html#investment-returns" class="drawer-sublink">Investment Returns</a>
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink" style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
 
       <a href="./portal.html" class="drawer-nav-link" style="color: var(--color-amber-primary); font-weight: 700;">
         <span class="material-symbols-outlined">login</span>
         <span>Member &amp; Employer Portal</span>
       </a>
-      <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
-        <p><strong>Direct Helpline:</strong> +233 302 666 581</p>
+      <div
+        style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+        <p><strong>Direct Helpline:</strong> +233 (0)302 631 583</p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:info@hedgepensions.com.gh" style="color: inherit;">info@hedgepensions.com.gh</a></p>
         <p style="margin-top: 0.35rem;"><strong>Ministries Enclave:</strong> Accra, Ghana</p>
       </div>
     </div>
   </aside>
 
-<main class="flex-grow">
-  
-  <!-- Digital Gateway Hero -->
-  <section class="section" style="padding-top: 4rem; padding-bottom: 4rem; background: linear-gradient(180deg, #FFFFFF 0%, var(--color-canvas) 100%);">
-    <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 3.5rem auto;">
-        <div class="badge-pill badge-amber" style="margin-bottom: 0.75rem;">
-          <span class="material-symbols-outlined" style="font-size: 16px;">lock</span>
-          <span>Secured Digital Gateway</span>
-        </div>
-        <h1 class="headline-xl">Hedge Pensions Trust Digital Access Hub</h1>
-        <p class="body-xl" style="margin-top: 0.75rem;">
-          Seamless, transparent, and encrypted digital self-service for registered civil servants, public sector contributors, and corporate employer desks.
-        </p>
-      </div>
+  <main class="flex-grow">
 
-      <!-- Main Portals Grid -->
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; max-width: 1050px; margin: 0 auto;">
-        
-        <!-- Member Portal Card -->
-        <div class="bento-card card-accent-top" style="padding: 2.5rem;">
-          <div class="bento-card-header">
-            <div class="bento-icon-wrapper" style="width: 56px; height: 56px;">
-              <span class="material-symbols-outlined" style="font-size: 28px;">person</span>
-            </div>
-            <span class="badge-pill badge-amber">Member Self-Service</span>
+    <!-- Digital Gateway Hero -->
+    <section class="section"
+      style="padding-top: 4rem; padding-bottom: 4rem; background: linear-gradient(180deg, #FFFFFF 0%, var(--color-canvas) 100%);">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 3.5rem auto;">
+          <div class="badge-pill badge-amber" style="margin-bottom: 0.75rem;">
+            <span class="material-symbols-outlined" style="font-size: 16px;">lock</span>
+            <span>Secured Digital Gateway</span>
           </div>
-          <h2 class="headline-lg" style="margin-bottom: 0.75rem;">Individual Member Portal</h2>
-          <p class="body-md" style="margin-bottom: 1.5rem; flex-grow: 1;">
-            Designed for public sector workers, civil servants, and individual contributors to track monthly remittances, inspect quarterly statements, and initiate claim processing.
+          <h1 class="headline-xl">Hedge Pensions Trust Digital Access Hub</h1>
+          <p class="body-xl" style="margin-top: 0.75rem;">
+            Seamless, transparent, and encrypted digital self-service for registered civil servants, public sector
+            contributors, and corporate employer desks.
           </p>
-          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem; font-size: 0.9rem; color: var(--color-text-secondary);">
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Real-time Tier 2 &amp; Tier 3 balance tracking</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Download formal certified statement of accounts</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Track retirement &amp; death benefit claim progress</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Manage beneficiary nominations &amp; phone contacts</span>
-            </li>
-          </ul>
-          <a href="https://software.hedgepensions.com.gh/member_portal/" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-lg" style="width: 100%;">
-            <span>Launch Member Portal</span>
-            <span class="material-symbols-outlined">open_in_new</span>
-          </a>
         </div>
 
-        <!-- Employer Portal Card -->
-        <div class="bento-card card-accent-top" style="padding: 2.5rem;">
-          <div class="bento-card-header">
-            <div class="bento-icon-wrapper navy" style="width: 56px; height: 56px;">
-              <span class="material-symbols-outlined" style="font-size: 28px;">domain</span>
+        <!-- Main Portals Grid -->
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1.5rem; max-width: 1050px; margin: 0 auto;">
+
+          <!-- Member Portal Card -->
+          <div class="bento-card card-accent-top">
+            <div class="bento-card-header">
+              <div class="bento-icon-wrapper" style="width: 56px; height: 56px;">
+                <span class="material-symbols-outlined" style="font-size: 28px;">person</span>
+              </div>
+              <span class="badge-pill badge-amber">Member Self-Service</span>
             </div>
-            <span class="badge-pill badge-navy">Employer Desk</span>
-          </div>
-          <h2 class="headline-lg" style="margin-bottom: 0.75rem;">Employer Administration Portal</h2>
-          <p class="body-md" style="margin-bottom: 1.5rem; flex-grow: 1;">
-            Empowers institutional HR officers, finance accountants, and municipal payroll directors to upload monthly contribution schedules and reconcile records seamlessly.
-          </p>
-          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem; font-size: 0.9rem; color: var(--color-text-secondary);">
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Bulk Excel/CSV payroll schedule upload</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Automated SSNIT &amp; Staff ID validation check</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>Instant statutory remittance invoice generation</span>
-            </li>
-            <li style="display: flex; align-items: center; gap: 0.5rem;">
-              <span class="material-symbols-outlined" style="color: var(--color-success); font-size: 18px;">check_circle</span>
-              <span>New staff enrollment &amp; exit notification filing</span>
-            </li>
-          </ul>
-          <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" style="width: 100%;">
-            <span>Launch Employer Portal</span>
-            <span class="material-symbols-outlined">open_in_new</span>
-          </a>
-        </div>
-
-      </div>
-
-      <!-- Mobile USSD & Shortcode Banner -->
-      <div style="max-width: 1050px; margin: 3rem auto 0 auto; background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: 2.5rem; box-shadow: var(--shadow-card);">
-        <div style="display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center;" class="ussd-grid">
-          <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-            <div class="badge-pill badge-emerald" style="align-self: flex-start;">No Internet Required</div>
-            <h3 class="headline-md">Instant Mobile USSD Balance Service</h3>
-            <p class="body-md">
-              No smartphone or data connection? Check your accumulated Tier 2 and Tier 3 balance directly on your mobile phone from anywhere in Ghana.
+            <h2 class="headline-lg" style="margin-bottom: 0.75rem;">Individual Member Portal</h2>
+            <p class="body-md" style="margin-bottom: 1.5rem; flex-grow: 1;">
+              Designed for public sector workers, civil servants, and individual contributors to track monthly
+              remittances, inspect quarterly statements, and initiate claim processing.
             </p>
-            <div style="display: flex; align-items: baseline; gap: 0.75rem; margin-top: 0.5rem;">
-              <span style="font-size: 2.2rem; font-weight: 800; color: var(--color-primary-navy); letter-spacing: -0.02em;">*714*55#</span>
-              <span class="badge-pill badge-amber">MTN &bull; Telecel &bull; AT</span>
+            <ul
+              style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem; font-size: 0.9rem; color: var(--color-text-secondary);">
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Real-time Tier 2 &amp; Tier 3 balance tracking</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Download formal certified statement of accounts</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Track retirement &amp; death benefit claim progress</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Manage beneficiary nominations &amp; phone contacts</span>
+              </li>
+            </ul>
+            <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+              class="btn btn-amber btn-lg" style="width: 100%;">
+              <span>Log In to Member Portal</span>
+              <span class="material-symbols-outlined">open_in_new</span>
+            </a>
+            <div style="margin-top: 0.85rem; text-align: center;">
+              <a href="./assets/docs/Online_Portal_Guide.pdf" download="Online_Portal_Guide.pdf"
+                style="font-size: 0.85rem; color: var(--color-text-secondary); text-decoration: underline; display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem;">
+                <span class="material-symbols-outlined" style="font-size: 16px; color: var(--color-amber-primary);">help</span>
+                <span>Need help logging in? Download Portal User Guide (PDF)</span>
+              </a>
             </div>
           </div>
-          <div style="background: var(--color-card-subtle); padding: 1.5rem; border-radius: var(--radius-md); border-left: 4px solid var(--color-amber-primary);">
-            <h4 style="font-weight: 700; font-size: 0.95rem; margin-bottom: 0.5rem;">How To Check Via USSD:</h4>
-            <ol style="margin-left: 1.25rem; font-size: 0.88rem; color: var(--color-text-secondary); display: flex; flex-direction: column; gap: 0.4rem;">
-              <li>Dial <strong>*714*55#</strong> on your registered mobile number.</li>
-              <li>Enter your <strong>Staff ID</strong> or <strong>SSNIT Number</strong>.</li>
-              <li>Enter your 4-digit security PIN.</li>
-              <li>Receive an instant SMS with your Tier 2 &amp; Tier 3 balances.</li>
-            </ol>
+
+          <!-- Employer Portal Card -->
+          <div class="bento-card card-accent-top">
+            <div class="bento-card-header">
+              <div class="bento-icon-wrapper navy" style="width: 56px; height: 56px;">
+                <span class="material-symbols-outlined" style="font-size: 28px;">domain</span>
+              </div>
+              <span class="badge-pill badge-navy">Employer Desk</span>
+            </div>
+            <h2 class="headline-lg" style="margin-bottom: 0.75rem;">Employer Administration Portal</h2>
+            <p class="body-md" style="margin-bottom: 1.5rem; flex-grow: 1;">
+              Empowers institutional HR officers, finance accountants, and municipal payroll directors to upload monthly
+              contribution schedules and reconcile records seamlessly.
+            </p>
+            <ul
+              style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem; font-size: 0.9rem; color: var(--color-text-secondary);">
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Bulk Excel/CSV payroll schedule upload</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Automated SSNIT &amp; Staff ID validation check</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>Instant statutory remittance invoice generation</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.5rem;">
+                <span class="material-symbols-outlined"
+                  style="color: var(--color-success); font-size: 18px;">check_circle</span>
+                <span>New staff enrollment &amp; exit notification filing</span>
+              </li>
+            </ul>
+            <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-lg" style="width: 100%;">
+              <span>Log In to Employer Portal</span>
+              <span class="material-symbols-outlined">open_in_new</span>
+            </a>
+            <div style="margin-top: 0.85rem; text-align: center;">
+              <a href="./contact.html"
+                style="font-size: 0.85rem; color: var(--color-text-secondary); text-decoration: underline; display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem;">
+                <span class="material-symbols-outlined" style="font-size: 16px; color: var(--color-primary-navy);">contact_support</span>
+                <span>Need employer onboarding help? Contact Institutional Desk</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Mobile USSD & Shortcode Banner -->
+        <div class="bento-card" style="max-width: 1050px; margin: 2.5rem auto 0 auto;">
+          <div style="display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: center;" class="ussd-grid">
+            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <div class="badge-pill badge-emerald" style="align-self: flex-start;">No Internet Required</div>
+              <h3 class="headline-md">Instant Mobile USSD Balance Service</h3>
+              <p class="body-md">
+                No smartphone or data connection? Check your accumulated Tier 2 and Tier 3 balance directly on your
+                mobile phone from anywhere in Ghana.
+              </p>
+              <div style="display: flex; align-items: baseline; gap: 0.75rem; margin-top: 0.5rem; flex-wrap: wrap;">
+                <span
+                  style="font-size: clamp(1.8rem, 4vw, 2.2rem); font-weight: 800; color: var(--color-primary-navy); letter-spacing: -0.02em;">*714*55#</span>
+                <span class="badge-pill badge-amber">MTN &bull; Telecel &bull; AT</span>
+              </div>
+            </div>
+            <div
+              style="background: var(--color-card-subtle); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--color-amber-primary);">
+              <h4 style="font-weight: 700; font-size: 0.95rem; margin-bottom: 0.5rem;">How To Check Via USSD:</h4>
+              <ol
+                style="margin-left: 1.25rem; font-size: 0.88rem; color: var(--color-text-secondary); display: flex; flex-direction: column; gap: 0.4rem;">
+                <li>Dial <strong>*714*55#</strong> on your registered mobile number.</li>
+                <li>Enter your <strong>Staff ID</strong> or <strong>SSNIT Number</strong>.</li>
+                <li>Enter your 4-digit security PIN.</li>
+                <li>Receive an instant SMS with your Tier 2 &amp; Tier 3 balances.</li>
+              </ol>
+            </div>
           </div>
         </div>
+
       </div>
+    </section>
 
-    </div>
-  </section>
-
-</main>
+  </main>
 
   <!-- INSTITUTIONAL FOOTER -->
   <footer class="footer">
@@ -230,18 +296,21 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
             </div>
           </div>
           <p class="body-md" style="color: var(--color-text-inverse-muted);">
-            Established under Ghanaian law to offer short and long-term financial, pension, and provident fund management services for staff of the Civil Service and Local Government Service of Ghana (CLOGSAG).
+            Established under Ghanaian law to offer short and long-term financial, pension, and provident fund
+            management services for staff of the Civil Service and Local Government Service of Ghana (CLOGSAG).
           </p>
         </div>
 
         <div>
-          <h4 class="footer-heading">Pension Schemes</h4>
+          <h4 class="footer-heading">What We Do</h4>
           <ul class="footer-links">
-            <li><a href="./schemes.html#tier-2">Tier 2 Occupational Scheme</a></li>
-            <li><a href="./schemes.html#tier-3">Tier 3 Provident Fund</a></li>
+            <li><a href="./schemes.html#provident-fund">Provident Fund Management</a></li>
+            <li><a href="./schemes.html#administrative-services">Administrative Services</a></li>
+            <li><a href="./schemes.html#investment-returns">Investment Returns</a></li>
+            <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
+            <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
             <li><a href="./schemes.html#pempamsie">Pempamsie Housing Scheme</a></li>
-            <li><a href="./schemes.html#personal">Personal &amp; Micro Pensions</a></li>
-            <li><a href="./schemes.html#corporate">Corporate Scheme Administration</a></li>
           </ul>
         </div>
 
@@ -258,21 +327,26 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
 
         <div>
           <h4 class="footer-heading">Headquarters</h4>
-          <address style="font-style: normal; display: flex; flex-direction: column; gap: 0.6rem; color: var(--color-text-inverse-muted);">
+          <address
+            style="font-style: normal; display: flex; flex-direction: column; gap: 0.6rem; color: var(--color-text-inverse-muted);">
             <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-              <span class="material-symbols-outlined" style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">location_on</span>
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">location_on</span>
               <span>CLOGSAG Building, Ministries Enclave, Accra, Ghana</span>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
-              <span class="material-symbols-outlined" style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">call</span>
-              <a href="tel:+233302666581">+233 302 666 581</a>
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">call</span>
+              <a href="tel:+233302631583">+233 (0)302 631 583</a>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
-              <span class="material-symbols-outlined" style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">mail</span>
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">mail</span>
               <a href="mailto:info@hedgepensions.com.gh">info@hedgepensions.com.gh</a>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
-              <span class="material-symbols-outlined" style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">schedule</span>
+              <span class="material-symbols-outlined"
+                style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">schedule</span>
               <span>Mon - Fri: 8:00 AM - 5:00 PM</span>
             </div>
           </address>
@@ -310,7 +384,9 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 1rem;">
-        <a href="https://software.hedgepensions.com.gh/member_portal/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;" class="bento-card">
+        <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
           <div style="display: flex; align-items: center; gap: 1rem;">
             <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
               <span class="material-symbols-outlined">person</span>
@@ -323,7 +399,9 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
           <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
         </a>
 
-        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;" class="bento-card">
+        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
           <div style="display: flex; align-items: center; gap: 1rem;">
             <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
               <span class="material-symbols-outlined">domain</span>
@@ -336,19 +414,23 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
           <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
         </a>
 
-        <div style="background: var(--color-amber-light); border-radius: var(--radius-md); padding: 1rem; border: 1px solid rgba(217,119,6,0.2);">
-          <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--color-amber-hover); font-size: 0.9rem;">
+        <div
+          style="background: var(--color-amber-light); border-radius: var(--radius-md); padding: 1rem; border: 1px solid rgba(217,119,6,0.2);">
+          <div
+            style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--color-amber-hover); font-size: 0.9rem;">
             <span class="material-symbols-outlined" style="font-size: 18px;">smartphone</span>
             <span>Mobile USSD &amp; SMS Balance Service</span>
           </div>
           <p class="body-sm" style="color: var(--color-text-secondary); margin-top: 0.25rem;">
-            Members can dial <strong>*714*55#</strong> on MTN, Telecel, or AT from their registered phone to check real-time pension balances.
+            Members can dial <strong>*714*55#</strong> on MTN, Telecel, or AT from their registered phone to check
+            real-time pension balances.
           </p>
         </div>
       </div>
 
       <div style="margin-top: 1.5rem; text-align: center;">
-        <a href="./portal.html" style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
+        <a href="./portal.html"
+          style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
           Need Portal Registration Guide or Password Reset? Learn More &rarr;
         </a>
       </div>
@@ -360,6 +442,7 @@ tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "text-prim
     <span class="material-symbols-outlined">arrow_upward</span>
   </button>
 
-<script src="./assets/js/main.js"></script>
+  <script src="./assets/js/main.js"></script>
 </body>
+
 </html>
