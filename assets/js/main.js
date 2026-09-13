@@ -7,6 +7,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
   initBackToTop();
   initPortalModal();
+  initAnimatedCounters();
+  initCareerStageTabs();
 });
 
 // 1. Navigation & Mobile Drawer
@@ -54,6 +56,14 @@ function initNavigation() {
   if (drawerOverlay) {
     drawerOverlay.addEventListener('click', closeDrawer);
   }
+
+  // Auto-close drawer when any link within it is clicked (supports smooth anchor scrolling)
+  const drawerLinks = document.querySelectorAll('.drawer-nav-link, .drawer-sublink');
+  drawerLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      closeDrawer();
+    });
+  });
 
   // Close on Escape key
   document.addEventListener('keydown', (e) => {
@@ -168,7 +178,78 @@ function showToast(message, icon = 'verified') {
   }, 4000);
 }
 
+// 5. Scroll-Triggered Animated Metric Counters
+function initAnimatedCounters() {
+  const counters = document.querySelectorAll('.js-counter');
+  if (!counters.length) return;
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+        const suffix = el.getAttribute('data-suffix') || '';
+        const duration = 1600;
+        const startTime = performance.now();
+
+        function updateCount(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          // Ease-out expo curve for ultra smooth finish
+          const easeOut = 1 - Math.pow(2, -10 * progress);
+          const currentVal = Math.floor(easeOut * target);
+
+          el.textContent = currentVal.toLocaleString('en-US') + (progress >= 1 ? suffix : '');
+
+          if (progress < 1) {
+            requestAnimationFrame(updateCount);
+          } else {
+            el.textContent = target.toLocaleString('en-US') + suffix;
+          }
+        }
+
+        requestAnimationFrame(updateCount);
+        obs.unobserve(el);
+      }
+    });
+  }, { threshold: 0.25 });
+
+  counters.forEach(c => observer.observe(c));
+}
+
+// 6. Interactive Career-Stage Navigator Tabs
+function initCareerStageTabs() {
+  const tabs = document.querySelectorAll('.career-tab-btn');
+  const panels = document.querySelectorAll('.stage-panel');
+  if (!tabs.length || !panels.length) return;
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', (e) => {
+      e.preventDefault();
+      const stage = tab.getAttribute('data-stage');
+      if (!stage) return;
+
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+
+      panels.forEach(panel => {
+        if (panel.id === `stage-panel-${stage}`) {
+          panel.classList.remove('hidden');
+        } else {
+          panel.classList.add('hidden');
+        }
+      });
+    });
+  });
+}
+
 // Export functions to window for other scripts
 window.showToast = showToast;
 window.openModal = openModal;
 window.closeModal = closeModal;
+window.initAnimatedCounters = initAnimatedCounters;
+window.initCareerStageTabs = initCareerStageTabs;

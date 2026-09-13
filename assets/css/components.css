@@ -849,3 +849,42 @@ input[type="range"]::-moz-range-thumb {
   }
 }
 
+/* 10. CAREER STAGE NAVIGATOR */
+.career-tab-btn {
+  background-color: var(--color-surface-card, #FFFFFF);
+  border: 1.5px solid var(--color-surface-border, #E2E8F0);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.career-tab-btn .tab-icon {
+  background-color: var(--color-surface-container, #F1F5F9);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.career-tab-btn:hover {
+  border-color: rgba(179, 138, 23, 0.45);
+  background-color: rgba(179, 138, 23, 0.04);
+  transform: translateY(-2px);
+}
+
+.career-tab-btn.active {
+  border-color: #B38A17;
+  background-color: rgba(179, 138, 23, 0.08);
+  box-shadow: 0 4px 14px rgba(179, 138, 23, 0.15);
+}
+
+.career-tab-btn.active .tab-icon {
+  background-color: #B38A17;
+  color: #FFFFFF;
+}
+
+.stage-panel {
+  animation: stageFadeIn 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes stageFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+

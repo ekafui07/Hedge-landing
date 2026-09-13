@@ -71,6 +71,28 @@ function initPensionTierEstimator() {
     if (projectedLumpSum) projectedLumpSum.textContent = 'GH₵ ' + totalFV.toLocaleString('en-US');
     if (tier2Portion) tier2Portion.textContent = 'GH₵ ' + fvT2.toLocaleString('en-US');
     if (tier3Portion) tier3Portion.textContent = 'GH₵ ' + fvT3.toLocaleString('en-US');
+
+    // Total actual member cash deposits over the investment horizon
+    const totalDeposits = Math.round(totalMonthly * totalMonths);
+    const totalInterest = Math.max(0, totalFV - totalDeposits);
+    const depositPct = totalFV > 0 ? Math.min(95, Math.max(5, Math.round((totalDeposits / totalFV) * 100))) : 30;
+    const interestPct = 100 - depositPct;
+
+    const barDeposits = document.getElementById('calc-bar-deposits');
+    const barInterest = document.getElementById('calc-bar-interest');
+    const valDeposits = document.getElementById('calc-val-deposits');
+    const valInterest = document.getElementById('calc-val-interest');
+    const pctDeposits = document.getElementById('calc-pct-deposits');
+    const pctInterest = document.getElementById('calc-pct-interest');
+    const insightInterest = document.getElementById('calc-insight-interest');
+
+    if (barDeposits) barDeposits.style.width = depositPct + '%';
+    if (barInterest) barInterest.style.width = interestPct + '%';
+    if (valDeposits) valDeposits.textContent = 'GH₵ ' + totalDeposits.toLocaleString('en-US');
+    if (valInterest) valInterest.textContent = 'GH₵ ' + totalInterest.toLocaleString('en-US');
+    if (pctDeposits) pctDeposits.textContent = depositPct + '%';
+    if (pctInterest) pctInterest.textContent = interestPct + '%';
+    if (insightInterest) insightInterest.textContent = 'GH₵ ' + totalInterest.toLocaleString('en-US');
   }
 
   /**
