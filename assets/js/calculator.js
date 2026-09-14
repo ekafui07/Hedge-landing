@@ -1,81 +1,114 @@
 /**
- * HEDGE PENSIONS TRUST - PENSION TIER RETURNS ESTIMATOR
- * Actuarial Compounding Future Value Calculator (Vanilla JS)
+ * HEDGE PENSIONS TRUST - TIER 3 PROVIDENT FUND & EXIT PAYOUT ESTIMATOR
+ * Actuarial Compounding Future Value & Tax Shield Calculator (Vanilla JS)
+ *
+ * Tier 3 voluntary contributions qualify for statutory tax-exempt relief
+ * between 5.0% (minimum tax-free) and 16.5% (maximum tax relief) of basic salary
+ * under the National Pensions Act (Act 766) & Income Tax Act (Act 896).
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  initPensionTierEstimator();
+  initTier3PensionEstimator();
 });
 
-// Also initialize immediately if DOM is already ready
 if (document.readyState === 'interactive' || document.readyState === 'complete') {
-  initPensionTierEstimator();
+  initTier3PensionEstimator();
 }
 
-function initPensionTierEstimator() {
-  const salaryInput = document.getElementById('salary-input') || document.getElementById('calcSalarySlider') || document.getElementById('salary-slider');
-  const yearsInput = document.getElementById('years-input') || document.getElementById('calcYearsSlider') || document.getElementById('years-slider');
-  const tier3Input = document.getElementById('tier3-input') || document.getElementById('calcTier3Slider') || document.getElementById('tier3-slider');
+function initTier3PensionEstimator() {
+  const salaryInput = document.getElementById('salary-input') || document.getElementById('calcSalarySlider');
+  const tier3Input = document.getElementById('tier3-input') || document.getElementById('calcTier3Slider');
+  const yieldInput = document.getElementById('yield-input');
+  const yearsInput = document.getElementById('years-input') || document.getElementById('calcYearsSlider');
 
-  const salaryDisplay = document.getElementById('salary-val') || document.getElementById('calcSalaryVal');
-  const yearsDisplay = document.getElementById('years-val') || document.getElementById('calcYearsVal');
-  const tier3Display = document.getElementById('tier3-val') || document.getElementById('calcTier3Val');
+  const projectedLumpSum = document.getElementById('projected-lump');
+  const monthlyDepositTotal = document.getElementById('monthly-deposit-total');
+  const taxShieldTotal = document.getElementById('tax-shield-total');
+  const t3PrincipalTotal = document.getElementById('t3-principal-total') || document.getElementById('calc-val-deposits');
+  const t3InterestTotal = document.getElementById('t3-interest-total') || document.getElementById('calc-val-interest');
+  const t2ParallelTotal = document.getElementById('t2-parallel-total') || document.getElementById('t2-portion');
+  const calcAssumptionText = document.getElementById('calc-assumption-text');
 
-  const projectedLumpSum = document.getElementById('projected-lump') || document.getElementById('calcProjectedLumpSum');
-  const tier2Portion = document.getElementById('t2-portion') || document.getElementById('calcTier2Portion');
-  const tier3Portion = document.getElementById('t3-portion') || document.getElementById('calcTier3Portion');
-  const monthlyDepositTotal = document.getElementById('monthly-deposit-total') || document.getElementById('calcMonthlyDepositTotal');
+  // Keep legacy element handles so any legacy layout stays intact
+  const tier2Portion = document.getElementById('t2-portion');
+  const tier3Portion = document.getElementById('t3-portion');
 
   if (!salaryInput || !yearsInput || !tier3Input) return;
 
-  // Prevent double binding if called multiple times
   if (salaryInput.dataset.calcBound === 'true') return;
   salaryInput.dataset.calcBound = 'true';
 
   function calculate() {
     const salary = Math.max(0, parseFloat(salaryInput.value) || 0);
-    const years = Math.max(1, parseFloat(yearsInput.value) || 1);
     const tier3Pct = Math.max(0, parseFloat(tier3Input.value) || 0);
+    const annualYieldPct = Math.max(1, parseFloat(yieldInput ? yieldInput.value : 16.5) || 16.5);
+    const years = Math.max(1, parseFloat(yearsInput.value) || 1);
 
-    // Display formatted values if badges exist
-    if (salaryDisplay) salaryDisplay.textContent = 'GH₵ ' + salary.toLocaleString('en-US');
-    if (yearsDisplay) yearsDisplay.textContent = years + (years === 1 ? ' Year' : ' Years');
-    if (tier3Display) tier3Display.textContent = tier3Pct.toFixed(1) + '%';
-
-    // Monthly Contributions
-    // Tier 2: 5% statutory under Act 766
-    const monthlyT2 = salary * 0.05;
-    // Tier 3: Voluntary personal contribution
-    const monthlyT3 = salary * (tier3Pct / 100);
-    const totalMonthly = monthlyT2 + monthlyT3;
-
-    if (monthlyDepositTotal) {
-      monthlyDepositTotal.textContent = 'GH₵ ' + Math.round(totalMonthly).toLocaleString('en-US') + ' / month';
-    }
-
-    // Conservative annualized compounding return: 12.5% p.a.
-    const annualRate = 0.125;
-    const monthlyRate = annualRate / 12;
+    const annualRate = annualYieldPct / 100.0;
+    const monthlyRate = annualRate / 12.0;
     const totalMonths = years * 12;
 
-    // Future Value Formula: FV = P * [((1 + r)^n - 1) / r]
-    function computeFV(monthlyDeposit) {
-      if (monthlyDeposit <= 0) return 0;
-      return monthlyDeposit * ((Math.pow(1 + monthlyRate, totalMonths) - 1) / monthlyRate);
+    // Monthly Tier 3 Voluntary Contribution
+    const monthlyT3 = salary * (tier3Pct / 100.0);
+
+    // Monthly Tier 2 Statutory (5% under Act 766) for parallel retirement benefit
+    const monthlyT2 = salary * 0.05;
+
+    // Ordinary Annuity Future Value formula: FV = P * [((1 + r)^n - 1) / r]
+    function computeFV(pmt) {
+      if (pmt <= 0) return 0;
+      return pmt * ((Math.pow(1 + monthlyRate, totalMonths) - 1) / monthlyRate);
     }
 
-    const fvT2 = Math.round(computeFV(monthlyT2));
     const fvT3 = Math.round(computeFV(monthlyT3));
-    const totalFV = fvT2 + fvT3;
+    const fvT2 = Math.round(computeFV(monthlyT2));
 
-    if (projectedLumpSum) projectedLumpSum.textContent = 'GH₵ ' + totalFV.toLocaleString('en-US');
-    if (tier2Portion) tier2Portion.textContent = 'GH₵ ' + fvT2.toLocaleString('en-US');
-    if (tier3Portion) tier3Portion.textContent = 'GH₵ ' + fvT3.toLocaleString('en-US');
+    // Principal cash deposits and pure compounding interest yield
+    const totalDeposits = Math.round(monthlyT3 * totalMonths);
+    const totalInterest = Math.max(0, fvT3 - totalDeposits);
 
-    // Total actual member cash deposits over the investment horizon
-    const totalDeposits = Math.round(totalMonthly * totalMonths);
-    const totalInterest = Math.max(0, totalFV - totalDeposits);
-    const depositPct = totalFV > 0 ? Math.min(95, Math.max(5, Math.round((totalDeposits / totalFV) * 100))) : 30;
+    // Monthly PAYE Tax Shield Savings (approx 25% marginal income tax relief in Ghana)
+    const monthlyTaxRelief = Math.round(monthlyT3 * 0.25);
+
+    // Update Main Hero Exit Payout
+    if (projectedLumpSum) {
+      projectedLumpSum.textContent = 'GH₵ ' + fvT3.toLocaleString('en-US');
+    }
+
+    // Dynamic Assumption Subtitle
+    if (calcAssumptionText) {
+      calcAssumptionText.textContent = `Based on ${annualYieldPct.toFixed(1)}% p.a. compound yield over ${years} year${years === 1 ? '' : 's'} of contributions`;
+    }
+
+    // Monthly Metrics
+    if (monthlyDepositTotal) {
+      monthlyDepositTotal.textContent = 'GH₵ ' + Math.round(monthlyT3).toLocaleString('en-US') + ' / month';
+    }
+    if (taxShieldTotal) {
+      taxShieldTotal.textContent = 'GH₵ ' + monthlyTaxRelief.toLocaleString('en-US') + ' / month saved';
+    }
+
+    // Grid Metrics
+    if (t3PrincipalTotal) {
+      t3PrincipalTotal.textContent = 'GH₵ ' + totalDeposits.toLocaleString('en-US');
+    }
+    if (t3InterestTotal) {
+      t3InterestTotal.textContent = 'GH₵ ' + totalInterest.toLocaleString('en-US');
+    }
+    if (t2ParallelTotal) {
+      t2ParallelTotal.textContent = 'GH₵ ' + fvT2.toLocaleString('en-US');
+    }
+
+    // Legacy Fallbacks
+    if (tier2Portion) {
+      tier2Portion.textContent = 'GH₵ ' + fvT2.toLocaleString('en-US');
+    }
+    if (tier3Portion) {
+      tier3Portion.textContent = 'GH₵ ' + fvT3.toLocaleString('en-US');
+    }
+
+    // Ratios & Progress Bar
+    const depositPct = fvT3 > 0 ? Math.min(95, Math.max(5, Math.round((totalDeposits / fvT3) * 100))) : 25;
     const interestPct = 100 - depositPct;
 
     const barDeposits = document.getElementById('calc-bar-deposits');
@@ -95,11 +128,6 @@ function initPensionTierEstimator() {
     if (insightInterest) insightInterest.textContent = 'GH₵ ' + totalInterest.toLocaleString('en-US');
   }
 
-  /**
-   * Synchronize preset chips with the input value:
-   * - If the typed value matches a preset chip's data-val, select ONLY that chip.
-   * - If the user enters a custom amount that does NOT match any preset, UNSELECT all preset chips.
-   */
   function syncChips(selector, inputEl) {
     const chips = document.querySelectorAll(selector);
     if (!chips.length || !inputEl) return;
@@ -107,7 +135,7 @@ function initPensionTierEstimator() {
 
     chips.forEach(chip => {
       const chipVal = parseFloat(chip.getAttribute('data-val'));
-      if (!isNaN(currentVal) && !isNaN(chipVal) && currentVal === chipVal) {
+      if (!isNaN(currentVal) && !isNaN(chipVal) && Math.abs(currentVal - chipVal) < 0.01) {
         chip.classList.add('chip-active');
         chip.setAttribute('aria-pressed', 'true');
       } else {
@@ -120,25 +148,28 @@ function initPensionTierEstimator() {
   function handleInputChange() {
     calculate();
     syncChips('.js-salary-chip', salaryInput);
-    syncChips('.js-years-chip', yearsInput);
     syncChips('.js-tier3-chip', tier3Input);
+    if (yieldInput) syncChips('.js-yield-chip', yieldInput);
+    syncChips('.js-years-chip', yearsInput);
   }
 
-  // Event Listeners for real-time keystroke and change updates
-  ['input', 'change', 'keyup'].forEach(evt => {
-    salaryInput.addEventListener(evt, handleInputChange);
-    yearsInput.addEventListener(evt, handleInputChange);
-    tier3Input.addEventListener(evt, handleInputChange);
+  // Real-time Event Listeners
+  [salaryInput, tier3Input, yieldInput, yearsInput].forEach(el => {
+    if (!el) return;
+    ['input', 'change', 'keyup'].forEach(evt => {
+      el.addEventListener(evt, handleInputChange);
+    });
   });
 
-  // Preset Buttons for quick selection
+  // Preset Buttons Setup
   const setupPresetChips = (selector, targetInput) => {
+    if (!targetInput) return;
     const chips = document.querySelectorAll(selector);
     chips.forEach(chip => {
       chip.addEventListener('click', (e) => {
         e.preventDefault();
         const val = chip.getAttribute('data-val');
-        if (val !== null && targetInput) {
+        if (val !== null) {
           targetInput.value = val;
           handleInputChange();
         }
@@ -147,38 +178,9 @@ function initPensionTierEstimator() {
   };
 
   setupPresetChips('.js-salary-chip', salaryInput);
-  setupPresetChips('.js-years-chip', yearsInput);
   setupPresetChips('.js-tier3-chip', tier3Input);
-
-  // Legacy preset support
-  const legacyPresetButtons = document.querySelectorAll('.js-calc-preset');
-  legacyPresetButtons.forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      const s = btn.getAttribute('data-salary');
-      const y = btn.getAttribute('data-years');
-      const t = btn.getAttribute('data-t3');
-
-      if (s) salaryInput.value = s;
-      if (y) yearsInput.value = y;
-      if (t) tier3Input.value = t;
-
-      legacyPresetButtons.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      handleInputChange();
-    });
-  });
-
-  // Action Button
-  const requestConsultationBtn = document.getElementById('calcConsultationBtn');
-  if (requestConsultationBtn) {
-    requestConsultationBtn.addEventListener('click', () => {
-      if (typeof window.showToast === 'function') {
-        window.showToast('Pension consultation request queued! Our certified trustee advisor will reach out to you within 24 hours.', 'check_circle');
-      }
-    });
-  }
+  setupPresetChips('.js-yield-chip', yieldInput);
+  setupPresetChips('.js-years-chip', yearsInput);
 
   // Initial Calculation & Selection Sync
   handleInputChange();

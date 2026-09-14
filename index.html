@@ -717,18 +717,21 @@
           </div>
         </div>
       </section>
-      <!-- Interactive Retirement Growth Estimator -->
+      <!-- Interactive Tier 3 Retirement & Scheme Exit Growth Estimator -->
       <section class="w-full bg-surface-container-lowest py-20" id="growth-estimator">
         <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
-          <div class="p-8 lg:p-12 rounded-3xl bg-surface-card shadow-xl">
+          <div class="p-8 lg:p-12 rounded-3xl bg-surface-card shadow-xl border border-surface-container-high/40">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               <!-- Simulator Form Controls -->
               <div class="lg:col-span-6 flex flex-col gap-6">
                 <div class="flex flex-col gap-2">
-                  <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider font-semibold">Actuarial Pension Calculator</span>
-                  <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">Hedge Pensions Pensions Tier Returns Estimator</h2>
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase tracking-wider">Actuarial Tier 3 Calculator</span>
+                    <span class="text-xs text-text-muted font-medium">Act 766 &amp; Act 896 Tax Shield</span>
+                  </div>
+                  <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">Tier 3 Wealth Accumulator &amp; Scheme Exit Estimator</h2>
                   <p class="font-body-md text-body-md text-text-secondary">
-                    Enter your monthly basic salary and retirement horizon below to project your statutory Tier 2 lump sum and optional Tier 3 voluntary returns.
+                    Under Ghana's pensions framework, Tier 3 voluntary contributions qualify for a statutory tax-exempt relief from a minimum of 5% up to 16.5% of your basic salary. Model your monthly contributions, compounding yield, and total lump sum received upon scheme exit.
                   </p>
                 </div>
                 
@@ -738,7 +741,7 @@
                     <label class="font-label-md text-label-md text-text-primary font-semibold" for="salary-input">
                       Monthly Basic Salary (GH₵)
                     </label>
-                    <span class="text-xs text-text-muted font-medium">Act 766 Tier 2: 5%</span>
+                    <span class="text-xs text-text-muted font-medium">Ghana Basic Payroll</span>
                   </div>
                   <div class="relative flex items-center">
                     <span class="absolute left-4 text-text-secondary font-bold text-base pointer-events-none select-none">GH₵</span>
@@ -765,13 +768,84 @@
                   </div>
                 </div>
 
-                <!-- Input 2: Years to Retirement -->
+                <!-- Input 2: Tier 3 Voluntary Contribution Rate (%) -->
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="tier3-input">
+                      Voluntary Tier 3 Contribution Rate (%)
+                    </label>
+                    <span class="text-xs text-brand-gold-deep font-semibold">Min: 5% Tax-Free — Max Relief: 16.5%</span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <input
+                      type="number"
+                      id="tier3-input"
+                      name="tier3"
+                      min="1"
+                      max="50"
+                      step="0.5"
+                      value="10.0"
+                      class="w-full pl-4 pr-16 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
+                      placeholder="e.g. 10.0"
+                      aria-label="Voluntary Tier 3 Contribution Percentage"
+                    />
+                    <span class="absolute right-4 text-text-secondary font-semibold text-base pointer-events-none select-none">%</span>
+                  </div>
+                  <!-- Quick Preset Chips -->
+                  <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
+                    <span class="text-text-muted font-medium mr-1">Quick select:</span>
+                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="5.0">5.0% (Min Tax-Free)</button>
+                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="8.0">8.0%</button>
+                    <button type="button" class="calc-preset-chip js-tier3-chip chip-active" data-val="10.0">10.0%</button>
+                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="16.5">16.5% (Max Tax Relief)</button>
+                  </div>
+                  <p class="text-[11px] text-text-muted mt-0.5">
+                    Contributions up to 16.5% are 100% exempt from personal income tax (PAYE).
+                  </p>
+                </div>
+
+                <!-- Input 3: Compounding Annual Yield Form (%) -->
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="yield-input">
+                      Expected Compounding Annual Yield (%)
+                    </label>
+                    <span class="text-xs text-brand-gold-deep font-semibold">Max Benchmark: 16.5% p.a.</span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <input
+                      type="number"
+                      id="yield-input"
+                      name="yield"
+                      min="5"
+                      max="30"
+                      step="0.5"
+                      value="16.5"
+                      class="w-full pl-4 pr-16 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
+                      placeholder="e.g. 16.5"
+                      aria-label="Expected Compounding Annual Yield Percentage"
+                    />
+                    <span class="absolute right-4 text-text-secondary font-semibold text-base pointer-events-none select-none">%</span>
+                  </div>
+                  <!-- Quick Preset Chips -->
+                  <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
+                    <span class="text-text-muted font-medium mr-1">Quick select:</span>
+                    <button type="button" class="calc-preset-chip js-yield-chip" data-val="12.5">12.5% (Conservative)</button>
+                    <button type="button" class="calc-preset-chip js-yield-chip" data-val="14.5">14.5% (Average)</button>
+                    <button type="button" class="calc-preset-chip js-yield-chip chip-active" data-val="16.5">16.5% (Max Historical Yield)</button>
+                  </div>
+                  <p class="text-[11px] text-text-muted mt-0.5">
+                    Tier 3 funds are actively managed by Hedge with daily interest compounding.
+                  </p>
+                </div>
+
+                <!-- Input 4: Years Until Scheme Exit -->
                 <div class="flex flex-col gap-2">
                   <div class="flex items-center justify-between">
                     <label class="font-label-md text-label-md text-text-primary font-semibold" for="years-input">
-                      Years Until Retirement
+                      Contribution Horizon / Years Until Scheme Exit
                     </label>
-                    <span class="text-xs text-text-muted font-medium">Standard Retirement Age: 60</span>
+                    <span class="text-xs text-text-muted font-medium">Determines Final Payout</span>
                   </div>
                   <div class="relative flex items-center">
                     <input
@@ -781,85 +855,64 @@
                       min="1"
                       max="45"
                       step="1"
-                      value="18"
+                      value="10"
                       class="w-full pl-4 pr-20 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
-                      placeholder="e.g. 18"
-                      aria-label="Years Until Retirement"
+                      placeholder="e.g. 10"
+                      aria-label="Years Until Scheme Exit"
                     />
                     <span class="absolute right-4 text-text-secondary font-semibold text-sm pointer-events-none select-none">Years</span>
                   </div>
                   <!-- Quick Preset Chips -->
                   <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
                     <span class="text-text-muted font-medium mr-1">Quick select:</span>
-                    <button type="button" class="calc-preset-chip js-years-chip" data-val="5">5 Yrs</button>
-                    <button type="button" class="calc-preset-chip js-years-chip" data-val="10">10 Yrs</button>
-                    <button type="button" class="calc-preset-chip js-years-chip chip-active" data-val="18">18 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="5">5 Yrs (Vesting)</button>
+                    <button type="button" class="calc-preset-chip js-years-chip chip-active" data-val="10">10 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="15">15 Yrs</button>
+                    <button type="button" class="calc-preset-chip js-years-chip" data-val="20">20 Yrs</button>
                     <button type="button" class="calc-preset-chip js-years-chip" data-val="25">25 Yrs</button>
-                    <button type="button" class="calc-preset-chip js-years-chip" data-val="30">30 Yrs</button>
                   </div>
-                </div>
-
-                <!-- Input 3: Tier 3 Voluntary % -->
-                <div class="flex flex-col gap-2">
-                  <div class="flex items-center justify-between">
-                    <label class="font-label-md text-label-md text-text-primary font-semibold" for="tier3-input">
-                      Voluntary Tier 3 Contribution Rate (%)
-                    </label>
-                    <span class="text-xs text-brand-gold-deep font-semibold">Max Tax Shield: 16.5%</span>
-                  </div>
-                  <div class="relative flex items-center">
-                    <input
-                      type="number"
-                      id="tier3-input"
-                      name="tier3"
-                      min="0"
-                      max="50"
-                      step="0.5"
-                      value="5.0"
-                      class="w-full pl-4 pr-16 py-3.5 bg-surface-canvas rounded-xl border border-surface-container-high focus:border-brand-gold-deep focus:ring-2 focus:ring-brand-gold-deep/20 text-text-primary font-stat-numeric text-lg sm:text-xl font-bold transition-all outline-none"
-                      placeholder="e.g. 5.0"
-                      aria-label="Voluntary Tier 3 Contribution Percentage"
-                    />
-                    <span class="absolute right-4 text-text-secondary font-semibold text-base pointer-events-none select-none">%</span>
-                  </div>
-                  <!-- Quick Preset Chips -->
-                  <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs">
-                    <span class="text-text-muted font-medium mr-1">Quick select:</span>
-                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="0">0% (Tier 2 only)</button>
-                    <button type="button" class="calc-preset-chip js-tier3-chip chip-active" data-val="5.0">5.0%</button>
-                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="10.0">10.0%</button>
-                    <button type="button" class="calc-preset-chip js-tier3-chip" data-val="16.5">16.5% (Max Relief)</button>
-                  </div>
+                  <p class="text-[11px] text-text-muted mt-0.5">
+                    Your contribution period determines the final amount you receive upon scheme exit or retirement.
+                  </p>
                 </div>
               </div>
+
               <!-- Dynamic Results Box -->
               <div
-                class="lg:col-span-6 p-8 lg:p-10 rounded-2xl bg-primary-container text-on-primary flex flex-col justify-between gap-8 shadow-inner">
+                class="lg:col-span-6 p-8 lg:p-10 rounded-2xl bg-primary-container text-on-primary flex flex-col justify-between gap-6 shadow-inner">
                 <div class="flex items-center justify-between">
                   <span
                     class="font-label-caps text-label-caps text-brand-gold-bright uppercase tracking-wider">Projected
-                    Lump Sum Payout</span>
-                  <span class="material-symbols-outlined text-brand-gold-bright text-[22px]">savings</span>
+                    Tier 3 Exit Payout</span>
+                  <span class="material-symbols-outlined text-brand-gold-bright text-[24px]">savings</span>
                 </div>
-                <div class="flex flex-col gap-2">
-                  <span class="text-xs text-on-primary-container">Estimated Tax-Free Cash at Age 60</span>
+                <div class="flex flex-col gap-1.5">
+                  <span class="text-xs text-on-primary-container font-medium">Estimated 100% Tax-Free Lump Sum Upon Exit</span>
                   <span
                     class="font-stat-numeric text-[36px] sm:text-[44px] leading-tight font-extrabold text-on-primary tracking-tight"
-                    id="projected-lump">GH₵ 522,784</span>
-                  <span class="text-xs text-on-primary-container">Assuming 12.5% conservative historical compounding
-                    yield</span>
+                    id="projected-lump">GH₵ 196,124</span>
+                  <span class="text-xs text-on-primary-container" id="calc-assumption-text">Based on 16.5% p.a. compound yield over 10 years of contributions</span>
                 </div>
-                <!-- Mini Breakdown Grid -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 pt-4">
-                  <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col">
-                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Tier 2
-                      Occupational</span>
-                    <span class="text-lg font-bold text-on-primary" id="t2-portion">GH₵ 261,392</span>
+
+                <!-- Mini Breakdown Grid: Monthly Deposit, Tax Shield, Contributions, Interest -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                  <div class="p-3.5 rounded-xl bg-surface-container-highest/15 flex flex-col gap-1">
+                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Monthly Voluntary Deposit</span>
+                    <span class="text-lg font-bold text-on-primary" id="monthly-deposit-total">GH₵ 650 / month</span>
                   </div>
-                  <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col">
-                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Tier 3 Voluntary
-                      Fund</span>
-                    <span class="text-lg font-bold text-brand-gold-bright" id="t3-portion">GH₵ 261,392</span>
+                  <div class="p-3.5 rounded-xl bg-surface-container-highest/15 flex flex-col gap-1">
+                    <span class="text-[11px] text-brand-gold-bright uppercase font-semibold flex items-center gap-1">
+                      <span class="material-symbols-outlined text-[14px]">shield</span> Monthly Tax Shield
+                    </span>
+                    <span class="text-lg font-bold text-brand-gold-bright" id="tax-shield-total">GH₵ 163 / month saved</span>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col gap-1">
+                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Your Total Deposits</span>
+                    <span class="text-base font-bold text-on-primary" id="t3-principal-total">GH₵ 78,000</span>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-surface-container-highest/10 flex flex-col gap-1">
+                    <span class="text-[11px] text-on-primary-container uppercase font-semibold">Hedge Compound Yield</span>
+                    <span class="text-base font-bold text-brand-gold-bright" id="t3-interest-total">GH₵ 118,124</span>
                   </div>
                 </div>
 
@@ -868,39 +921,42 @@
                   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs">
                     <span class="text-on-primary-container flex items-center gap-1.5 font-medium">
                       <span class="w-2.5 h-2.5 rounded-full bg-white/40 inline-block"></span>
-                      Your Contributions: <strong class="text-on-primary ml-0.5 font-bold" id="calc-val-deposits">GH₵ 140,400</strong> (<span id="calc-pct-deposits">27%</span>)
+                      Your Contributions: <strong class="text-on-primary ml-0.5 font-bold" id="calc-val-deposits">GH₵ 78,000</strong> (<span id="calc-pct-deposits">40%</span>)
                     </span>
                     <span class="text-brand-gold-bright flex items-center gap-1.5 font-medium">
                       <span class="w-2.5 h-2.5 rounded-full bg-brand-gold-bright inline-block"></span>
-                      Hedge Compound Yield: <strong class="text-brand-gold-bright ml-0.5 font-bold" id="calc-val-interest">GH₵ 382,384</strong> (<span id="calc-pct-interest">73%</span>)
+                      Compound Yield: <strong class="text-brand-gold-bright ml-0.5 font-bold" id="calc-val-interest">GH₵ 118,124</strong> (<span id="calc-pct-interest">60%</span>)
                     </span>
                   </div>
                   <!-- Stacked Progress Bar -->
                   <div class="w-full h-3.5 bg-black/40 rounded-full overflow-hidden flex p-0.5 border border-white/15">
-                    <div id="calc-bar-deposits" class="h-full bg-white/40 rounded-l-full transition-all duration-500" style="width: 27%;"></div>
-                    <div id="calc-bar-interest" class="h-full bg-gradient-to-r from-brand-gold-bright to-brand-gold-deep rounded-r-full transition-all duration-500 shadow-sm" style="width: 73%;"></div>
+                    <div id="calc-bar-deposits" class="h-full bg-white/40 rounded-l-full transition-all duration-500" style="width: 40%;"></div>
+                    <div id="calc-bar-interest" class="h-full bg-gradient-to-r from-brand-gold-bright to-brand-gold-deep rounded-r-full transition-all duration-500 shadow-sm" style="width: 60%;"></div>
                   </div>
                   <!-- Dynamic Revelation Callout -->
                   <div class="flex items-start gap-2 pt-1 text-[11px] text-surface-dim leading-relaxed">
                     <span class="material-symbols-outlined text-brand-gold-bright text-sm shrink-0 mt-0.5">insights</span>
                     <span>
-                      Over <strong class="text-brand-gold-bright font-bold" id="calc-insight-interest">GH₵ 382,384</strong> of your projected payout is generated purely through <strong class="text-surface-container-lowest">Hedge's compound investment yield</strong>—multiplying your actual payroll deductions.
+                      Over <strong class="text-brand-gold-bright font-bold" id="calc-insight-interest">GH₵ 118,124</strong> of your projected exit payout is generated purely through <strong class="text-surface-container-lowest">Hedge's compound investment yield</strong>—multiplying your actual payroll contributions.
                     </span>
                   </div>
                 </div>
 
-                <!-- Combined Monthly Contribution Banner -->
-                <div class="p-3 rounded-xl bg-surface-container-highest/10 flex items-center justify-between text-xs">
-                  <span class="text-on-primary-container font-medium">Combined Monthly Contribution:</span>
-                  <span class="font-bold text-on-primary" id="monthly-deposit-total">GH₵ 650 / month</span>
+                <!-- Parallel Statutory Tier 2 Information Banner -->
+                <div class="p-3.5 rounded-xl bg-surface-container-highest/15 border border-white/10 flex items-start gap-2.5 text-xs">
+                  <span class="material-symbols-outlined text-brand-gold-bright text-base shrink-0 mt-0.5">verified_user</span>
+                  <div class="text-on-primary-container leading-relaxed">
+                    <strong class="text-on-primary">Statutory Tier 2 Parallel Growth:</strong> In addition to your Tier 3 voluntary fund, your mandatory 5% Tier 2 occupational pension compounds in parallel towards an estimated <strong class="text-brand-gold-bright" id="t2-parallel-total">GH₵ 98,062</strong> lump sum for statutory retirement.
+                  </div>
                 </div>
+
                 <!-- Action Prompt -->
-                <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
-                  <a class="w-full sm:w-auto text-center px-6 py-3 rounded-lg bg-brand-gold-deep text-on-primary font-label-md text-label-md hover:bg-secondary transition-colors font-bold shadow-sm"
+                <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
+                  <a class="w-full sm:w-auto text-center px-6 py-3.5 rounded-lg bg-brand-gold-deep text-on-primary font-label-md text-label-md hover:bg-secondary transition-colors font-bold shadow-sm"
                     href="./contact.html#inquiry-form">
-                    Lock in This Plan Today
+                    Enroll in Tier 3 Scheme Today
                   </a>
-                  <span class="text-xs text-on-primary-container">Certified by HPT Actuarial Office</span>
+                  <span class="text-xs text-on-primary-container">Certified by NPRA Licensed Trustee</span>
                 </div>
               </div>
             </div>
