@@ -631,7 +631,7 @@ input[type="range"]::-moz-range-thumb {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1.5rem;
+  padding: 16px;
   opacity: 0;
   visibility: hidden;
   transition: all var(--transition-normal);
@@ -645,10 +645,11 @@ input[type="range"]::-moz-range-thumb {
 .modal-dialog {
   background: #FFFFFF;
   border-radius: var(--radius-xl);
-  max-width: 600px;
   width: 100%;
-  max-height: 90vh;
+  max-width: 600px;
+  max-height: 90dvh;
   overflow-y: auto;
+  overscroll-behavior: contain;
   box-shadow: var(--shadow-elevated);
   transform: translateY(20px) scale(0.97);
   transition: transform var(--transition-bounce);
@@ -664,8 +665,8 @@ input[type="range"]::-moz-range-thumb {
   position: absolute;
   top: 1.25rem;
   right: 1.25rem;
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-full);
   border: 1px solid var(--color-border);
   background: var(--color-card-subtle);
@@ -680,6 +681,83 @@ input[type="range"]::-moz-range-thumb {
 .modal-close-btn:hover {
   background: #FFFFFF;
   color: var(--color-primary-navy);
+}
+
+.portal-link-row {
+  min-height: 64px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.portal-link-content {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.portal-link-content .bento-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+}
+
+.portal-link-copy {
+  min-width: 0;
+  text-align: left;
+}
+
+.portal-link-title {
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--color-primary-navy);
+  overflow-wrap: anywhere;
+}
+
+.portal-link-description {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.portal-link-arrow {
+  flex: 0 0 auto;
+  color: var(--color-amber-primary);
+}
+
+.portal-link-row:focus-visible,
+.modal-close-btn:focus-visible,
+.ussd-dial-link:focus-visible,
+.portal-guide-link:focus-visible {
+  outline: 3px solid rgba(217, 119, 6, 0.55);
+  outline-offset: 3px;
+}
+
+.portal-link-row:active,
+.modal-close-btn:active,
+.ussd-dial-link:active {
+  transform: scale(0.98);
+}
+
+.ussd-dial-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-primary-navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* 11. TOAST NOTIFICATION */
@@ -753,18 +831,31 @@ input[type="range"]::-moz-range-thumb {
 
   /* Modals */
   .modal-overlay {
-    padding: 0.85rem;
+    padding: 16px;
   }
 
   .modal-dialog {
     padding: 1.35rem 1.15rem;
     border-radius: var(--radius-lg);
-    max-height: 88vh;
+    max-height: 90dvh;
   }
 
   .modal-close-btn {
-    top: 0.85rem;
-    right: 0.85rem;
+    top: 0.75rem;
+    right: 0.75rem;
+  }
+
+  #portalModal .modal-dialog > div:first-of-type {
+    padding-right: 3rem;
+  }
+
+  #portalModal .portal-link-row {
+    gap: 8px;
+    padding: 14px 12px;
+  }
+
+  #portalModal .portal-link-content {
+    gap: 8px;
   }
 
   /* Mobile Form Controls: Prevent iOS Safari Auto-Zoom with 16px font-size */
@@ -831,6 +922,11 @@ input[type="range"]::-moz-range-thumb {
     padding: 1.25rem 1rem;
   }
 
+  #portalModal .portal-link-title,
+  #portalModal .portal-link-description {
+    overflow-wrap: anywhere;
+  }
+
   .calc-inputs-panel,
   .calc-results-panel {
     padding: 1.35rem 1rem;
@@ -850,42 +946,4 @@ input[type="range"]::-moz-range-thumb {
   }
 }
 
-/* 10. CAREER STAGE NAVIGATOR */
-.career-tab-btn {
-  background-color: var(--color-surface-card, #FFFFFF);
-  border: 1.5px solid var(--color-surface-border, #E2E8F0);
-  cursor: pointer;
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.career-tab-btn .tab-icon {
-  background-color: var(--color-surface-container, #F1F5F9);
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.career-tab-btn:hover {
-  border-color: rgba(179, 138, 23, 0.45);
-  background-color: rgba(179, 138, 23, 0.04);
-  transform: translateY(-2px);
-}
-
-.career-tab-btn.active {
-  border-color: #B38A17;
-  background-color: rgba(179, 138, 23, 0.08);
-  box-shadow: 0 4px 14px rgba(179, 138, 23, 0.15);
-}
-
-.career-tab-btn.active .tab-icon {
-  background-color: #B38A17;
-  color: #FFFFFF;
-}
-
-.stage-panel {
-  animation: stageFadeIn 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-@keyframes stageFadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
-}
 

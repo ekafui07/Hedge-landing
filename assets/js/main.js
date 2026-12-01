@@ -8,7 +8,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initBackToTop();
   initPortalModal();
   initAnimatedCounters();
-  initCareerStageTabs();
 });
 
 // 1. Navigation & Mobile Drawer
@@ -118,7 +117,7 @@ function initPortalModal() {
   portalTriggers.forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
-      openModal(portalModal);
+      openModal(portalModal, btn);
     });
   });
 
@@ -137,10 +136,16 @@ function initPortalModal() {
   }
 }
 
-function openModal(modal) {
+function openModal(modal, trigger) {
   if (modal) {
+    openModal.previousTrigger = trigger || document.activeElement;
     modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    requestAnimationFrame(() => {
+      const closeButton = modal.querySelector('.modal-close-btn');
+      (closeButton || modal.querySelector('.modal-dialog') || modal).focus();
+    });
   }
 }
 
@@ -148,7 +153,12 @@ function closeModal(modal) {
   const activeModal = modal || document.querySelector('.modal-overlay.open');
   if (activeModal) {
     activeModal.classList.remove('open');
+    activeModal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (openModal.previousTrigger && document.contains(openModal.previousTrigger)) {
+      openModal.previousTrigger.focus();
+    }
+    openModal.previousTrigger = null;
   }
 }
 
@@ -217,39 +227,8 @@ function initAnimatedCounters() {
   counters.forEach(c => observer.observe(c));
 }
 
-// 6. Interactive Career-Stage Navigator Tabs
-function initCareerStageTabs() {
-  const tabs = document.querySelectorAll('.career-tab-btn');
-  const panels = document.querySelectorAll('.stage-panel');
-  if (!tabs.length || !panels.length) return;
-
-  tabs.forEach(tab => {
-    tab.addEventListener('click', (e) => {
-      e.preventDefault();
-      const stage = tab.getAttribute('data-stage');
-      if (!stage) return;
-
-      tabs.forEach(t => {
-        t.classList.remove('active');
-        t.setAttribute('aria-selected', 'false');
-      });
-      tab.classList.add('active');
-      tab.setAttribute('aria-selected', 'true');
-
-      panels.forEach(panel => {
-        if (panel.id === `stage-panel-${stage}`) {
-          panel.classList.remove('hidden');
-        } else {
-          panel.classList.add('hidden');
-        }
-      });
-    });
-  });
-}
-
 // Export functions to window for other scripts
 window.showToast = showToast;
 window.openModal = openModal;
 window.closeModal = closeModal;
 window.initAnimatedCounters = initAnimatedCounters;
-window.initCareerStageTabs = initCareerStageTabs;

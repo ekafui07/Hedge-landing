@@ -114,9 +114,9 @@
       <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
       <a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
 
-      <a href="./portal.html" class="drawer-nav-link" style="color: var(--color-amber-primary); font-weight: 700;">
+      <a href="./portal.html" class="drawer-nav-link js-open-portal-modal" style="color: var(--color-amber-primary); font-weight: 700;">
         <span class="material-symbols-outlined">login</span>
-        <span>Member &amp; Employer Portal</span>
+        <span>Portal Login</span>
       </a>
       <div
         style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
@@ -261,438 +261,11 @@
             </a>
           </div>
 
-          <!-- Interactive Career-Stage Journey Navigator (Life-Stage Benefit Explorer) -->
-          <div class="mb-14 p-6 sm:p-8 rounded-3xl bg-surface-card border border-surface-border/80 shadow-md">
-            <div
-              class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-surface-border">
-              <div>
-                <span
-                  class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider font-bold">Interactive
-                  Pension Navigator</span>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Your Pension Journey by Career
-                  Stage</h3>
-              </div>
-              <p class="text-xs text-text-muted max-w-md">Select your current stage in public service to explore
-                tailored retirement packages, tax advantages, and wealth acceleration strategies.</p>
-            </div>
-
-            <!-- Tab Buttons Row -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 pt-6" role="tablist"
-              id="careerStageTabs">
-              <button type="button" role="tab" aria-selected="true" data-stage="early"
-                class="career-tab-btn active p-3.5 rounded-xl border text-left transition-all flex items-center gap-3">
-                <span
-                  class="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-lg tab-icon shrink-0">🎓</span>
-                <div class="flex flex-col">
-                  <span class="font-label-md text-label-md font-bold text-text-primary">Early Career</span>
-                  <span class="text-[11px] text-text-secondary">Ages 20 – 35</span>
-                </div>
-              </button>
-              <button type="button" role="tab" aria-selected="false" data-stage="mid"
-                class="career-tab-btn p-3.5 rounded-xl border text-left transition-all flex items-center gap-3">
-                <span
-                  class="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-lg tab-icon shrink-0">🏡</span>
-                <div class="flex flex-col">
-                  <span class="font-label-md text-label-md font-bold text-text-primary">Mid Career</span>
-                  <span class="text-[11px] text-text-secondary">Ages 36 – 50</span>
-                </div>
-              </button>
-              <button type="button" role="tab" aria-selected="false" data-stage="pre"
-                class="career-tab-btn p-3.5 rounded-xl border text-left transition-all flex items-center gap-3">
-                <span
-                  class="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-lg tab-icon shrink-0">🌅</span>
-                <div class="flex flex-col">
-                  <span class="font-label-md text-label-md font-bold text-text-primary">Near Retirement</span>
-                  <span class="text-[11px] text-text-secondary">Ages 51 – 60</span>
-                </div>
-              </button>
-              <button type="button" role="tab" aria-selected="false" data-stage="org"
-                class="career-tab-btn p-3.5 rounded-xl border text-left transition-all flex items-center gap-3">
-                <span
-                  class="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-lg tab-icon shrink-0">🏛️</span>
-                <div class="flex flex-col">
-                  <span class="font-label-md text-label-md font-bold text-text-primary">Public Employers</span>
-                  <span class="text-[11px] text-text-secondary">CLOGSAG &amp; CAGD</span>
-                </div>
-              </button>
-            </div>
-
-            <!-- Dynamic Tab Content Panels -->
-            <div class="mt-6 pt-6 border-t border-surface-border/60">
-              <!-- Panel: Early Career -->
-              <div id="stage-panel-early" class="stage-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <div class="lg:col-span-7 flex flex-col gap-4">
-                  <div class="flex items-center gap-2">
-                    <span
-                      class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase">Compound
-                      Wealth Catalyst</span>
-                    <span class="text-xs text-text-muted">Ages 20 – 35 Focus</span>
-                  </div>
-                  <h4 class="font-headline-md text-headline-md text-text-primary font-bold">Harness the 30-Year
-                    Compounding Miracle Early</h4>
-                  <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                    Time is your greatest financial asset. With 25 to 35 years until statutory retirement, starting an
-                    additional 5% to 10% voluntary Tier 3 deduction today shields your income from taxes and can
-                    multiply your final pension nest egg by more than 400% compared to Tier 2 alone.
-                  </p>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Tax-Free Advantage</span>
-                      <span class="font-bold text-text-primary text-sm">Up to 16.5% Shield</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Interest Accumulation</span>
-                      <span class="font-bold text-brand-gold-deep text-sm">Daily Compound Returns</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Emergency Window</span>
-                      <span class="font-bold text-success text-sm">Tier-3 Partial Liquidity</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-3 pt-2">
-                    <a href="#growth-estimator"
-                      class="px-5 py-2.5 rounded-lg bg-brand-gold-deep hover:bg-secondary text-on-primary font-label-md text-sm font-bold transition-all shadow-xs">
-                      Simulate 30-Year Compounding
-                    </a>
-                    <a href="./assets/docs/Tier_3_Enrollment_Form.pdf" download="Tier_3_Enrollment_Form.pdf"
-                      class="px-5 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container text-text-primary font-label-md text-sm font-semibold transition-all inline-flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-base">download</span>
-                      Download Tier 3 Kit (PDF)
-                    </a>
-                  </div>
-                </div>
-                <div
-                  class="lg:col-span-5 p-6 rounded-2xl bg-brand-navy-midnight text-surface-container-lowest flex flex-col gap-4 shadow-sm">
-                  <span class="text-xs font-bold text-brand-gold-bright uppercase tracking-wider">The Early Starter
-                    Advantage</span>
-                  <div class="flex flex-col gap-1">
-                    <span class="text-3xl font-extrabold text-on-primary font-stat-numeric">GH₵ 780,000+</span>
-                    <span class="text-xs text-surface-dim">Projected lump sum at age 60 from modest starter
-                      contributions over 30 years</span>
-                  </div>
-                  <div
-                    class="p-3.5 rounded-xl bg-surface-container-lowest/10 text-xs text-surface-dim space-y-1.5 border border-white/10">
-                    <div class="flex items-center justify-between">
-                      <span>Your Total Deposits:</span>
-                      <span class="text-surface-container-lowest font-semibold">GH₵ 126,000 (16%)</span>
-                    </div>
-                    <div class="flex items-center justify-between">
-                      <span>Hedge Compound Yield:</span>
-                      <span class="text-brand-gold-bright font-semibold">GH₵ 654,000 (84%)</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Panel: Mid Career -->
-              <div id="stage-panel-mid" class="stage-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <div class="lg:col-span-7 flex flex-col gap-4">
-                  <div class="flex items-center gap-2">
-                    <span
-                      class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase">Asset
-                      Building &amp; Housing</span>
-                    <span class="text-xs text-text-muted">Ages 36 – 50 Focus</span>
-                  </div>
-                  <h4 class="font-headline-md text-headline-md text-text-primary font-bold">Turn Accrued Pension into
-                    Primary Home Ownership</h4>
-                  <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                    In your peak earning years, you don't need to wait until age 60 to benefit from your pension. Under
-                    Act 766 Sections 103(2) and 114(2), Hedge Pensions Trust facilitates using your accumulated Tier 2
-                    and Tier 3 funds as direct mortgage collateral for primary residential acquisition—without
-                    liquidating your compounding investments.
-                  </p>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Housing Scheme</span>
-                      <span class="font-bold text-text-primary text-sm">Pempamsie Collateral</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Pension Continuity</span>
-                      <span class="font-bold text-brand-gold-deep text-sm">0% Growth Penalty</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">CLOGSAG Backing</span>
-                      <span class="font-bold text-success text-sm">Official Endorsement</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-3 pt-2">
-                    <a href="./schemes.html#pempamsie"
-                      class="px-5 py-2.5 rounded-lg bg-brand-gold-deep hover:bg-secondary text-on-primary font-label-md text-sm font-bold transition-all shadow-xs">
-                      Explore Pempamsie Guidelines
-                    </a>
-                    <a href="./assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-                      download="PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-                      class="px-5 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container text-text-primary font-label-md text-sm font-semibold transition-all inline-flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-base">download</span>
-                      Download Housing Form (PDF)
-                    </a>
-                  </div>
-                </div>
-                <div
-                  class="lg:col-span-5 p-6 rounded-2xl bg-brand-navy-midnight text-surface-container-lowest flex flex-col gap-4 shadow-sm">
-                  <span class="text-xs font-bold text-brand-gold-bright uppercase tracking-wider">Collateral
-                    Power</span>
-                  <div class="flex flex-col gap-1">
-                    <span class="text-3xl font-extrabold text-on-primary font-stat-numeric">100% Equity Support</span>
-                    <span class="text-xs text-surface-dim">Direct collateral guarantee issued to participating mortgage
-                      lenders for civil servants</span>
-                  </div>
-                  <div
-                    class="p-3.5 rounded-xl bg-surface-container-lowest/10 text-xs text-surface-dim space-y-1.5 border border-white/10">
-                    <div class="flex items-center justify-between">
-                      <span>Permitted Use:</span>
-                      <span class="text-surface-container-lowest font-semibold">Land, Construction, Completion</span>
-                    </div>
-                    <div class="flex items-center justify-between">
-                      <span>Fund Integrity:</span>
-                      <span class="text-brand-gold-bright font-semibold">Continues Earning Daily Dividends</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Panel: Near Retirement -->
-              <div id="stage-panel-pre" class="stage-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <div class="lg:col-span-7 flex flex-col gap-4">
-                  <div class="flex items-center gap-2">
-                    <span
-                      class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase">Discharge
-                      &amp; Lump Sum</span>
-                    <span class="text-xs text-text-muted">Ages 51 – 60 Focus</span>
-                  </div>
-                  <h4 class="font-headline-md text-headline-md text-text-primary font-bold">Fast-Tracked, 100% Tax-Free
-                    Lump Sum Disbursement</h4>
-                  <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                    Within 5 years of age 60, our dedicated pre-retirement audit reconciles your CAGD payroll
-                    deductions, verifies beneficiary nominations, and synchronizes your Ghana Card. Upon your retirement
-                    date, your full Tier 2 lump sum is wired directly to your designated commercial bank account without
-                    bureaucracy.
-                  </p>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Processing Guarantee</span>
-                      <span class="font-bold text-text-primary text-sm">14 Statutory Days</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Tax Status</span>
-                      <span class="font-bold text-brand-gold-deep text-sm">100% Tax-Exempt</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Records Pre-Audit</span>
-                      <span class="font-bold text-success text-sm">Zero Reconciliation Delay</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-3 pt-2">
-                    <a href="./assets/docs/Tier_2_Claim_Form.pdf" download="Tier_2_Claim_Form.pdf"
-                      class="px-5 py-2.5 rounded-lg bg-brand-gold-deep hover:bg-secondary text-on-primary font-label-md text-sm font-bold transition-all shadow-xs inline-flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-base">download</span>
-                      Download Tier 2 Claim Form
-                    </a>
-                    <a href="./assets/docs/Member_Update_Form.pdf" download="Member_Update_Form.pdf"
-                      class="px-5 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container text-text-primary font-label-md text-sm font-semibold transition-all inline-flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-base">verified_user</span>
-                      Sync Bio-Data &amp; Ghana Card
-                    </a>
-                  </div>
-                </div>
-                <div
-                  class="lg:col-span-5 p-6 rounded-2xl bg-brand-navy-midnight text-surface-container-lowest flex flex-col gap-4 shadow-sm">
-                  <span class="text-xs font-bold text-brand-gold-bright uppercase tracking-wider">Hedge Claim
-                    Guarantee</span>
-                  <div class="flex flex-col gap-1">
-                    <span class="text-3xl font-extrabold text-on-primary font-stat-numeric">100% Delivery</span>
-                    <span class="text-xs text-surface-dim">Over 6,000 pensioners paid with zero default rate across 10
-                      administrative regions</span>
-                  </div>
-                  <div
-                    class="p-3.5 rounded-xl bg-surface-container-lowest/10 text-xs text-surface-dim space-y-1.5 border border-white/10">
-                    <div class="flex items-center justify-between">
-                      <span>Statutory Turnaround:</span>
-                      <span class="text-surface-container-lowest font-semibold">14 Business Days</span>
-                    </div>
-                    <div class="flex items-center justify-between">
-                      <span>Disbursement Mode:</span>
-                      <span class="text-brand-gold-bright font-semibold">Direct Real-Time Bank Transfer</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Panel: Public Employers -->
-              <div id="stage-panel-org" class="stage-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <div class="lg:col-span-7 flex flex-col gap-4">
-                  <div class="flex items-center gap-2">
-                    <span
-                      class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase">Payroll
-                      &amp; Trustee Liaison</span>
-                    <span class="text-xs text-text-muted">MDAs, MMDAs &amp; Corporate</span>
-                  </div>
-                  <h4 class="font-headline-md text-headline-md text-text-primary font-bold">Seamless Remittance,
-                    Reconciliation &amp; NPRA Compliance</h4>
-                  <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                    Designed specifically for HR Directors, Accountants, and CLOGSAG representatives across Ministries,
-                    Departments, and Agencies (MDAs). Our automated employer schedules synchronize directly with CAGD
-                    and NPRA regulatory reporting—ensuring zero penalties and complete regulatory peace of mind.
-                  </p>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Digital Schedule Upload</span>
-                      <span class="font-bold text-text-primary text-sm">Automated CSV / Excel</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">CAGD Payroll Sync</span>
-                      <span class="font-bold text-brand-gold-deep text-sm">Monthly Validation</span>
-                    </div>
-                    <div class="p-3 rounded-xl bg-surface-canvas border border-surface-border/60">
-                      <span class="text-xs text-text-muted block">Compliance Status</span>
-                      <span class="font-bold text-success text-sm">NPRA Certified</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-3 pt-2">
-                    <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
-                      class="px-5 py-2.5 rounded-lg bg-brand-navy-midnight hover:bg-black text-on-primary font-label-md text-sm font-bold transition-all shadow-xs inline-flex items-center gap-1.5">
-                      <span>Access Employer Portal</span>
-                      <span class="material-symbols-outlined text-base">north_east</span>
-                    </a>
-                    <a href="./assets/docs/Tier_2_Enrollment_Form.pdf" download="Tier_2_Enrollment_Form.pdf"
-                      class="px-5 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container text-text-primary font-label-md text-sm font-semibold transition-all inline-flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-base">download</span>
-                      Download Master Enrollment Pack
-                    </a>
-                  </div>
-                </div>
-                <div
-                  class="lg:col-span-5 p-6 rounded-2xl bg-brand-navy-midnight text-surface-container-lowest flex flex-col gap-4 shadow-sm">
-                  <span class="text-xs font-bold text-brand-gold-bright uppercase tracking-wider">Institutional
-                    Scale</span>
-                  <div class="flex flex-col gap-1">
-                    <span class="text-3xl font-extrabold text-on-primary font-stat-numeric">70,000+ Capacity</span>
-                    <span class="text-xs text-surface-dim">High-capacity administrative architecture managing public
-                      sector employee records</span>
-                  </div>
-                  <div
-                    class="p-3.5 rounded-xl bg-surface-container-lowest/10 text-xs text-surface-dim space-y-1.5 border border-white/10">
-                    <div class="flex items-center justify-between">
-                      <span>Schedule Processing:</span>
-                      <span class="text-surface-container-lowest font-semibold">Real-Time Validation</span>
-                    </div>
-                    <div class="flex items-center justify-between">
-                      <span>Statutory Audit:</span>
-                      <span class="text-brand-gold-bright font-semibold">100% NPRA Audit Compliant</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <!-- Services Grid -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- 1. Provident Fund Management -->
-            <div
-              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
-              <div class="flex flex-col gap-4">
-                <div class="flex items-center justify-between">
-                  <span
-                    class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps uppercase">Statutory
-                    &amp; Voluntary</span>
-                  <span class="material-symbols-outlined text-brand-gold-deep text-[24px]">savings</span>
-                </div>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Provident Fund Management</h3>
-                <p class="font-body-md text-body-md text-text-secondary">
-                  Efficient management of mandatory Tier 2 occupational pensions and voluntary Tier 3 funds, ensuring
-                  prompt lump-sum payouts upon retirement, death, or invalidity.
-                </p>
-                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>100% Tax-Exempt Lump Sum Distribution</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Life-cycle features tailored to career stage</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="pt-6">
-                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary"
-                  href="./schemes.html#provident-fund">
-                  <span>Learn More</span>
-                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
+          <!-- 4. Retirement Planning -->
 
-            <!-- 2. Administrative Services -->
-            <div
-              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
-              <div class="flex flex-col gap-4">
-                <div class="flex items-center justify-between">
-                  <span
-                    class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Operations</span>
-                  <span class="material-symbols-outlined text-text-muted text-[24px]">admin_panel_settings</span>
-                </div>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Administrative Services</h3>
-                <p class="font-body-md text-body-md text-text-secondary">
-                  Robust front and back-office administration with capacity for 70,000+ member accounts, accurate
-                  bio-data capture, quarterly statements, and full NPRA compliance.
-                </p>
-                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Instant USSD (*714*55#) &amp; Web Statements</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Annual Scheme Meetings (AGM) Coordination</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="pt-6">
-                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary"
-                  href="./schemes.html#administrative-services">
-                  <span>Learn More</span>
-                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- 3. Investment Returns -->
-            <div
-              class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
-              <div class="flex flex-col gap-4">
-                <div class="flex items-center justify-between">
-                  <span
-                    class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-caps text-label-caps uppercase">Asset
-                    Stewardship</span>
-                  <span class="material-symbols-outlined text-brand-gold-bright text-[24px]">trending_up</span>
-                </div>
-                <h3 class="font-headline-md text-headline-md text-text-primary font-bold">Investment Returns</h3>
-                <p class="font-body-md text-body-md text-text-secondary">
-                  Contributions are strategically invested in optimal financial assets by licensed fund advisors to
-                  maximize compounding dividends while maintaining risk containment.
-                </p>
-                <ul class="flex flex-col gap-2 pt-2 font-body-sm text-body-sm text-text-secondary">
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Quarterly &amp; Annual Fund Performance Audits</span>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="material-symbols-outlined text-success text-[18px]">check</span>
-                    <span>Equitable Dividend Allocation by Contribution</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="pt-6">
-                <a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep font-semibold group-hover:text-secondary"
-                  href="./schemes.html#investment-returns">
-                  <span>Learn More</span>
-                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- 4. Retirement Planning -->
+          
             <div
               class="p-8 rounded-2xl bg-surface-card shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div class="flex flex-col gap-4">
@@ -947,7 +520,7 @@
                       Historical Yield)</button>
                   </div>
                   <p class="text-[11px] text-text-muted mt-0.5">
-                    Tier 3 funds are actively managed by Hedge with daily interest compounding.
+                    Projections on this page assume returns compound monthly.
                   </p>
                 </div>
 
@@ -1076,6 +649,13 @@
                   </div>
                 </div>
 
+                <!-- Illustrative-projection disclaimer -->
+                <p class="text-[11px] text-on-primary-container leading-relaxed">
+                  Illustrative projection only. Assumes a constant salary and a constant annual yield, with returns
+                  compounded monthly and deposits made at the end of each month. Returns are not guaranteed. Excludes
+                  fees and inflation. The monthly tax shield is an estimate based on current GRA PAYE bands.
+                </p>
+
                 <!-- Action Prompt -->
                 <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
                   <a class="w-full sm:w-auto text-center px-6 py-3.5 rounded-lg bg-gradient-to-r from-[#F5A207] to-[#EA580C] text-white font-label-md text-label-md hover:from-[#FF8A00] hover:to-[#D95400] transition-all font-bold shadow-md hover:shadow-orange-500/30"
@@ -1102,7 +682,24 @@
                 Hedge Pensions Trust was chartered with an absolute covenant: to protect civil servants and public
                 sector personnel against unauthorized intrusion or payroll leakage.
               </p>
-
+              <div class="relative rounded-2xl overflow-hidden shadow-md border border-surface-border/80 bg-surface-card group mt-1">
+                <div class="aspect-video w-full overflow-hidden">
+                  <img src="./assets/images/hpt-headquarters-facade.jpg"
+                    alt="Hedge Pensions Trust Head Office building exterior and main compound"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                </div>
+                <div class="p-4 flex items-center justify-between gap-3 bg-surface-card">
+                  <div class="min-w-0">
+                    <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase block">Accra Head Office</span>
+                    <p class="font-body-sm text-body-sm text-text-secondary truncate">Walk-in Member &amp; Trustee Secretariat</p>
+                  </div>
+                  <a href="./contact.html"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-brand-gold-light text-text-primary hover:text-brand-gold-deep font-label-md text-xs font-semibold transition-colors shrink-0">
+                    <span>Visit Us</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
             </div>
             <!-- Right: 3 Pillar Cards -->
             <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -1234,8 +831,8 @@
   </footer>
 
   <!-- PORTAL QUICK-ACCESS MODAL -->
-  <div id="portalModal" class="modal-overlay">
-    <div class="modal-dialog">
+  <div id="portalModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="portalModalTitle" aria-hidden="true">
+    <div class="modal-dialog" tabindex="-1">
       <button id="closePortalModal" class="modal-close-btn" aria-label="Close Portal Modal">
         <span class="material-symbols-outlined">close</span>
       </button>
@@ -1245,40 +842,55 @@
           <span class="material-symbols-outlined">lock</span>
         </div>
         <div>
-          <h3 class="headline-md">Hedge Pensions Trust Digital Portals</h3>
+          <h3 id="portalModalTitle" class="headline-md">Hedge Pensions Trust Digital Portals</h3>
           <span class="body-sm">Select your authenticated access gateway</span>
         </div>
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 1rem;">
         <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
-          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
-          class="bento-card">
-          <div style="display: flex; align-items: center; gap: 1rem;">
-            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+          aria-label="Member Self-Service Portal (opens in a new tab)"
+          class="bento-card portal-link-row">
+          <div class="portal-link-content">
+            <div class="bento-icon-wrapper">
               <span class="material-symbols-outlined">person</span>
             </div>
-            <div>
-              <div style="font-weight: 700; color: var(--color-primary-navy);">Member Self-Service Portal</div>
-              <span class="body-sm">Check Tier 2 &amp; 3 balances and formal statements</span>
+            <div class="portal-link-copy">
+              <div class="portal-link-title">Member Self-Service Portal</div>
+              <span class="portal-link-description">Check Tier 2 &amp; 3 balances and formal statements</span>
             </div>
           </div>
-          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+          <span class="material-symbols-outlined portal-link-arrow">open_in_new</span>
+        </a>
+
+        <a href="https://client.clogsag.org.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+          aria-label="CLOGSAG Member Portal (opens in a new tab)"
+          class="bento-card portal-link-row">
+          <div class="portal-link-content">
+            <div class="bento-icon-wrapper">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div class="portal-link-copy">
+              <div class="portal-link-title">CLOGSAG Member Portal</div>
+              <span class="portal-link-description">Access the CLOGSAG member authentication portal</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined portal-link-arrow">open_in_new</span>
         </a>
 
         <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
-          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
-          class="bento-card">
-          <div style="display: flex; align-items: center; gap: 1rem;">
-            <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
+          aria-label="Employer Administration Portal (opens in a new tab)"
+          class="bento-card portal-link-row">
+          <div class="portal-link-content">
+            <div class="bento-icon-wrapper navy">
               <span class="material-symbols-outlined">domain</span>
             </div>
-            <div>
-              <div style="font-weight: 700; color: var(--color-primary-navy);">Employer Administration Portal</div>
-              <span class="body-sm">Upload contribution schedules &amp; employee data</span>
+            <div class="portal-link-copy">
+              <div class="portal-link-title">Employer Administration Portal</div>
+              <span class="portal-link-description">Upload contribution schedules &amp; employee data</span>
             </div>
           </div>
-          <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
+          <span class="material-symbols-outlined portal-link-arrow">open_in_new</span>
         </a>
 
         <div
@@ -1289,7 +901,7 @@
             <span>Mobile USSD &amp; SMS Balance Service</span>
           </div>
           <p class="body-sm" style="color: var(--color-text-secondary); margin-top: 0.25rem;">
-            Members can dial <strong>*714*55#</strong> on MTN, Telecel, or AT from their registered phone to check
+            Members can dial <a class="ussd-dial-link" href="tel:*714*55%23" aria-label="Dial *714*55#"><strong>*714*55#</strong></a> on MTN, Telecel, or AT from their registered phone to check
             real-time pension balances.
           </p>
         </div>

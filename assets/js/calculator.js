@@ -7,6 +7,42 @@
  * under the National Pensions Act (Act 766) & Income Tax Act (Act 896).
  */
 
+/* ---- Assumptions (review before publishing) ---------------------------- */
+// Deposit timing: 'end' = deposits at end of each month (conservative, default);
+// 'start' = deposits at start of month (matches the Pempamsie flyer, ~1.5% higher).
+const DEPOSIT_TIMING = 'end';
+
+// Tier 3 contributions are tax-exempt up to 16.5% of basic salary
+// (combined employer + employee). Anything above is taxable.
+const TAX_RELIEF_CAP_PCT = 16.5;
+
+// Employee's 5.5% mandatory pension contribution is deductible before PAYE.
+const EMPLOYEE_TIER12_PCT = 5.5;
+
+// GRA monthly PAYE bands, resident individuals (YoA 2026).
+// Source: https://gra.gov.gh/domestic-tax/tax-types/paye/  -- re-check each year.
+const PAYE_BANDS = [
+  { width: 588,      rate: 0.00 },
+  { width: 80,       rate: 0.05 },
+  { width: 100,      rate: 0.10 },
+  { width: 2900,     rate: 0.175 },
+  { width: 16000,    rate: 0.25 },
+  { width: 30332,    rate: 0.30 },
+  { width: Infinity, rate: 0.35 }
+];
+
+function monthlyPaye(chargeableIncome) {
+  let remaining = Math.max(0, chargeableIncome);
+  let tax = 0;
+  for (const band of PAYE_BANDS) {
+    const slice = Math.min(remaining, band.width);
+    tax += slice * band.rate;
+    remaining -= slice;
+    if (remaining <= 0) break;
+  }
+  return tax;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initTier3PensionEstimator();
 });
@@ -54,10 +90,11 @@ function initTier3PensionEstimator() {
     // Monthly Tier 2 Statutory (5% under Act 766) for parallel retirement benefit
     const monthlyT2 = salary * 0.05;
 
-    // Ordinary Annuity Future Value formula: FV = P * [((1 + r)^n - 1) / r]
+    // Annuity Future Value: FV = P * [((1 + r)^n - 1) / r]  (x (1 + r) if deposits at start of month)
     function computeFV(pmt) {
       if (pmt <= 0) return 0;
-      return pmt * ((Math.pow(1 + monthlyRate, totalMonths) - 1) / monthlyRate);
+      const fv = pmt * ((Math.pow(1 + monthlyRate, totalMonths) - 1) / monthlyRate);
+      return DEPOSIT_TIMING === 'start' ? fv * (1 + monthlyRate) : fv;
     }
 
     const fvT3 = Math.round(computeFV(monthlyT3));
@@ -67,8 +104,13 @@ function initTier3PensionEstimator() {
     const totalDeposits = Math.round(monthlyT3 * totalMonths);
     const totalInterest = Math.max(0, fvT3 - totalDeposits);
 
-    // Monthly PAYE Tax Shield Savings (approx 25% marginal income tax relief in Ghana)
-    const monthlyTaxRelief = Math.round(monthlyT3 * 0.25);
+    // Monthly PAYE saved: tax without the Tier 3 deduction minus tax with it.
+    // Only contributions up to 16.5% of salary are tax-exempt.
+    const exemptT3 = salary * Math.min(tier3Pct, TAX_RELIEF_CAP_PCT) / 100.0;
+    const chargeable = salary - salary * EMPLOYEE_TIER12_PCT / 100.0;
+    const monthlyTaxRelief = Math.round(
+      monthlyPaye(chargeable) - monthlyPaye(chargeable - exemptT3)
+    );
 
     // Update Main Hero Exit Payout
     if (projectedLumpSum) {
