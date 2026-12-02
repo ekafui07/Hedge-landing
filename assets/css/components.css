@@ -792,6 +792,195 @@ input[type="range"]::-moz-range-thumb {
 /* ==========================================================================
    MOBILE RESPONSIVE COMPONENT RULES
    ========================================================================== */
+.urgent-help-widget {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  z-index: 950;
+  font-family: inherit;
+}
+
+.urgent-help-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: min(17rem, calc(100vw - 2rem));
+  min-height: 3rem;
+  padding: 0.5rem 0.85rem;
+  border: 2px solid #FFFFFF;
+  border-radius: var(--radius-full);
+  background: #0B6B3A;
+  color: #FFFFFF;
+  box-shadow: 0 6px 22px rgba(15, 23, 42, 0.24);
+  cursor: pointer;
+  text-align: left;
+}
+
+.urgent-help-trigger:hover {
+  background: #07552E;
+}
+
+.urgent-help-trigger:focus-visible,
+.urgent-help-close:focus-visible,
+.urgent-help-topic:focus-visible {
+  outline: 3px solid #B45309;
+  outline-offset: 3px;
+}
+
+.urgent-help-agent {
+  font-size: 1.65rem;
+  line-height: 1;
+  flex: 0 0 auto;
+  color: #FFFFFF;
+}
+
+.urgent-help-trigger-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.urgent-help-trigger-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.urgent-help-trigger-status {
+  font-size: 0.68rem;
+  line-height: 1.3;
+}
+
+.urgent-help-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 1rem max(1rem, env(safe-area-inset-right)) calc(6.25rem + env(safe-area-inset-bottom)) 1rem;
+  background: rgba(15, 23, 42, 0.25);
+}
+
+.urgent-help-overlay[hidden] {
+  display: none;
+}
+
+.urgent-help-panel {
+  width: min(22rem, 100%);
+  max-height: calc(100dvh - 7.5rem - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  padding: 1.25rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 1rem;
+  background: #FFFFFF;
+  color: #0F172A;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.24);
+}
+
+.urgent-help-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.urgent-help-panel-heading h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.urgent-help-panel-status {
+  margin: 0.25rem 0 0;
+  color: #334155;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.urgent-help-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 auto;
+  border: 1px solid #CBD5E1;
+  border-radius: 0.5rem;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.urgent-help-topics {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.urgent-help-topic {
+  display: flex;
+  align-items: center;
+  min-height: 2.9rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 0.55rem;
+  color: #0B6B3A;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.urgent-help-topic:hover {
+  background: #F0FDF4;
+  border-color: #0B6B3A;
+}
+
+.urgent-help-safety {
+  margin: 1rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid #E2E8F0;
+  color: #334155;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 1024px) {
+  .urgent-help-widget {
+    right: max(0.75rem, env(safe-area-inset-right));
+  }
+
+  .urgent-help-trigger {
+    width: 48px;
+    height: 48px;
+    min-height: 48px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .urgent-help-trigger-copy {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .urgent-help-agent {
+    font-size: 1.7rem;
+  }
+
+  .urgent-help-overlay {
+    padding-right: max(0.75rem, env(safe-area-inset-right));
+    padding-left: 0.75rem;
+  }
+}
+
 @media (max-width: 768px) {
   /* Bento Cards */
   .bento-card {

@@ -182,6 +182,10 @@ npx serve . -l 8080
 - Upload all root files and the `assets/` directory directly to your `public_html/` folder via SFTP or cPanel File Manager.
 - Ensure proper MIME types for `.pdf`, `.svg`, and web fonts are configured on your web server.
 
+## ⚡ Urgent Help WhatsApp
+
+Edit `assets/js/urgent-help-config.js` to update the WhatsApp number, office days and hours, timezone, response-time text, offline reply estimate, and topic messages. Run the focused office-hours tests with `node --test tests/urgent-help-hours.test.cjs`.
+
 ---
 
 ## 🏛️ Regulatory & Statutory Information

@@ -26,6 +26,7 @@
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
+  <script src="./assets/js/urgent-help-config.js"></script>
 
   <style>
     @keyframes wa-pulse-glow {
@@ -64,16 +65,18 @@
         </div>
       </a>
 
-      <nav aria-label="Main Navigation">
+      <nav id="primaryNavigation" aria-label="Primary navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-          <li><a href="./about.html" class="nav-link">About Us</a></li>
+          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li><a href="./contact.html" class="nav-link active" aria-current="page">Regional Branches</a></li>
           <li class="nav-dropdown-wrapper">
-            <a href="./schemes.html" class="nav-link nav-link-dropdown">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown"
+              aria-expanded="false" aria-controls="whatWeDoMenu">
               <span>What We Do</span>
               <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
             </a>
-            <ul class="nav-dropdown-menu">
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
               <li><a href="./schemes.html#provident-fund" class="dropdown-item">Provident Fund Management</a></li>
               <li><a href="./schemes.html#administrative-services" class="dropdown-item">Administrative Services</a>
               </li>
@@ -85,17 +88,17 @@
                   Scheme</a></li>
             </ul>
           </li>
-          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
-          <li><a href="./contact.html" class="nav-link active" aria-current="page">Regional Branches</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="./portal.html" class="btn-portal js-open-portal-modal">
-          <span class="material-symbols-outlined" style="font-size: 18px;">lock</span>
+        <a href="./portal.html" class="btn-portal js-open-portal-modal" aria-label="Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
           <span>Portal Login</span>
         </a>
-        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open Navigation Drawer">
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
           <span class="material-symbols-outlined">menu</span>
         </button>
       </div>
@@ -103,20 +106,22 @@
   </header>
 
   <!-- Mobile Drawer -->
-  <div id="drawerOverlay" class="mobile-drawer-overlay"></div>
-  <aside id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Drawer Navigation">
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
     <div class="drawer-header">
       <div class="brand-identity">
         <img src="./assets/images/logo.png" alt="Hedge Pensions Trust" style="height: 36px;">
         <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
       </div>
-      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close Drawer">
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close navigation">
         <span class="material-symbols-outlined">close</span>
       </button>
     </div>
     <div class="drawer-body">
       <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
-      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
+      <a href="./contact.html" class="drawer-nav-link active" aria-current="page"><span>Regional Branches</span></a>
       <div class="drawer-group">
         <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
         <div class="drawer-sublinks">
@@ -130,18 +135,17 @@
             style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
         </div>
       </div>
-      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
-      <a href="./contact.html" class="drawer-nav-link active" aria-current="page"><span>Regional Branches</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
 
-      <a href="./portal.html" class="drawer-nav-link" style="color: var(--color-amber-primary); font-weight: 700;">
-        <span class="material-symbols-outlined">login</span>
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
         <span>Member &amp; Employer Portal</span>
       </a>
       <div
         style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
         <p><strong>Direct Helpline:</strong> +233 (0)302 631 583</p>
-        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:info@hedgepensions.com.gh"
-            style="color: inherit;">info@hedgepensions.com.gh</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:clientservice@hedgepensions.com.gh"
+            style="color: inherit;">clientservice@hedgepensions.com.gh</a></p>
         <p style="margin-top: 0.35rem;"><strong>Ministries :</strong> Accra, Ghana</p>
       </div>
     </div>
@@ -157,7 +161,7 @@
         <div
           class="absolute left-1/3 -bottom-20 w-80 h-80 rounded-full bg-surface-container-high/5 blur-2xl pointer-events-none">
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-12 lg:py-16 relative z-10">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-12 lg:py-16 relative z-10">
           <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
             <div class="flex flex-col gap-3 max-w-2xl">
               <h1 class="font-headline-xl text-headline-xl text-surface-container-lowest tracking-tight">
@@ -326,6 +330,36 @@
             </div>
             <!-- Physical Address, Hours & Checklist -->
             <div class="lg:col-span-5 flex flex-col gap-4">
+              <div class="bg-surface-canvas rounded-xl p-5 border border-surface-border/60">
+                <h3 class="font-headline-sm text-headline-sm text-text-primary mb-3">Contact Channels</h3>
+                <div class="flex flex-col gap-3">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label-md text-label-md text-[#0B6B3A]">WhatsApp · Fastest</span>
+                    <a data-urgent-help-contact-whatsapp href="#"
+                      target="_blank" rel="noopener noreferrer"
+                      class="font-body-md text-body-md text-text-primary underline underline-offset-2">
+                      WhatsApp Customer Service
+                    </a>
+                    <span class="font-body-sm text-body-sm text-text-secondary" data-urgent-help-response-time>
+                      Replies in minutes
+                    </span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label-md text-label-md text-text-primary">Email · 1-2 working days</span>
+                    <a href="mailto:clientservice@hedgepensions.com.gh"
+                      class="font-body-md text-body-md text-text-primary underline underline-offset-2">
+                      clientservice@hedgepensions.com.gh
+                    </a>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label-md text-label-md text-text-primary">Phone · Office hours only</span>
+                    <a href="tel:+233302631583"
+                      class="font-body-md text-body-md text-text-primary underline underline-offset-2">
+                      +233 (0)302 631 583
+                    </a>
+                  </div>
+                </div>
+              </div>
               <!-- Physical Address Box -->
               <div class="bg-surface-canvas rounded-xl p-5 border border-surface-border/60">
                 <div class="flex items-start gap-3">
@@ -358,7 +392,7 @@
                       class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider block">Office
                       Working Hours</span>
                     <p class="font-body-md text-body-md text-text-primary font-medium mt-1">
-                      Monday – Friday: 8:00 AM – 5:00 PM
+                      <span data-urgent-help-office-hours>Monday – Friday: 8:00 AM – 5:00 PM</span>
                     </p>
                     <p class="font-body-sm text-body-sm text-text-muted mt-0.5">
                       Closed on Weekends &amp; Statutory Holidays
@@ -387,18 +421,6 @@
                     <span>SSNIT Social Security Number</span>
                   </li>
                 </ul>
-                <div class="mt-4 pt-3 border-t border-surface-border flex items-center justify-between text-body-sm">
-                  <a href="tel:+233302631583"
-                    class="inline-flex items-center gap-1.5 text-text-primary hover:text-brand-gold-deep transition-colors font-medium">
-                    <span class="material-symbols-outlined text-[17px] text-brand-gold-deep">call</span>
-                    <span>+233 (0)302 631 583</span>
-                  </a>
-                  <a href="mailto:info@hedgepensions.com.gh"
-                    class="inline-flex items-center gap-1.5 text-text-primary hover:text-brand-gold-deep transition-colors font-medium">
-                    <span class="material-symbols-outlined text-[17px] text-brand-gold-deep">mail</span>
-                    <span>info@hedgepensions.com.gh</span>
-                  </a>
-                </div>
               </div>
             </div>
           </div>
@@ -432,7 +454,8 @@
           <!-- 1. Greater Accra Region -->
           <div
             class="branch-card bg-surface-card rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
-            data-search="greater accra ministries headquarters accra 0302631583 0505647938 info@hedgepensions.com.gh p.o. box m336 postal address 5.551163 -0.196246">
+            data-search="greater accra ministries headquarters accra 0302631583 clientservice@hedgepensions.com.gh p.o. box m336 postal address 5.551163 -0.196246"
+            data-urgent-help-contact-search>
             <div>
               <div class="flex items-start justify-between gap-2 mb-3">
                 <span
@@ -447,13 +470,13 @@
               <a href="tel:+233302631583"
                 class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
                 <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
-                <span class="font-body-sm text-body-sm font-medium text-text-primary">+233 (0)302 631 583 / +233 (0)505
-                  647 938</span>
+                <span class="font-body-sm text-body-sm font-medium text-text-primary">+233 (0)302 631 583 /
+                  <span data-urgent-help-contact-number></span></span>
               </a>
-              <a href="mailto:info@hedgepensions.com.gh"
+              <a href="mailto:clientservice@hedgepensions.com.gh"
                 class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
                 <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
-                <span class="font-body-sm text-body-sm">info@hedgepensions.com.gh</span>
+                <span class="font-body-sm text-body-sm">clientservice@hedgepensions.com.gh</span>
               </a>
               <div class="flex items-center gap-2 text-text-secondary">
                 <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
@@ -905,9 +928,9 @@
                       <h4 class="font-label-lg text-label-lg text-text-primary">Dedicated Member Support</h4>
                       <p class="font-body-sm text-body-sm text-text-secondary">
                         Inquiries receive prompt attention from institutional trustee officers. For urgent member
-                        assistance, contact customer service directly on <a href="https://wa.me/233505647938"
+                        assistance, contact customer service directly on <a data-urgent-help-contact-whatsapp href="#"
                           target="_blank" rel="noopener noreferrer"
-                          class="font-bold text-[#EA580C] hover:text-[#F5A207] transition-colors underline">+233 (0)505 647 938</a>.
+                          class="font-bold text-[#EA580C] hover:text-[#F5A207] transition-colors underline">WhatsApp Customer Service</a>.
                       </p>
                     </div>
                   </div>
@@ -1115,8 +1138,8 @@
             </div>
             <div class="pt-4 mt-4 bg-surface-canvas rounded-lg px-3 py-2 flex items-center justify-between">
               <span class="font-label-caps text-label-caps text-text-muted">SUPPORT CHANNEL</span>
-              <a href="mailto:info@hedgepensions.com.gh"
-                class="font-label-md text-label-md text-text-primary hover:text-brand-gold-deep transition-colors">info@hedgepensions.com.gh</a>
+              <a href="mailto:clientservice@hedgepensions.com.gh"
+                class="font-label-md text-label-md text-text-primary hover:text-brand-gold-deep transition-colors">clientservice@hedgepensions.com.gh</a>
             </div>
           </div>
         </div>
@@ -1154,13 +1177,13 @@
         });
       }
 
-      // Official inquiry form submission to Customer Service WhatsApp (+233 0505647938)
+      // Official inquiry form submission to Customer Service WhatsApp.
       const contactForm = document.getElementById('contactInquiryForm');
       const successMsg = document.getElementById('formSuccessMessage');
       const whatsappDirectLink = document.getElementById('whatsappDirectLink');
       const ticketNumberBadge = document.getElementById('ticketNumberBadge');
 
-      const CUSTOMER_SERVICE_PHONE = '233505647938';
+      const CUSTOMER_SERVICE_PHONE = window.URGENT_HELP_CONFIG.WHATSAPP_NUMBER;
 
       if (contactForm) {
         contactForm.addEventListener('submit', function (e) {
@@ -1287,7 +1310,7 @@
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
                 style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">mail</span>
-              <a href="mailto:info@hedgepensions.com.gh">info@hedgepensions.com.gh</a>
+              <a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
@@ -1404,6 +1427,8 @@
 
   <script src="./assets/js/main.js"></script>
   <script src="./assets/js/contact.js"></script>
+  <script src="./assets/js/urgent-help-hours.js"></script>
+  <script src="./assets/js/urgent-help.js"></script>
 </body>
 
 </html>

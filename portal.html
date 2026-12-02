@@ -26,6 +26,7 @@
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
+  <script src="./assets/js/urgent-help-config.js"></script>
 
 </head>
 
@@ -45,16 +46,18 @@
         </div>
       </a>
 
-      <nav aria-label="Main Navigation">
+      <nav id="primaryNavigation" aria-label="Primary navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-          <li><a href="./about.html" class="nav-link">About Us</a></li>
+          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li><a href="./contact.html" class="nav-link">Regional Branches</a></li>
           <li class="nav-dropdown-wrapper">
-            <a href="./schemes.html" class="nav-link nav-link-dropdown">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown"
+              aria-expanded="false" aria-controls="whatWeDoMenu">
               <span>What We Do</span>
               <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
             </a>
-            <ul class="nav-dropdown-menu">
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
               <li><a href="./schemes.html#provident-fund" class="dropdown-item">Provident Fund Management</a></li>
               <li><a href="./schemes.html#administrative-services" class="dropdown-item">Administrative Services</a>
               </li>
@@ -66,17 +69,17 @@
                   Scheme</a></li>
             </ul>
           </li>
-          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
-          <li><a href="./contact.html" class="nav-link">Regional Branches</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="./portal.html" class="btn-portal js-open-portal-modal">
-          <span class="material-symbols-outlined" style="font-size: 18px;">lock</span>
+        <a href="./portal.html" class="btn-portal js-open-portal-modal" aria-label="Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
           <span>Portal Login</span>
         </a>
-        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open Navigation Drawer">
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
           <span class="material-symbols-outlined">menu</span>
         </button>
       </div>
@@ -84,20 +87,22 @@
   </header>
 
   <!-- Mobile Drawer -->
-  <div id="drawerOverlay" class="mobile-drawer-overlay"></div>
-  <aside id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Drawer Navigation">
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
     <div class="drawer-header">
       <div class="brand-identity">
         <img src="./assets/images/logo.png" alt="Hedge Pensions Trust" style="height: 36px;">
         <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
       </div>
-      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close Drawer">
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close navigation">
         <span class="material-symbols-outlined">close</span>
       </button>
     </div>
     <div class="drawer-body">
       <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
-      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
       <div class="drawer-group">
         <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
         <div class="drawer-sublinks">
@@ -111,18 +116,17 @@
             style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
         </div>
       </div>
-      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads & Forms</span></a>
-      <a href="./contact.html" class="drawer-nav-link"><span>Regional Branches</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
 
-      <a href="./portal.html" class="drawer-nav-link" style="color: var(--color-amber-primary); font-weight: 700;">
-        <span class="material-symbols-outlined">login</span>
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
         <span>Member &amp; Employer Portal</span>
       </a>
       <div
         style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
         <p><strong>Direct Helpline:</strong> +233 (0)302 631 583</p>
-        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:info@hedgepensions.com.gh"
-            style="color: inherit;">info@hedgepensions.com.gh</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:clientservice@hedgepensions.com.gh"
+            style="color: inherit;">clientservice@hedgepensions.com.gh</a></p>
         <p style="margin-top: 0.35rem;"><strong>Ministries :</strong> Accra, Ghana</p>
       </div>
     </div>
@@ -133,7 +137,7 @@
     <!-- Digital Gateway Hero -->
     <section class="section"
       style="padding-top: 4rem; padding-bottom: 4rem; background: linear-gradient(180deg, #FFFFFF 0%, var(--color-canvas) 100%);">
-      <div class="container">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
         <div style="text-align: center; max-width: 760px; margin: 0 auto 3.5rem auto;">
           <div class="badge-pill badge-amber" style="margin-bottom: 0.75rem;">
             <span class="material-symbols-outlined" style="font-size: 16px;">lock</span>
@@ -353,7 +357,7 @@
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
                 style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">mail</span>
-              <a href="mailto:info@hedgepensions.com.gh">info@hedgepensions.com.gh</a>
+              <a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
@@ -469,6 +473,8 @@
   </button>
 
   <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/urgent-help-hours.js"></script>
+  <script src="./assets/js/urgent-help.js"></script>
 </body>
 
 </html>
