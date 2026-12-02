@@ -22,7 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const btnId = button.id;
       let selectedFilter = 'all';
       if (btnId === 'filter-pensions') selectedFilter = 'pensions';
-      else if (btnId === 'filter-admin') selectedFilter = 'admin';
       else if (btnId === 'filter-housing') selectedFilter = 'housing';
 
       cards.forEach(card => {

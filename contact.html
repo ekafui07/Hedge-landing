@@ -69,7 +69,7 @@
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
           <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
-          <li><a href="./contact.html" class="nav-link active" aria-current="page">Regional Branches</a></li>
+          <li><a href="./contact.html" class="nav-link active" aria-current="page">Contact Us & Regional Secretariats</a></li>
           <li class="nav-dropdown-wrapper">
             <a href="./schemes.html" class="nav-link nav-link-dropdown"
               aria-expanded="false" aria-controls="whatWeDoMenu">
@@ -77,10 +77,6 @@
               <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
             </a>
             <ul class="nav-dropdown-menu" id="whatWeDoMenu">
-              <li><a href="./schemes.html#provident-fund" class="dropdown-item">Provident Fund Management</a></li>
-              <li><a href="./schemes.html#administrative-services" class="dropdown-item">Administrative Services</a>
-              </li>
-              <li><a href="./schemes.html#investment-returns" class="dropdown-item">Investment Returns</a></li>
               <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
               <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
               <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
@@ -125,9 +121,6 @@
       <div class="drawer-group">
         <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
         <div class="drawer-sublinks">
-          <a href="./schemes.html#provident-fund" class="drawer-sublink">Provident Fund Management</a>
-          <a href="./schemes.html#administrative-services" class="drawer-sublink">Administrative Services</a>
-          <a href="./schemes.html#investment-returns" class="drawer-sublink">Investment Returns</a>
           <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
           <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
           <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
@@ -421,6 +414,186 @@
                     <span>SSNIT Social Security Number</span>
                   </li>
                 </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Direct Contact & Official Inquiry Form Section -->
+      <section class="w-full bg-surface-container-low py-16" id="inquiry-form">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left Explanatory Column -->
+            <div class="lg:col-span-5 flex flex-col justify-start">
+              <div>
+                <span
+                  class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps tracking-widest uppercase">
+                  Official Trust Secretariat
+                </span>
+                <h2 class="font-headline-xl text-headline-xl text-text-primary mt-3 mb-4">
+                  Submit an Official Member Inquiry
+                </h2>
+                <p class="font-body-lg text-body-lg text-text-secondary mb-6">
+                  Whether you are an active civil servant inquiring about Tier 2 statement reconciliations, an HR
+                  director setting up institutional Tier 3 contributions, or applying for the Pempamsie Housing Scheme,
+                  our team will review your case file.
+                </p>
+                <div class="space-y-4">
+                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
+                    <span class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">verified_user</span>
+                    <div>
+                      <h4 class="font-label-lg text-label-lg text-text-primary">Data Protection Assured</h4>
+                      <p class="font-body-sm text-body-sm text-text-secondary">
+                        Your SSNIT number and Staff ID are protected strictly under the Data Protection Act (Act 843)
+                        and Act 766 statutory guidelines.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
+                    <span
+                      class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">assignment_turned_in</span>
+                    <div>
+                      <h4 class="font-label-lg text-label-lg text-text-primary">Ticket Tracking Dispatch</h4>
+                      <p class="font-body-sm text-body-sm text-text-secondary">
+                        Every inquiry generates a permanent member service case ticket sent immediately to your
+                        registered email and phone.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
+                    <span class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">support_agent</span>
+                    <div>
+                      <h4 class="font-label-lg text-label-lg text-text-primary">Dedicated Member Support</h4>
+                      <p class="font-body-sm text-body-sm text-text-secondary">
+                        Inquiries receive prompt attention from institutional trustee officers. For urgent member
+                        assistance, contact customer service directly on <a data-urgent-help-contact-whatsapp href="#"
+                          target="_blank" rel="noopener noreferrer"
+                          class="font-bold text-[#EA580C] hover:text-[#F5A207] transition-colors underline">WhatsApp Customer Service</a>.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Right Inquiry Form Container -->
+            <div class="lg:col-span-7">
+              <div class="bg-surface-card rounded-2xl p-8 shadow-xl border border-surface-border border-t-4 border-t-[#F5A207]">
+                <form class="space-y-6" id="contactInquiryForm">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Full Name -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="fullName">
+                        Full Legal Name <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="fullName" placeholder="e.g. Kwame Mensah" required="" type="text">
+                    </div>
+                    <!-- Email Address -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="emailAddr">
+                        Email Address <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="emailAddr" placeholder="e.g. member@domain.com" required="" type="email">
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Phone Number -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="phoneNum">
+                        Phone / WhatsApp Number <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="phoneNum" placeholder="+233 24 XXX XXXX" required="" type="tel">
+                    </div>
+                    <!-- Staff / SSNIT / Member ID -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="memberId">
+                        Staff ID / SSNIT / Member ID <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="memberId" placeholder="e.g. CAGD-884920 or SSNIT ID" required="" type="text">
+                    </div>
+                  </div>
+                  <!-- Scheme Selection -->
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-md text-label-md text-text-primary" for="schemeInterest">
+                      Scheme / Inquiry Area <span class="text-danger">*</span>
+                    </label>
+                    <select
+                      class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                      id="schemeInterest" required="">
+                      <option disabled="" selected="" value="">Select service or scheme...</option>
+                      <option value="retirement-planning">Retirement Planning &amp; Advisory</option>
+                      <option value="personal-pensions">Personal Pensions (Informal &amp; Self-Employed)</option>
+                      <option value="corporate-pensions">Corporate Pensions (Master-Trust)</option>
+                      <option value="pempamsie">Pempamsie Housing Scheme (Mortgage Collateral)</option>
+                      <option value="claim">Terminal / Retirement Claim Processing</option>
+                      <option value="general">General Support &amp; Verification</option>
+                    </select>
+                  </div>
+                  <!-- Message Text -->
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-md text-label-md text-text-primary" for="inquiryMsg">
+                      Detailed Message / Case Description <span class="text-danger">*</span>
+                    </label>
+                    <textarea
+                      class="p-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all resize-none"
+                      id="inquiryMsg"
+                      placeholder="Kindly outline your query, relevant Ministry/Department/Agency (MDA), and any pending claim references..."
+                      required="" rows="4"></textarea>
+                  </div>
+                  <!-- Submission CTA & Consent -->
+                  <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                    <div class="flex items-center gap-2">
+                      <input class="rounded w-4 h-4 accent-brand-navy-midnight cursor-pointer" id="consentCheck"
+                        required="" type="checkbox">
+                      <label class="font-body-sm text-body-sm text-text-secondary cursor-pointer" for="consentCheck">
+                        I consent to Hedge Pensions Trust verifying my pension record.
+                      </label>
+                    </div>
+                    <button
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-lg bg-brand-navy-midnight text-surface-container-lowest font-label-lg text-label-lg hover:bg-primary-container transition-all shadow-md active:scale-95 group"
+                      type="submit" id="submitInquiryBtn">
+                      <span class="relative flex items-center justify-center w-5 h-5 shrink-0">
+                        <span
+                          class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-35"></span>
+                        <svg
+                          class="relative w-5 h-5 fill-[#25D366] whatsapp-animated-icon group-hover:scale-115 transition-transform"
+                          viewBox="0 0 24 24">
+                          <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-5.805 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                        </svg>
+                      </span>
+                      <span>Submit Official Inquiry via WhatsApp</span>
+                    </button>
+                  </div>
+                </form>
+                <!-- Official Inquiry Status Notification -->
+                <div
+                  class="hidden mt-4 p-4 rounded-lg bg-surface-canvas border border-border-subtle text-text-primary flex items-start gap-3"
+                  id="formSuccessMessage">
+                  <span
+                    class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0 mt-0.5">check_circle</span>
+                  <div class="flex-1">
+                    <p class="font-body-md text-body-md font-medium text-text-primary">
+                      Thank you. Your official inquiry ticket (<span id="ticketNumberBadge"
+                        class="font-mono font-bold text-brand-gold-deep">HPT-INQ-000000</span>) has been generated and
+                      dispatched to Customer Service (+233 (0)505 647 938).
+                    </p>
+                    <div class="mt-2 flex items-center gap-4">
+                      <a id="whatsappDirectLink" href="#" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep hover:underline font-semibold">
+                        <span>Proceed to Customer Service</span>
+                        <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -881,189 +1054,6 @@
             Northern) or metropolitan hubs.</p>
         </div>
       </section>
-      <!-- Direct Contact & Official Inquiry Form Section -->
-      <section class="w-full bg-surface-container-low py-16" id="inquiry-form">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-            <!-- Left Explanatory Column -->
-            <div class="lg:col-span-5 flex flex-col justify-start">
-              <div>
-                <span
-                  class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps tracking-widest uppercase">
-                  Official Trust Secretariat
-                </span>
-                <h2 class="font-headline-xl text-headline-xl text-text-primary mt-3 mb-4">
-                  Submit an Official Member Inquiry
-                </h2>
-                <p class="font-body-lg text-body-lg text-text-secondary mb-6">
-                  Whether you are an active civil servant inquiring about Tier 2 statement reconciliations, an HR
-                  director setting up institutional Tier 3 contributions, or applying for the Pempamsie Housing Scheme,
-                  our team will review your case file.
-                </p>
-                <div class="space-y-4">
-                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
-                    <span class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">verified_user</span>
-                    <div>
-                      <h4 class="font-label-lg text-label-lg text-text-primary">Data Protection Assured</h4>
-                      <p class="font-body-sm text-body-sm text-text-secondary">
-                        Your SSNIT number and Staff ID are protected strictly under the Data Protection Act (Act 843)
-                        and Act 766 statutory guidelines.
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
-                    <span
-                      class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">assignment_turned_in</span>
-                    <div>
-                      <h4 class="font-label-lg text-label-lg text-text-primary">Ticket Tracking Dispatch</h4>
-                      <p class="font-body-sm text-body-sm text-text-secondary">
-                        Every inquiry generates a permanent member service case ticket sent immediately to your
-                        registered email and phone.
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
-                    <span class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">support_agent</span>
-                    <div>
-                      <h4 class="font-label-lg text-label-lg text-text-primary">Dedicated Member Support</h4>
-                      <p class="font-body-sm text-body-sm text-text-secondary">
-                        Inquiries receive prompt attention from institutional trustee officers. For urgent member
-                        assistance, contact customer service directly on <a data-urgent-help-contact-whatsapp href="#"
-                          target="_blank" rel="noopener noreferrer"
-                          class="font-bold text-[#EA580C] hover:text-[#F5A207] transition-colors underline">WhatsApp Customer Service</a>.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Right Inquiry Form Container -->
-            <div class="lg:col-span-7">
-              <div class="bg-surface-card rounded-2xl p-8 shadow-xl border border-surface-border border-t-4 border-t-[#F5A207]">
-                <form class="space-y-6" id="contactInquiryForm">
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <!-- Full Name -->
-                    <div class="flex flex-col gap-1.5">
-                      <label class="font-label-md text-label-md text-text-primary" for="fullName">
-                        Full Legal Name <span class="text-danger">*</span>
-                      </label>
-                      <input
-                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
-                        id="fullName" placeholder="e.g. Kwame Mensah" required="" type="text">
-                    </div>
-                    <!-- Email Address -->
-                    <div class="flex flex-col gap-1.5">
-                      <label class="font-label-md text-label-md text-text-primary" for="emailAddr">
-                        Email Address <span class="text-danger">*</span>
-                      </label>
-                      <input
-                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
-                        id="emailAddr" placeholder="e.g. member@domain.com" required="" type="email">
-                    </div>
-                  </div>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <!-- Phone Number -->
-                    <div class="flex flex-col gap-1.5">
-                      <label class="font-label-md text-label-md text-text-primary" for="phoneNum">
-                        Phone / WhatsApp Number <span class="text-danger">*</span>
-                      </label>
-                      <input
-                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
-                        id="phoneNum" placeholder="+233 24 XXX XXXX" required="" type="tel">
-                    </div>
-                    <!-- Staff / SSNIT / Member ID -->
-                    <div class="flex flex-col gap-1.5">
-                      <label class="font-label-md text-label-md text-text-primary" for="memberId">
-                        Staff ID / SSNIT / Member ID <span class="text-danger">*</span>
-                      </label>
-                      <input
-                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
-                        id="memberId" placeholder="e.g. CAGD-884920 or SSNIT ID" required="" type="text">
-                    </div>
-                  </div>
-                  <!-- Scheme Selection -->
-                  <div class="flex flex-col gap-1.5">
-                    <label class="font-label-md text-label-md text-text-primary" for="schemeInterest">
-                      Scheme / Inquiry Area <span class="text-danger">*</span>
-                    </label>
-                    <select
-                      class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
-                      id="schemeInterest" required="">
-                      <option disabled="" selected="" value="">Select service or scheme...</option>
-                      <option value="provident-fund">Provident Fund Management</option>
-                      <option value="administrative-services">Administrative Services</option>
-                      <option value="investment-returns">Investment Returns &amp; Yields</option>
-                      <option value="retirement-planning">Retirement Planning &amp; Advisory</option>
-                      <option value="personal-pensions">Personal Pensions (Informal &amp; Self-Employed)</option>
-                      <option value="corporate-pensions">Corporate Pensions (Master-Trust)</option>
-                      <option value="pempamsie">Pempamsie Housing Scheme (Mortgage Collateral)</option>
-                      <option value="claim">Terminal / Retirement Claim Processing</option>
-                      <option value="general">General Support &amp; Verification</option>
-                    </select>
-                  </div>
-                  <!-- Message Text -->
-                  <div class="flex flex-col gap-1.5">
-                    <label class="font-label-md text-label-md text-text-primary" for="inquiryMsg">
-                      Detailed Message / Case Description <span class="text-danger">*</span>
-                    </label>
-                    <textarea
-                      class="p-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all resize-none"
-                      id="inquiryMsg"
-                      placeholder="Kindly outline your query, relevant Ministry/Department/Agency (MDA), and any pending claim references..."
-                      required="" rows="4"></textarea>
-                  </div>
-                  <!-- Submission CTA & Consent -->
-                  <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-                    <div class="flex items-center gap-2">
-                      <input class="rounded w-4 h-4 accent-brand-navy-midnight cursor-pointer" id="consentCheck"
-                        required="" type="checkbox">
-                      <label class="font-body-sm text-body-sm text-text-secondary cursor-pointer" for="consentCheck">
-                        I consent to Hedge Pensions Trust verifying my pension record.
-                      </label>
-                    </div>
-                    <button
-                      class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-lg bg-brand-navy-midnight text-surface-container-lowest font-label-lg text-label-lg hover:bg-primary-container transition-all shadow-md active:scale-95 group"
-                      type="submit" id="submitInquiryBtn">
-                      <span class="relative flex items-center justify-center w-5 h-5 shrink-0">
-                        <span
-                          class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-35"></span>
-                        <svg
-                          class="relative w-5 h-5 fill-[#25D366] whatsapp-animated-icon group-hover:scale-115 transition-transform"
-                          viewBox="0 0 24 24">
-                          <path
-                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-5.805 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-                        </svg>
-                      </span>
-                      <span>Submit Official Inquiry via WhatsApp</span>
-                    </button>
-                  </div>
-                </form>
-                <!-- Official Inquiry Status Notification -->
-                <div
-                  class="hidden mt-4 p-4 rounded-lg bg-surface-canvas border border-border-subtle text-text-primary flex items-start gap-3"
-                  id="formSuccessMessage">
-                  <span
-                    class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0 mt-0.5">check_circle</span>
-                  <div class="flex-1">
-                    <p class="font-body-md text-body-md font-medium text-text-primary">
-                      Thank you. Your official inquiry ticket (<span id="ticketNumberBadge"
-                        class="font-mono font-bold text-brand-gold-deep">HPT-INQ-000000</span>) has been generated and
-                      dispatched to Customer Service (+233 (0)505 647 938).
-                    </p>
-                    <div class="mt-2 flex items-center gap-4">
-                      <a id="whatsappDirectLink" href="#" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep hover:underline font-semibold">
-                        <span>Proceed to Customer Service</span>
-                        <span class="material-symbols-outlined text-[16px]">open_in_new</span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
       <!-- Frequently Asked Support Queries & Downloadable Resources -->
       <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-16 w-full">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
@@ -1272,9 +1262,6 @@
         <div>
           <h4 class="footer-heading">What We Do</h4>
           <ul class="footer-links">
-            <li><a href="./schemes.html#provident-fund">Provident Fund Management</a></li>
-            <li><a href="./schemes.html#administrative-services">Administrative Services</a></li>
-            <li><a href="./schemes.html#investment-returns">Investment Returns</a></li>
             <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
             <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
             <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
@@ -1305,7 +1292,7 @@
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"
                 style="font-size: 18px; color: var(--color-amber-bright); flex-shrink: 0;">call</span>
-              <a href="tel:+233302631583">+233 (0)302 631 583</a>
+              <a href="tel:+233505647938">+233 (0)505 647 938</a>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center;">
               <span class="material-symbols-outlined"

@@ -263,6 +263,15 @@ function initAnimatedCounters() {
   const counters = document.querySelectorAll('.js-counter');
   if (!counters.length) return;
 
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    counters.forEach(el => {
+      const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+      const suffix = el.getAttribute('data-suffix') || '';
+      el.textContent = target.toLocaleString('en-US') + suffix;
+    });
+    return;
+  }
+
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {

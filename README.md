@@ -11,25 +11,18 @@ A modern, high-performance, mobile-first web portal and digital services hub for
 
 ## 🌟 Key Highlights & Features
 
-### 1. Interactive Pension Growth Calculator (`index.html`)
-- **Real-Time Projection Engine**: Calculates estimated lump sums at retirement (default age 60) factoring in basic monthly salary, monthly contribution rates (Tier 2 mandatory 5%, Tier 3 voluntary up to 16.5%), and compounding annualized returns.
-- **Interactive Controls**: Dual-range sliders and direct number inputs synchronized via bidirectional event handling.
-- **Dynamic Chart Breakdown**: Visual proportional indicator displaying total personal contributions vs. accumulated investment earnings.
-- **PDF Summary Export**: Clean client-side generation and printing of personalized pension projection summaries.
-
-### 2. Career-Stage Pension Navigator (`index.html`)
+### 1. Career-Stage Pension Navigator (`index.html`)
 - Interactive stage-based guidance categorized into **Early Career (20s–30s)**, **Mid-Career (30s–40s)**, **Pre-Retirement (50s–59)**, and **Dignified Retirement (60+)**.
 - Dynamic card updates illustrating action steps, recommended tier contributions, and mortgage collateral eligibility.
 
-### 3. Comprehensive Schemes Suite (`schemes.html`)
-- **Tier 2 Occupational Pension Scheme**: Mandatory civil service retirement fund with guaranteed lump-sum payout upon statutory retirement.
-- **Tier 3 Voluntary Provident Fund**: Additional voluntary savings shielding up to 16.5% of gross income from statutory income tax.
-- **Personal & Micro Pension**: Structured two-pocket retirement scheme (accessible savings + locked pension fund) for informal sector traders, entrepreneurs, and sole proprietors.
-- **Master-Trust Multi-Employer Scheme**: Turnkey pension management for SMEs and corporate commercial entities.
+### 2. Services & Schemes (`schemes.html`)
+- **Retirement Planning**: Retirement guidance and transition planning for members and employers.
+- **Personal Pensions**: Structured two-pocket retirement savings for informal sector traders, entrepreneurs, and sole proprietors.
+- **Corporate Pensions**: Tier 2 occupational and Tier 3 corporate pension schemes for employers and institutions.
 - **Pempamsie Housing Scheme**: Collateralized pension mortgage program enabling members to secure home financing using accrued Tier 2 & Tier 3 balances.
 - **Scheme Comparison Matrix**: Detailed side-by-side desktop table and mobile-optimized card layout.
 
-### 4. Statutory Downloads & Forms Center (`downloads.html`)
+### 3. Statutory Downloads & Forms Center (`downloads.html`)
 - **Authentic Statutory PDF Documents**: Direct native downloads of verified, NPRA-compliant enrollment kits and claim packages:
   - *Tier 2 Occupational Scheme Enrollment Form* (Form HPT-E2)
   - *Tier 3 Provident Fund Enrollment Form* (Form HPT-E3)
@@ -41,14 +34,14 @@ A modern, high-performance, mobile-first web portal and digital services hub for
 - **Instant Search & Category Filters**: Real-time filtering by keyword and category pills (*All Documents*, *Enrollment*, *Claims & Benefits*, *Member Records*, *Housing & Guides*).
 - **Interactive Form Preview Modal**: Instant in-browser inspection with quick download links.
 
-### 5. Nationwide Regional Secretariat Directory (`contact.html`)
+### 4. Nationwide Regional Secretariat Directory (`contact.html`)
 - **Authentic Physical Addresses & Direct GPS**: Covers all 10 established regional secretariats across Ghana (Greater Accra Head Office, Ashanti, Bono, Central, Eastern, Northern, Upper East, Upper West, Western, and Volta).
 - **Consolidated Central Postal Address**: Official postal routing (`P.O. Box M336, Ministries-Accra`) displayed on all regional desks.
 - **Direct Communication Links**: One-tap telephone links (`tel:`) and direct regional email addresses (`mailto:`).
 - **Interactive Branch Search**: Real-time text search filtering branches by city, street, telephone, or region name.
 - **Accra Campus Enclave Map**: Authentic photograph of the **CLOGSAG National Secretariat Building** (Ministries, Accra) with live status tags and direct navigation coordinates.
 
-### 6. Digital Access Hub & Portals (`portal.html`)
+### 5. Digital Access Hub & Portals (`portal.html`)
 - **Member Self-Service Gateway**: Secure entry point for civil servants and contributors to track Tier 2/Tier 3 balances, view statements, and monitor claims.
 - **Employer Administration Desk**: Portal for HR officers and payroll managers to submit monthly schedules, reconcile contributions, and register new staff.
 - **Mobile USSD Quick-Access Guide**: Instructions for members to check accumulated balances offline on any mobile device.
@@ -75,7 +68,7 @@ This project follows a **Zero-Build Architecture**, meaning it requires **zero c
 | **Structure** | Semantic HTML5, accessible ARIA attributes, meta viewport controls |
 | **Styling** | Vanilla CSS3, custom Design Tokens (CSS custom properties), Glassmorphism, Micro-animations |
 | **Icons & Typography** | Google Fonts ([Inter](https://fonts.google.com/specimen/Inter)), Google Material Symbols Outlined |
-| **Logic & Interactivity** | Vanilla JavaScript (ES6+ modular modules: navigation, calculator, filtering, modal system) |
+| **Logic & Interactivity** | Vanilla JavaScript (ES6+ modules for navigation, homepage motion, filtering, and modals) |
 | **Documents** | Authentic statutory PDF documents in `assets/docs/` |
 | **Target Deployment** | Any web server: XAMPP (`htdocs`), Apache, Nginx, GitHub Pages, or cPanel |
 
@@ -92,7 +85,7 @@ This project follows a **Zero-Build Architecture**, meaning it requires **zero c
 ```text
 Hedge-landing/
 │
-├── index.html              # Homepage: Hero, Trust Metrics, Interactive Calculator, Career Stages
+├── index.html              # Homepage: Hero, Trust Metrics, Career Stages, savings and home scenes
 ├── about.html              # Corporate Profile: History, Board, Executive Leadership, Mission & Vision
 ├── schemes.html            # Schemes & Services: Tier 2, Tier 3, Personal, Master Trust, Pempamsie
 ├── downloads.html          # Forms & Document Center: Filterable statutory PDF downloads
@@ -104,11 +97,10 @@ Hedge-landing/
 └── assets/
     ├── css/
     │   ├── style.css       # Core design system, CSS variables, typography, global layout, responsive rules
-    │   └── components.css  # Bento cards, calculator, modal popups, badges, form controls, toast alerts
+    │   └── components.css  # Bento cards, modal popups, badges, form controls, toast alerts
     │
     ├── js/
     │   ├── main.js         # Mobile drawer, navigation highlight, scroll physics, back-to-top button
-    │   ├── calculator.js   # Pension compounding calculations, slider synchronization, PDF export
     │   ├── downloads.js    # Document search, category filter pills, modal preview, download toast
     │   ├── contact.js      # Regional branch search filter, FAQ accordion, contact form validation
     │   └── schemes.js      # Scheme filter tabs and quick navigation
@@ -185,6 +177,13 @@ npx serve . -l 8080
 ## ⚡ Urgent Help WhatsApp
 
 Edit `assets/js/urgent-help-config.js` to update the WhatsApp number, office days and hours, timezone, response-time text, offline reply estimate, and topic messages. Run the focused office-hours tests with `node --test tests/urgent-help-hours.test.cjs`.
+
+## 🌿 Homepage showcase, cultural artwork & motion
+
+- The “Trusted by” marquee sits directly above the footer and stays hidden while the `employers` array in `assets/js/home-experience.js` is empty. Current entries use logos located on official organization websites; ambiguous or unverified entries are omitted rather than shown as placeholders. Add or remove partners in that array, with approved logo files under `assets/employers/` and an optional official-site link.
+- Homepage colors and motion settings are CSS custom properties near the top of `assets/css/style.css`, including the Ghana-inspired green, red, gold and warm canvas tokens, plus the employer marquee's direction and duration.
+- The Adinkra symbol names, meanings and intended placements are documented in `assets/images/adinkra-symbols.svg`. Have the stylised interpretations reviewed by a knowledgeable designer and replace them with official or licensed artwork where appropriate.
+- The homepage scenes, optional logo loop, scroll reveals and remaining counters respect the visitor's reduced-motion preference.
 
 ---
 
