@@ -26,6 +26,7 @@
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
   <script src="./assets/js/urgent-help-config.js"></script>
 
 </head>
@@ -49,7 +50,12 @@
       <nav id="primaryNavigation" aria-label="Primary navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads &amp; Forms</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
           <li><a href="./contact.html" class="nav-link">Contact Us & Regional Secretariats</a></li>
           <li class="nav-dropdown-wrapper">
             <a href="./schemes.html" class="nav-link nav-link-dropdown active" aria-current="page"
@@ -200,11 +206,11 @@
           <div class="flex flex-col gap-2 max-w-2xl">
             <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-widest">Pensions
               Framework</span>
-            <h2 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">Structured Retirement
-              Solutions</h2>
+            <h2 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">Find a pension solution that
+              fits</h2>
             <p class="font-body-lg text-body-lg text-text-secondary">
-              Every tier is crafted to comply with the three-tier pension model established under Act 766, with
-              applicable tax exemptions.
+              Start with the option that fits you or your organization. Explore the pension plans first, then learn
+              how Pempamsie can support an eligible home project.
             </p>
           </div>
           <div
@@ -220,176 +226,187 @@
               id="filter-housing">Pempamsie Housing</button>
           </div>
         </div>
-        <!-- Schemes & Services Bento Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
-          <!-- 1. Pempamsie Housing Scheme (5 Cols Featured Showcase) -->
-          <article id="pempamsie"
-            class="scheme-card md:col-span-5 flex flex-col justify-between bg-primary-container text-surface-container-lowest rounded-xl p-8 shadow-sm transition-all hover:shadow-md"
-            data-category="housing">
+        <!-- Pensions first; the Pempamsie overview follows before its detailed guide. -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <article id="personal-pensions"
+            class="scheme-card flex h-full flex-col justify-between rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-gold-deep/30 hover:shadow-xl sm:p-8"
+            data-category="pensions">
             <div class="flex flex-col gap-5">
-              <div class="flex items-center justify-between">
-                <span
-                  class="px-3 py-1 rounded-full bg-brand-gold-bright text-on-secondary font-label-md text-label-md font-semibold">Mortgage
-                  Collateral Scheme</span>
-                <span class="material-symbols-outlined text-brand-gold-bright text-2xl">roofing</span>
+              <div class="flex items-start justify-between gap-4">
+                <span class="inline-flex items-center rounded-full bg-brand-gold-light px-3 py-1.5 font-label-md text-label-md font-semibold text-brand-gold-deep">
+                  Tier 3 · Informal &amp; Self-Employed
+                </span>
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-gold-light text-brand-gold-deep">
+                  <span class="material-symbols-outlined text-2xl" aria-hidden="true">person</span>
+                </span>
               </div>
               <div>
-                <h3 class="font-headline-lg text-headline-lg text-surface-container-lowest mb-2">Pempamsie Housing
-                  Scheme</h3>
-                <p class="font-body-md text-body-md text-surface-dim leading-relaxed">
-                  Why wait until retirement to own your home? Under the provisions of the National Pensions Act 2008
-                  (Act 766) Sections 103(2) and 114(2), Hedge Pensions Trust facilitates the collateralization of
-                  members’ accrued Tier 2, Tier 3, and CLOGSAG Fund benefits as direct equity support for primary
-                  residential acquisition.
+                <h3 class="font-headline-lg text-headline-lg text-text-primary">Personal Pensions</h3>
+                <p class="mt-3 font-body-md text-body-md leading-relaxed text-text-secondary">
+                  Flexible Tier 3 retirement savings for self-employed professionals, traders, and informal-sector
+                  workers, with Mobile Money contributions and two accounts for different needs.
                 </p>
               </div>
-              <div class="relative rounded-lg overflow-hidden shadow-sm">
-                <img src="./assets/images/hero-couple.jpg"
-                  alt="Happy Ghanaian couple in their modern home garden enjoying retirement"
-                  class="w-full h-48 object-contain rounded-lg">
-                <div
-                  class="absolute bottom-2 left-2 px-2.5 py-1 rounded bg-brand-navy-midnight/85 backdrop-blur-sm text-brand-gold-light font-label-caps text-label-caps">
-                  Act 766 Sec. 103(2) &amp; 114(2) Regulated
+              <div class="grid gap-3 rounded-xl bg-surface-canvas p-4 sm:grid-cols-2">
+                <div class="rounded-lg bg-white p-3">
+                  <span class="font-label-caps text-label-caps uppercase text-text-muted">Retirement account</span>
+                  <p class="mt-1 font-label-md text-label-md font-semibold text-text-primary">Long-term savings</p>
                 </div>
-              </div>
-              <div class="p-4 rounded-lg bg-surface-container-lowest/5">
-                <div class="flex items-center justify-between mb-1.5">
-                  <span class="font-label-caps text-label-caps uppercase text-brand-gold-light">Key Advantage</span>
-                  <span class="font-body-sm text-body-sm text-brand-gold-bright">Zero Premature Liquidation</span>
+                <div class="rounded-lg bg-white p-3">
+                  <span class="font-label-caps text-label-caps uppercase text-text-muted">Personal savings</span>
+                  <p class="mt-1 font-label-md text-label-md font-semibold text-text-primary">Accessible savings</p>
                 </div>
-                <p class="font-body-sm text-body-sm text-surface-container-high">
-                  Your pension funds remain actively invested, yielding compound market returns while serving as
-                  reliable equity collateral for accredited partner financial institutions.
-                </p>
               </div>
             </div>
-            <div class="pt-6 mt-4">
-              <a class="inline-flex items-center justify-center w-full py-3 rounded-lg bg-brand-gold-bright text-on-secondary font-label-lg text-label-lg hover:bg-brand-gold-deep transition-all shadow-sm gap-2"
-                href="./assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-                download="PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf">
-                <span class="material-symbols-outlined">download</span>
-                <span>Download Pempamsie Application Form (PDF)</span>
+            <div class="mt-6 border-t border-surface-border pt-5">
+              <a class="inline-flex min-h-11 items-center gap-2 rounded-lg font-label-md text-label-md font-semibold text-brand-navy-midnight transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep"
+                href="#comparison-matrix">
+                Read more about personal pensions
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
               </a>
             </div>
           </article>
 
-          <!-- 2. Retirement Planning (4 Cols) -->
-          <article id="retirement-planning"
-            class="scheme-card md:col-span-7 flex flex-col justify-between bg-surface-card rounded-xl p-8 shadow-sm transition-all hover:shadow-md"
-            data-category="pensions">
-            <div class="flex flex-col gap-5">
-              <div class="flex items-center justify-between">
-                <span
-                  class="px-3 py-1 rounded-full bg-tertiary-fixed text-primary-container font-label-md text-label-md font-semibold">Advisory
-                  &amp; Actuarial</span>
-                <span class="material-symbols-outlined text-brand-navy-midnight text-2xl">event_available</span>
-              </div>
-              <h3 class="font-headline-md text-headline-md text-text-primary">Retirement Planning</h3>
-              <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                Expert advisory and financial modeling to assist members and corporate teams in designing
-                post-retirement income streams, optimizing statutory tax exemptions (up to 16.5%), and planning seamless
-                career exit transitions.
-              </p>
-              <ul class="space-y-2.5 pt-2">
-                <li class="flex items-center gap-2.5 font-body-sm text-body-sm text-text-secondary">
-                  <span class="material-symbols-outlined text-brand-gold-deep text-lg">check</span>
-                  <span>Custom actuarial projection modeling &amp; return estimations</span>
-                </li>
-                <li class="flex items-center gap-2.5 font-body-sm text-body-sm text-text-secondary">
-                  <span class="material-symbols-outlined text-brand-gold-deep text-lg">check</span>
-                  <span>Nationwide pre-retirement workshops for CLOGSAG staff</span>
-                </li>
-                <li class="flex items-center gap-2.5 font-body-sm text-body-sm text-text-secondary">
-                  <span class="material-symbols-outlined text-brand-gold-deep text-lg">check</span>
-                  <span>Prompt 14-day benefit processing on retirement milestone</span>
-                </li>
-              </ul>
-            </div>
-            <div class="pt-6 mt-6 border-t border-border-subtle/30">
-              <a class="inline-flex items-center gap-2 font-label-md text-label-md text-brand-navy-midnight hover:text-brand-gold-deep font-semibold transition-colors"
-                href="./index.html#calculator">
-                Calculate Tier Returns
-                <span class="material-symbols-outlined text-sm">arrow_forward</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- 3. Personal Pensions (6 Cols) -->
-          <article id="personal-pensions"
-            class="scheme-card md:col-span-6 flex flex-col justify-between bg-surface-card rounded-xl p-8 shadow-sm transition-all hover:shadow-md"
-            data-category="pensions">
-            <div class="flex flex-col gap-5">
-              <div class="flex items-center justify-between">
-                <span
-                  class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-md text-label-md font-semibold">Tier
-                  3 • Informal &amp; Self-Employed</span>
-                <span class="material-symbols-outlined text-brand-gold-deep text-2xl">person_pin</span>
-              </div>
-              <h3 class="font-headline-md text-headline-md text-text-primary">Personal Pensions</h3>
-              <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                Flexible Tier 3 retirement savings tailored for self-employed professionals, traders, and informal
-                sector workers with dual-pocket flexibility (accessible savings + locked retirement nest egg) and
-                seamless Mobile Money remittances.
-              </p>
-              <div class="p-4 rounded-lg bg-surface-canvas space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="font-body-sm text-body-sm text-text-muted">Retirement Account</span>
-                  <span class="font-label-md text-label-md font-semibold text-text-primary">Locked (Long-Term
-                    Compounding)</span>
-                </div>
-                <div class="flex items-center justify-between">
-                  <span class="font-body-sm text-body-sm text-text-muted">Personal Savings Account</span>
-                  <span class="font-label-md text-label-md font-semibold text-text-primary">Accessible (Short-Term
-                    Liquidity)</span>
-                </div>
-              </div>
-            </div>
-            <div class="pt-6 mt-6 border-t border-border-subtle/30">
-              <a class="inline-flex items-center gap-2 font-label-md text-label-md text-brand-navy-midnight hover:text-brand-gold-deep font-semibold transition-colors"
-                href="./contact.html">
-                Inquire at Regional Desks
-                <span class="material-symbols-outlined text-sm">arrow_forward</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- 4. Corporate Pensions (6 Cols) -->
           <article id="corporate-pensions"
-            class="scheme-card md:col-span-6 flex flex-col justify-between bg-surface-card rounded-xl p-8 shadow-sm transition-all hover:shadow-md"
+            class="scheme-card flex h-full flex-col justify-between rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-navy-midnight/20 hover:shadow-xl sm:p-8"
             data-category="pensions">
             <div class="flex flex-col gap-5">
-              <div class="flex items-center justify-between">
-                <span
-                  class="px-3 py-1 rounded-full bg-surface-container-high text-text-primary font-label-md text-label-md font-semibold">Tier
-                  2 &amp; Tier 3 Master-Trust</span>
-                <span class="material-symbols-outlined text-brand-navy-midnight text-2xl">corporate_fare</span>
+              <div class="flex items-start justify-between gap-4">
+                <span class="inline-flex items-center rounded-full bg-surface-container-high px-3 py-1.5 font-label-md text-label-md font-semibold text-text-primary">
+                  Tier 2 &amp; Tier 3 Master-Trust
+                </span>
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-fixed text-primary-container">
+                  <span class="material-symbols-outlined text-2xl" aria-hidden="true">corporate_fare</span>
+                </span>
               </div>
-              <h3 class="font-headline-md text-headline-md text-text-primary">Corporate Pensions</h3>
-              <p class="font-body-md text-body-md text-text-secondary leading-relaxed">
-                Comprehensive Tier 2 occupational and Tier 3 corporate master-trust schemes designed for corporate
-                employers, institutions, and organized labor unions, relieving management of administrative complexity
-                and regulatory reporting.
-              </p>
-              <ul class="space-y-2.5 pt-2">
-                <li class="flex items-center gap-2.5 font-body-sm text-body-sm text-text-secondary">
-                  <span class="material-symbols-outlined text-brand-gold-deep text-lg">check</span>
-                  <span>Turnkey governance compliant with National Pensions Act 2008 (Act 766)</span>
+              <div>
+                <h3 class="font-headline-lg text-headline-lg text-text-primary">Corporate Pensions</h3>
+                <p class="mt-3 font-body-md text-body-md leading-relaxed text-text-secondary">
+                  Tier 2 occupational and Tier 3 master-trust schemes for employers, institutions, and organized
+                  workers—supported by pension administration and employer reporting.
+                </p>
+              </div>
+              <ul class="grid gap-3 text-text-secondary">
+                <li class="flex items-start gap-3 rounded-xl bg-surface-canvas p-3.5 font-body-sm text-body-sm">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg leading-none text-brand-gold-deep">verified</span>
+                  </span>
+                  <span class="min-w-0 flex-1 leading-5">Governance aligned with the National Pensions Act, 2008 (Act 766)</span>
                 </li>
-                <li class="flex items-center gap-2.5 font-body-sm text-body-sm text-text-secondary">
-                  <span class="material-symbols-outlined text-brand-gold-deep text-lg">check</span>
-                  <span>Seamless automated employer payroll schedule uploads &amp; validation</span>
+                <li class="flex items-start gap-3 rounded-xl bg-surface-canvas p-3.5 font-body-sm text-body-sm">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg leading-none text-brand-gold-deep">upload_file</span>
+                  </span>
+                  <span class="min-w-0 flex-1 leading-5">Employer payroll schedule uploads and validation</span>
                 </li>
-                <li class="flex items-center gap-2.5 font-body-sm text-body-sm text-text-secondary">
-                  <span class="material-symbols-outlined text-brand-gold-deep text-lg">check</span>
-                  <span>Customizable employer vesting schedules and dedicated relationship desk</span>
+                <li class="flex items-start gap-3 rounded-xl bg-surface-canvas p-3.5 font-body-sm text-body-sm">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg leading-none text-brand-gold-deep">support_agent</span>
+                  </span>
+                  <span class="min-w-0 flex-1 leading-5">Dedicated employer relationship support</span>
                 </li>
               </ul>
             </div>
-            <div class="pt-6 mt-6 border-t border-border-subtle/30">
-              <a class="inline-flex items-center gap-2 font-label-md text-label-md text-brand-navy-midnight hover:text-brand-gold-deep font-semibold transition-colors"
-                href="./portal.html#employer">
-                Explore Employer Remittance Desk
-                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            <div class="mt-6 border-t border-surface-border pt-5">
+              <a class="inline-flex min-h-11 items-center gap-2 rounded-lg font-label-md text-label-md font-semibold text-brand-navy-midnight transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep"
+                href="#comparison-matrix">
+                Read more about corporate pensions
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+              </a>
+            </div>
+          </article>
+
+          <article id="pempamsie"
+            class="scheme-card flex h-full flex-col justify-between overflow-hidden rounded-2xl bg-primary-container p-6 text-surface-container-lowest shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
+            data-category="housing">
+            <div class="flex flex-col gap-5">
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center rounded-full bg-brand-gold-bright px-3 py-1.5 font-label-md text-label-md font-semibold text-on-secondary">
+                  Housing support
+                </span>
+                <span class="material-symbols-outlined text-2xl text-brand-gold-bright" aria-hidden="true">roofing</span>
+              </div>
+              <div>
+                <h3 class="font-headline-lg text-headline-lg text-surface-container-lowest">Pempamsie Housing Scheme</h3>
+                <p class="mt-3 font-body-md text-body-md leading-relaxed text-surface-dim">
+                  Eligible members may use accrued Tier 2, Tier 3, and CLOGSAG Fund benefits as support for a primary
+                  residence, subject to scheme terms and assessment.
+                </p>
+              </div>
+              <div class="overflow-hidden rounded-xl border border-white/10">
+                <img src="./assets/images/hero-couple.jpg"
+                  alt="A Ghanaian couple at home, representing the Pempamsie housing scheme"
+                  class="h-52 w-full object-cover">
+                <div class="flex items-center gap-2 bg-white/5 px-4 py-3 font-label-caps text-label-caps text-brand-gold-light">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">gavel</span>
+                  National Pensions Act, 2008 (Act 766)
+                </div>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-white/5 p-4">
+                <span class="font-label-caps text-label-caps uppercase text-brand-gold-light">Designed around your goals</span>
+                <p class="mt-1 font-body-sm text-body-sm leading-relaxed text-surface-container-high">
+                  Learn about eligibility, documents, application steps, and important conditions before applying.
+                </p>
+              </div>
+            </div>
+            <div class="mt-6 grid gap-3 border-t border-white/15 pt-5 sm:grid-cols-2">
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-white/25 px-4 py-3 text-center font-label-md text-label-md font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright"
+                href="#pempamsie-guide">
+                Read more about Pempamsie
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+              </a>
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-brand-gold-bright px-4 py-3 text-center font-label-md text-label-md font-semibold text-on-secondary shadow-sm transition-colors hover:bg-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright"
+                href="./assets/docs/NEW%20PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
+                download="NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+                Download application
+              </a>
+            </div>
+          </article>
+
+          <article id="retirement-planning"
+            class="scheme-card flex h-full flex-col justify-between rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
+            data-category="pensions">
+            <div class="flex flex-col gap-5">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center rounded-full bg-tertiary-fixed px-3 py-1.5 font-label-md text-label-md font-semibold text-primary-container">
+                  Advisory &amp; Actuarial
+                </span>
+                <span class="material-symbols-outlined text-2xl text-brand-navy-midnight" aria-hidden="true">event_available</span>
+              </div>
+              <div>
+                <h3 class="font-headline-lg text-headline-lg text-text-primary">Retirement Planning</h3>
+                <p class="mt-3 font-body-md text-body-md leading-relaxed text-text-secondary">
+                  Get support designing post-retirement income streams, understanding applicable tax exemptions, and
+                  planning a smoother transition from work.
+                </p>
+              </div>
+              <ul class="grid gap-3 text-text-secondary">
+                <li class="flex items-start gap-3 rounded-xl bg-surface-canvas p-3.5 font-body-sm text-body-sm">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg leading-none text-brand-gold-deep">calculate</span>
+                  </span>
+                  <span class="min-w-0 flex-1 leading-5">Actuarial projections and return estimates</span>
+                </li>
+                <li class="flex items-start gap-3 rounded-xl bg-surface-canvas p-3.5 font-body-sm text-body-sm">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg leading-none text-brand-gold-deep">groups</span>
+                  </span>
+                  <span class="min-w-0 flex-1 leading-5">Pre-retirement workshops for CLOGSAG staff</span>
+                </li>
+                <li class="flex items-start gap-3 rounded-xl bg-surface-canvas p-3.5 font-body-sm text-body-sm">
+                  <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg leading-none text-brand-gold-deep">schedule</span>
+                  </span>
+                  <span class="min-w-0 flex-1 leading-5">Guidance on retirement and benefit processing</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-6 border-t border-surface-border pt-5">
+              <a class="inline-flex min-h-11 items-center gap-2 rounded-lg font-label-md text-label-md font-semibold text-brand-navy-midnight transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep"
+                href="./index.html#calculator">
+                Explore retirement planning
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
               </a>
             </div>
           </article>
@@ -520,8 +537,8 @@
               <h3 class="text-lg font-bold text-slate-900">Ready to learn more or apply?</h3>
               <p class="mt-1 text-sm text-slate-700">Download the Pempamsie Housing Scheme application form.</p>
             </div>
-            <a href="./assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-              download="PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
+            <a href="./assets/docs/NEW%20PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
+              download="NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
               class="btn btn-amber btn-lg inline-flex items-center gap-2">
               <span class="material-symbols-outlined" aria-hidden="true">download</span>
               <span>Download application form</span>
@@ -762,7 +779,7 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <a class="flex items-center justify-between p-4 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all group"
-            href="./assets/docs/Tier_2_Enrollment_Form.pdf" download="Tier_2_Enrollment_Form.pdf">
+            href="./assets/docs/Tier_2_Enrollment%20%20or%20application_Form.pdf" download="Tier_2_Enrollment  or application_Form.pdf">
             <div class="flex items-center gap-3">
               <span
                 class="material-symbols-outlined text-brand-gold-deep text-2xl group-hover:scale-110 transition-transform">picture_as_pdf</span>
@@ -775,7 +792,7 @@
               class="material-symbols-outlined text-text-muted group-hover:text-brand-gold-deep transition-colors">download</span>
           </a>
           <a class="flex items-center justify-between p-4 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all group"
-            href="./assets/docs/Tier_3_Enrollment_Form.pdf" download="Tier_3_Enrollment_Form.pdf">
+            href="./assets/docs/TIER%203%20APPLICATION%20FORM.pdf" download="TIER 3 APPLICATION FORM.pdf">
             <div class="flex items-center gap-3">
               <span
                 class="material-symbols-outlined text-brand-gold-deep text-2xl group-hover:scale-110 transition-transform">picture_as_pdf</span>
@@ -788,8 +805,8 @@
               class="material-symbols-outlined text-text-muted group-hover:text-brand-gold-deep transition-colors">download</span>
           </a>
           <a class="flex items-center justify-between p-4 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all group"
-            href="./assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-            download="PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf">
+            href="./assets/docs/NEW%20PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
+            download="NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf">
             <div class="flex items-center gap-3">
               <span
                 class="material-symbols-outlined text-brand-navy-midnight text-2xl group-hover:scale-110 transition-transform">picture_as_pdf</span>
@@ -802,7 +819,7 @@
               class="material-symbols-outlined text-text-muted group-hover:text-brand-navy-midnight transition-colors">download</span>
           </a>
           <a class="flex items-center justify-between p-4 rounded-xl bg-surface-card shadow-sm hover:shadow-md transition-all group"
-            href="./assets/docs/Tier_2_Claim_Form.pdf" download="Tier_2_Claim_Form.pdf">
+            href="./assets/docs/tier%202%20retirement%20claim%20form.pdf" download="tier 2 retirement claim form.pdf">
             <div class="flex items-center gap-3">
               <span
                 class="material-symbols-outlined text-brand-navy-midnight text-2xl group-hover:scale-110 transition-transform">picture_as_pdf</span>
@@ -1020,6 +1037,7 @@
   </button>
 
   <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/downloads.js"></script>
   <script src="./assets/js/schemes.js"></script>
   <script src="./assets/js/urgent-help-hours.js"></script>
   <script src="./assets/js/urgent-help.js"></script>

@@ -26,6 +26,7 @@
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
   <script src="./assets/js/urgent-help-config.js"></script>
 
 </head>
@@ -49,7 +50,12 @@
       <nav id="primaryNavigation" aria-label="Primary navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads &amp; Forms</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
           <li><a href="./contact.html" class="nav-link">Contact Us & Regional Secretariats</a></li>
           <li class="nav-dropdown-wrapper">
             <a href="./schemes.html" class="nav-link nav-link-dropdown"
@@ -138,20 +144,6 @@
         </div>
 
         <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 pt-16 pb-24 relative z-10">
-          <!-- Breadcrumb & Regulatory Pill -->
-          <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
-            <div class="flex items-center gap-2 font-label-md text-label-md text-surface-dim">
-              <a class="hover:text-brand-gold-bright transition-colors" href="./index.html">Home</a>
-              <span class="text-on-surface-variant/40">/</span>
-              <span class="text-brand-gold-bright">About Us &amp; Governance</span>
-            </div>
-            <div
-              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-gold-deep/20 border border-brand-gold-bright/30 text-brand-gold-bright text-xs font-semibold">
-              <span class="material-symbols-outlined text-[15px]">verified</span>
-              <span>NPRA Licensed Corporate Trustee • Act 766</span>
-            </div>
-          </div>
-
           <!-- Hero Content Split Grid -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
             <div class="lg:col-span-8 flex flex-col gap-6">
@@ -178,10 +170,6 @@
                     class="w-full h-full object-cover">
                   <div
                     class="absolute inset-0 bg-gradient-to-t from-brand-navy-midnight via-transparent to-transparent">
-                  </div>
-                  <div
-                    class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand-navy-midnight/80 backdrop-blur-md text-brand-gold-bright font-label-caps text-label-caps flex items-center gap-1 border border-brand-gold-bright/30">
-                    <span class="material-symbols-outlined text-[13px]">verified</span>Dignified Retirement
                   </div>
                 </div>
                 <div class="p-5 flex flex-col gap-4">
@@ -262,11 +250,6 @@
       <!-- 3. The Core Covenant: The 3 Pillars of Confidentiality & Tripartite Separation -->
       <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-16 w-full">
         <div class="flex flex-col items-start max-w-3xl mb-12">
-          <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase tracking-wider mb-3">
-            <span class="material-symbols-outlined text-sm">shield</span>
-            Institutional Competence
-          </div>
           <h2 class="font-headline-xl text-headline-xl text-text-primary">The 3 Pillars of Member Confidentiality</h2>
           <p class="font-body-lg text-body-lg text-text-secondary mt-3">
             Hedge Pensions Trust’s institutional competence hinges on <strong>radical confidentiality</strong>—one of
@@ -292,11 +275,6 @@
               Comprehensive encryption and strict need-to-know protocols guard salary baselines, contribution schedules,
               and payroll deduction data against unauthorized disclosure or payroll leakage.
             </p>
-            <div
-              class="mt-auto pt-4 flex items-center gap-2 text-brand-gold-deep font-label-md text-label-md font-semibold">
-              <span class="material-symbols-outlined text-base">lock</span>
-              <span>Zero External Exposure</span>
-            </div>
           </div>
 
           <!-- Pillar 2 -->
@@ -315,11 +293,6 @@
               Worker profiles, employment histories, and individualized tier balances are held behind sovereign
               firewalls with decentralized access controls and secure digital portal verification.
             </p>
-            <div
-              class="mt-auto pt-4 flex items-center gap-2 text-brand-gold-deep font-label-md text-label-md font-semibold">
-              <span class="material-symbols-outlined text-base">lock</span>
-              <span>Encrypted Identifiers</span>
-            </div>
           </div>
 
           <!-- Pillar 3 -->
@@ -338,11 +311,6 @@
               Strict vault custody of nomination forms and survivor directives guarantees that your rightful dependants
               receive full settlements promptly, without bureaucratic friction or contestation.
             </p>
-            <div
-              class="mt-auto pt-4 flex items-center gap-2 text-brand-gold-deep font-label-md text-label-md font-semibold">
-              <span class="material-symbols-outlined text-base">lock</span>
-              <span>Sole-Trustee Vault Custody</span>
-            </div>
           </div>
         </div>
 
@@ -350,12 +318,6 @@
         <div class="bg-surface-container-low rounded-2xl p-8 lg:p-10 border border-surface-border flex flex-col gap-6">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-8 flex flex-col gap-3">
-              <div class="flex items-center gap-2">
-                <span
-                  class="px-3 py-1 rounded-full bg-success/15 text-success font-label-caps text-label-caps font-bold uppercase">
-                  Statutory Fiduciary Segregation (Act 766)
-                </span>
-              </div>
               <h3 class="font-headline-md text-headline-md text-text-primary font-bold">
                 Why Member Funds Are 100% Safe with Hedge Pensions Trust
               </h3>
@@ -446,11 +408,6 @@
         <div class="flex flex-col gap-8">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-surface-border">
             <div>
-              <div
-                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-[11px] font-bold uppercase tracking-wider mb-2">
-                <span class="material-symbols-outlined text-sm">gavel</span>
-                Fiduciary Oversight
-              </div>
               <h2 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">
                 Members of the Board of Trustees
               </h2>
@@ -617,10 +574,6 @@
           <div
             class="bg-surface-card rounded-2xl p-8 md:p-10 shadow-sm border border-surface-border flex flex-col justify-between gap-6 hover:shadow-md transition-all">
             <div class="flex flex-col gap-4">
-              <div
-                class="w-12 h-12 rounded-xl bg-brand-gold-light text-brand-gold-deep flex items-center justify-center shadow-xs">
-                <span class="material-symbols-outlined text-2xl">track_changes</span>
-              </div>
               <span class="font-label-caps text-label-caps uppercase text-brand-gold-deep tracking-wider font-bold">
                 Mission of Hedge Pensions Trust
               </span>
@@ -632,8 +585,7 @@
                 safe, prudent and strategic investment policies.”
               </p>
             </div>
-            <div class="bg-surface-container-low rounded-xl p-4 flex items-center gap-3">
-              <span class="material-symbols-outlined text-brand-gold-deep text-lg">check_circle</span>
+            <div class="bg-surface-container-low rounded-xl p-4">
               <span class="font-body-sm text-body-sm text-text-primary">Capital preservation prioritized across Tier-2
                 and Tier-3 funds.</span>
             </div>
@@ -643,10 +595,6 @@
           <div
             class="bg-surface-card rounded-2xl p-8 md:p-10 shadow-sm border border-surface-border flex flex-col justify-between gap-6 hover:shadow-md transition-all">
             <div class="flex flex-col gap-4">
-              <div
-                class="w-12 h-12 rounded-xl bg-primary-fixed text-primary-container flex items-center justify-center shadow-xs">
-                <span class="material-symbols-outlined text-2xl">visibility</span>
-              </div>
               <span class="font-label-caps text-label-caps uppercase text-primary-container tracking-wider font-bold">
                 Vision of Hedge Pensions Trust
               </span>
@@ -658,8 +606,7 @@
                 and secured pension income.”
               </p>
             </div>
-            <div class="bg-surface-container-low rounded-xl p-4 flex items-center gap-3">
-              <span class="material-symbols-outlined text-primary-container text-lg">check_circle</span>
+            <div class="bg-surface-container-low rounded-xl p-4">
               <span class="font-body-sm text-body-sm text-text-primary">Powered by state-of-the-art Information and
                 Communication Technology.</span>
             </div>
@@ -669,9 +616,6 @@
         <!-- The 4 Core Operational Strengths from Official Site -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <div class="bg-surface-card rounded-2xl p-6 shadow-sm border border-surface-border flex flex-col gap-3">
-            <div class="w-10 h-10 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
-              <span class="material-symbols-outlined text-xl">payments</span>
-            </div>
             <h4 class="font-headline-sm text-headline-sm text-text-primary font-bold">One-Time Payment</h4>
             <p class="text-xs text-text-secondary leading-relaxed">
               Prompt disbursement of exit lump-sums upon statutory vesting, eliminating bureaucratic delays for retiring
@@ -679,9 +623,6 @@
             </p>
           </div>
           <div class="bg-surface-card rounded-2xl p-6 shadow-sm border border-surface-border flex flex-col gap-3">
-            <div class="w-10 h-10 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
-              <span class="material-symbols-outlined text-xl">support_agent</span>
-            </div>
             <h4 class="font-headline-sm text-headline-sm text-text-primary font-bold">24/7 Digital Support</h4>
             <p class="text-xs text-text-secondary leading-relaxed">
               Instant self-service member portal access, WhatsApp advisory routing, and dedicated institutional officers
@@ -689,9 +630,6 @@
             </p>
           </div>
           <div class="bg-surface-card rounded-2xl p-6 shadow-sm border border-surface-border flex flex-col gap-3">
-            <div class="w-10 h-10 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
-              <span class="material-symbols-outlined text-xl">pie_chart</span>
-            </div>
             <h4 class="font-headline-sm text-headline-sm text-text-primary font-bold">Prudent Allocation</h4>
             <p class="text-xs text-text-secondary leading-relaxed">
               Strategic investment portfolios balanced for sustainable dividends, sovereign instruments, and statutory
@@ -699,9 +637,6 @@
             </p>
           </div>
           <div class="bg-surface-card rounded-2xl p-6 shadow-sm border border-surface-border flex flex-col gap-3">
-            <div class="w-10 h-10 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
-              <span class="material-symbols-outlined text-xl">badge</span>
-            </div>
             <h4 class="font-headline-sm text-headline-sm text-text-primary font-bold">Experienced Staff</h4>
             <p class="text-xs text-text-secondary leading-relaxed">
               Certified actuarial and pensions practitioners steeped in Ghana's Three-Tier pension structure and civil
@@ -711,156 +646,10 @@
         </div>
       </section>
 
-      <!-- 6. Nationwide Decentralized Presence: All 10 Traditional Regions -->
-      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-12 w-full">
-        <div class="bg-surface-container-low rounded-3xl p-8 md:p-12 shadow-sm border border-surface-border">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div class="lg:col-span-5 flex flex-col gap-5">
-              <span class="font-label-caps text-label-caps uppercase text-brand-gold-deep tracking-wider font-bold">
-                Decentralized Member Support
-              </span>
-              <h2 class="font-headline-xl text-headline-xl text-text-primary font-bold">
-                Serving Members Across All 10 Traditional Regions
-              </h2>
-              <p class="font-body-lg text-body-lg text-text-secondary leading-relaxed">
-                Headquartered at the <strong>CLOGSAG Building in the Ministries, Accra</strong>, our operational reach
-                extends through decentralized liaison secretariats to ensure civil servants can access help locally
-                without traveling to the capital.
-              </p>
-              <div class="flex flex-wrap items-center gap-3 pt-2">
-                <div
-                  class="p-3 bg-surface-card rounded-xl shadow-xs border border-surface-border flex items-center gap-2">
-                  <span class="material-symbols-outlined text-brand-gold-deep">pin_drop</span>
-                  <span class="font-label-md text-label-md text-text-primary font-semibold">Ministries,
-                    Accra</span>
-                </div>
-                <a href="tel:+233302666581"
-                  class="p-3 bg-surface-card rounded-xl shadow-xs border border-surface-border flex items-center gap-2 hover:text-brand-gold-deep transition-colors">
-                  <span class="material-symbols-outlined text-brand-gold-deep">call</span>
-                  <span class="font-label-md text-label-md font-semibold">+233 302 666 581</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- 10 Regional Desks Grid -->
-            <div class="lg:col-span-7">
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Greater Accra</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Ashanti Region</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Bono Region</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Central Region</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Eastern Region</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Northern Region</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Upper East</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Upper West</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Western Region</span>
-                </div>
-                <div class="bg-surface-card p-3.5 rounded-xl border border-surface-border flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-brand-gold-bright shrink-0"></span>
-                  <span class="text-xs font-semibold text-text-primary">Volta Region</span>
-                </div>
-                <div
-                  class="col-span-2 bg-brand-navy-midnight text-surface-container-lowest p-3.5 rounded-xl flex items-center justify-between">
-                  <span class="text-xs font-medium">Need to locate your zonal liaison?</span>
-                  <a class="text-xs font-bold text-brand-gold-bright hover:underline flex items-center gap-1"
-                    href="./contact.html">
-                    <span>View Branches</span>
-                    <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Head Office & Service Experience Center Premises Strip -->
-          <div class="mt-10 pt-8 border-t border-surface-border">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-              <div>
-                <span class="font-label-caps text-label-caps uppercase text-brand-gold-deep tracking-wider font-bold">
-                  Accra Operations Office
-                </span>
-                <h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">
-                  Our Head Office &amp; Service Experience Center
-                </h3>
-              </div>
-              <a href="./contact.html"
-                class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep hover:text-secondary font-semibold transition-colors">
-                <span>View All Premises Photos &amp; Directions</span>
-                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-              </a>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-              <div class="bg-surface-card rounded-2xl overflow-hidden shadow-sm border border-surface-border group">
-                <div class="aspect-video w-full overflow-hidden">
-                  <img src="./assets/images/hpt-headquarters-facade.jpg"
-                    alt="Hedge Pensions Trust Head Office building exterior with main signage"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                </div>
-                <div class="p-4">
-                  <p class="font-label-md text-label-md text-text-primary font-bold">Head Office Building</p>
-                  <p class="font-body-sm text-body-sm text-text-secondary">Trustee administration &amp; executive secretariat</p>
-                </div>
-              </div>
-              <div class="bg-surface-card rounded-2xl overflow-hidden shadow-sm border border-surface-border group">
-                <div class="aspect-video w-full overflow-hidden">
-                  <img src="./assets/images/hpt-service-experience-center.jpg"
-                    alt="Hedge Pensions Trust Service Experience Center courtyard and schemes directory"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                </div>
-                <div class="p-4">
-                  <p class="font-label-md text-label-md text-text-primary font-bold">Service Experience Center</p>
-                  <p class="font-body-sm text-body-sm text-text-secondary">Dedicated walk-in member consultation &amp; claims desk</p>
-                </div>
-              </div>
-              <div class="bg-surface-card rounded-2xl overflow-hidden shadow-sm border border-surface-border group">
-                <div class="aspect-video w-full overflow-hidden">
-                  <img src="./assets/images/hpt-compound-view.jpg"
-                    alt="Wide view of Hedge Pensions Trust office compound and Service Experience Center"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                </div>
-                <div class="p-4">
-                  <p class="font-label-md text-label-md text-text-primary font-bold">Accessible Office Compound</p>
-                  <p class="font-body-sm text-body-sm text-text-secondary">Gated compound with on-site visitor parking</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- 7. FAQ Accordion: 3 Real Member Fiduciary Questions -->
       <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-12 w-full">
         <div class="max-w-3xl mx-auto flex flex-col gap-6">
           <div class="text-center flex flex-col gap-2">
-            <span
-              class="font-label-caps text-label-caps uppercase text-brand-gold-deep tracking-wider font-bold">Fiduciary
-              Clarity</span>
             <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">Frequently Asked Questions</h2>
             <p class="font-body-md text-body-md text-text-secondary">Clear answers about how Hedge Pensions Trust
               manages your retirement savings.</p>
@@ -1152,6 +941,7 @@
   </button>
 
   <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/downloads.js"></script>
   <script src="./assets/js/contact.js"></script>
   <script src="./assets/js/urgent-help-hours.js"></script>
   <script src="./assets/js/urgent-help.js"></script>

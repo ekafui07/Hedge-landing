@@ -26,6 +26,7 @@
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
   <script src="./assets/js/urgent-help-config.js"></script>
 
 </head>
@@ -49,7 +50,13 @@
       <nav id="primaryNavigation" aria-label="Primary navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-          <li><a href="./downloads.html" class="nav-link active" aria-current="page">Downloads & Forms</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown active" aria-current="page"
+              aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads &amp; Forms</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
           <li><a href="./contact.html" class="nav-link">Contact Us & Regional Secretariats</a></li>
           <li class="nav-dropdown-wrapper">
             <a href="./schemes.html" class="nav-link nav-link-dropdown"
@@ -159,7 +166,7 @@
               <div class="flex flex-col"><span
                   class="font-label-caps text-label-caps uppercase tracking-wider text-brand-gold-bright">Available
                   Downloads</span><span
-                  class="font-stat-numeric text-stat-numeric text-surface-container-lowest leading-tight">07</span><span
+                  class="font-stat-numeric text-stat-numeric text-surface-container-lowest leading-tight">17</span><span
                   class="font-body-sm text-body-sm text-surface-dim">All verified PDF templates</span></div>
               <div
                 class="w-12 h-12 rounded-xl bg-brand-gold-bright/20 flex items-center justify-center text-brand-gold-bright shrink-0 hover:bg-brand-gold-bright/30 transition-colors">
@@ -181,11 +188,11 @@
                 class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted text-[20px]">search</span>
               <input
                 class="w-full h-11 pl-11 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-text-primary placeholder:text-text-muted outline-none focus:bg-surface-container-lowest transition-all"
-                id="formSearchInput" onkeyup="filterForms()" placeholder="Search form title, scheme tier, or code..."
+                id="formSearchInput" placeholder="Search form title, scheme tier, or code..."
                 type="text">
               <button
                 class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary text-xs"
-                id="clearSearchBtn" onclick="clearSearch()">
+                id="clearSearchBtn">
                 <span class="material-symbols-outlined text-[16px]">close</span>
               </button>
             </div>
@@ -193,29 +200,29 @@
             <div class="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0"
               id="categoryFilterContainer">
               <button
-                class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-brand-navy-midnight text-on-primary transition-all whitespace-nowrap shadow-sm"
-                data-category="all" onclick="setFilter('all')">
-                All Documents (7)
+                class="category-filter-btn active px-4 py-2 rounded-lg font-label-md text-label-md bg-brand-navy-midnight text-on-primary transition-all whitespace-nowrap shadow-sm"
+                data-category="all">
+                All Documents (17)
               </button>
               <button
                 class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
-                data-category="enrollment" onclick="setFilter('enrollment')">
-                Enrollment
+                data-category="general">
+                General Files (4)
               </button>
               <button
                 class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
-                data-category="claim" onclick="setFilter('claim')">
-                Claims &amp; Benefits
+                data-category="tier2">
+                Tier 2 (2)
               </button>
               <button
                 class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
-                data-category="updates" onclick="setFilter('updates')">
-                Member Records
+                data-category="tier3">
+                Tier 3 (CLOGSAG Fund) (7)
               </button>
               <button
                 class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
-                data-category="welfare" onclick="setFilter('welfare')">
-                Housing &amp; Guides
+                data-category="pempamsie">
+                Pempamsie Housing Files (4)
               </button>
             </div>
           </div>
@@ -283,8 +290,8 @@
               </div>
               <div class="pt-6 mt-4 flex items-center justify-between gap-3">
                 <a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm group-hover:shadow"
-                  href="./assets/docs/Tier_2_Enrollment_Form.pdf" download="Tier_2_Enrollment_Form.pdf"
-                  onclick="triggerDownload('Tier_2_Enrollment_Form.pdf')">
+                  href="./assets/docs/Tier_2_Enrollment%20%20or%20application_Form.pdf" download="Tier_2_Enrollment  or application_Form.pdf"
+                  onclick="triggerDownload('Tier_2_Enrollment  or application_Form.pdf')">
                   <span class="material-symbols-outlined text-[18px]">download</span>
                   <span class="">Download Official Form (PDF)</span>
                 </a>
@@ -337,8 +344,8 @@
               </div>
               <div class="pt-6 mt-4 flex items-center justify-between gap-3">
                 <a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm group-hover:shadow"
-                  href="./assets/docs/Tier_3_Enrollment_Form.pdf" download="Tier_3_Enrollment_Form.pdf"
-                  onclick="triggerDownload('Tier_3_Enrollment_Form.pdf')">
+                  href="./assets/docs/TIER%203%20APPLICATION%20FORM.pdf" download="TIER 3 APPLICATION FORM.pdf"
+                  onclick="triggerDownload('TIER 3 APPLICATION FORM.pdf')">
                   <span class="material-symbols-outlined text-[18px]">download</span>
                   <span class="">Download Official Form (PDF)</span>
                 </a>
@@ -391,8 +398,8 @@
               </div>
               <div class="pt-6 mt-4 flex items-center justify-between gap-3">
                 <a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-brand-gold-bright text-on-secondary font-label-md text-label-md hover:bg-brand-gold-deep transition-all shadow-sm group-hover:shadow"
-                  href="./assets/docs/Tier_2_Claim_Form.pdf" download="Tier_2_Claim_Form.pdf"
-                  onclick="triggerDownload('Tier_2_Claim_Form.pdf')">
+                  href="./assets/docs/tier%202%20retirement%20claim%20form.pdf" download="tier 2 retirement claim form.pdf"
+                  onclick="triggerDownload('tier 2 retirement claim form.pdf')">
                   <span class="material-symbols-outlined text-[18px]">download</span>
                   <span class="">Download Claim Form (PDF)</span>
                 </a>
@@ -445,8 +452,8 @@
               </div>
               <div class="pt-6 mt-4 flex items-center justify-between gap-3">
                 <a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm group-hover:shadow"
-                  href="./assets/docs/Survivors_Claim_Form.pdf" download="Survivors_Claim_Form.pdf"
-                  onclick="triggerDownload('Survivors_Claim_Form.pdf')">
+                  href="./assets/docs/survivors%20claim%20form%20tier%202_0001.pdf" download="survivors claim form tier 2_0001.pdf"
+                  onclick="triggerDownload('survivors claim form tier 2_0001.pdf')">
                   <span class="material-symbols-outlined text-[18px]">download</span>
                   <span class="">Download Official Form (PDF)</span>
                 </a>
@@ -499,8 +506,8 @@
               </div>
               <div class="pt-6 mt-4 flex items-center justify-between gap-3">
                 <a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm group-hover:shadow"
-                  href="./assets/docs/Member_Update_Form.pdf" download="Member_Update_Form.pdf"
-                  onclick="triggerDownload('Member_Update_Form.pdf')">
+                  href="./assets/docs/member%20update%20form%20tier%202_0001.pdf" download="member update form tier 2_0001.pdf"
+                  onclick="triggerDownload('member update form tier 2_0001.pdf')">
                   <span class="material-symbols-outlined text-[18px]">download</span>
                   <span class="">Download Official Form (PDF)</span>
                 </a>
@@ -554,9 +561,9 @@
               </div>
               <div class="pt-6 mt-4 flex items-center justify-between gap-3">
                 <a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all shadow-sm group-hover:shadow"
-                  href="./assets/docs/PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-                  download="PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf"
-                  onclick="triggerDownload('PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf')">
+                  href="./assets/docs/NEW%20PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
+                  download="NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
+                  onclick="triggerDownload('NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf')">
                   <span class="material-symbols-outlined text-[18px]">download</span>
                   <span class="">Download Official Form (PDF)</span>
                 </a>
@@ -575,24 +582,21 @@
                   </div>
                   <div class="flex flex-col">
                     <div class="mb-1">
-                      <span class="font-body-sm text-body-sm text-text-muted">PDF • 5.1 MB (Full Color)</span>
+                      <span class="font-body-sm text-body-sm text-text-muted">                      Not currently available</span>
                     </div>
                     <h3 class="font-headline-sm text-headline-sm text-text-primary">
                       Online Member Portal User Manual &amp; Self-Service Guide
                     </h3>
                     <p class="font-body-md text-body-md text-text-secondary mt-1 max-w-2xl">
-                      Comprehensive step-by-step visual instructions explaining account registration, bi-annual
-                      statement verification, beneficiary amendments, and mobile self-service navigation.
+                      A replacement portal guide PDF is not currently available in the documents folder.
                     </p>
                   </div>
                 </div>
                 <div class="flex items-center gap-3 shrink-0">
-                  <a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-brand-gold-bright text-on-secondary font-label-md text-label-md hover:bg-brand-gold-deep transition-all shadow-sm"
-                    href="./assets/docs/Online_Portal_Guide.pdf" download="Online_Portal_Guide.pdf"
-                    onclick="triggerDownload('Online_Portal_Guide.pdf')">
+                  <span class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-surface-container-low text-text-muted font-label-md text-label-md">
                     <span class="material-symbols-outlined text-[20px]">menu_book</span>
-                    <span class="">Download User Guide (PDF)</span>
-                  </a>
+                    <span class="">Portal Guide Unavailable</span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -608,7 +612,7 @@
               reset all filters.
             </p>
             <button class="px-4 py-2 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md"
-              onclick="resetSearchAndFilter()">
+              onclick="window.resetDownloadLibrary()">
               Reset Filter &amp; Search
             </button>
           </div>

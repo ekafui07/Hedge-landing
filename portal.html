@@ -26,6 +26,7 @@
   <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
   <script src="./assets/js/urgent-help-config.js"></script>
 
 </head>
@@ -49,7 +50,12 @@
       <nav id="primaryNavigation" aria-label="Primary navigation">
         <ul class="nav-menu">
           <li><a href="./index.html" class="nav-link">Home</a></li>
-          <li><a href="./downloads.html" class="nav-link">Downloads & Forms</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads &amp; Forms</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
           <li><a href="./contact.html" class="nav-link">Contact Us & Regional Secretariats</a></li>
           <li class="nav-dropdown-wrapper">
             <a href="./schemes.html" class="nav-link nav-link-dropdown"
@@ -194,12 +200,12 @@
               <span class="material-symbols-outlined">open_in_new</span>
             </a>
             <div style="margin-top: 0.85rem; text-align: center;">
-              <a href="./assets/docs/Online_Portal_Guide.pdf" download="Online_Portal_Guide.pdf"
+              <span
                 style="font-size: 0.85rem; color: var(--color-text-secondary); text-decoration: underline; display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem;">
                 <span class="material-symbols-outlined"
                   style="font-size: 16px; color: var(--color-amber-primary);">help</span>
-                <span>Need help logging in? Download Portal User Guide (PDF)</span>
-              </a>
+                <span>Portal User Guide PDF is currently unavailable.</span>
+              </span>
             </div>
           </div>
 
@@ -465,6 +471,7 @@
   </button>
 
   <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/downloads.js"></script>
   <script src="./assets/js/urgent-help-hours.js"></script>
   <script src="./assets/js/urgent-help.js"></script>
 </body>
