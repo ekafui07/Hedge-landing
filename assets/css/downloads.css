@@ -31,7 +31,7 @@
 .downloads-nav-category-toggle:hover,
 .downloads-nav-category.expanded > .downloads-nav-category-toggle {
   background: var(--color-amber-light);
-  color: var(--color-amber-hover);
+  color: var(--color-amber-text);
 }
 
 .downloads-nav-category-toggle .material-symbols-outlined {

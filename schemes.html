@@ -151,7 +151,7 @@
                 Service, Local Government staff (CLOGSAG), and institutional employers with robust, fully compliant
                 pension management, guaranteed confidentiality, and sovereign-grade asset stewardship.</p>
               <div class="flex flex-wrap items-center gap-4 pt-4 w-full"><a
-                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-bright text-on-secondary font-label-lg text-label-lg shadow-md hover:bg-brand-gold-deep transition-all transform hover:-translate-y-0.5"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-bright text-brand-navy-midnight font-label-lg text-label-lg shadow-md hover:bg-brand-gold-deep hover:text-white transition-all transform hover:-translate-y-0.5"
                   href="#schemes-breakdown">Explore Schemes<span
                     class="material-symbols-outlined text-lg">arrow_downward</span></a><a
                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-lowest/10 text-surface-container-lowest font-label-lg text-label-lg hover:bg-surface-container-lowest/20 backdrop-blur-md transition-all"
@@ -163,15 +163,6 @@
                   src="./assets/images/senior-pensioners.jpg"
                   alt="Happy dignified Ghanaian senior pensioners enjoying peaceful retirement"
                   class="w-full h-80 object-contain rounded-xl">
-                <div
-                  class="absolute bottom-3 left-3 right-3 p-3 rounded-lg bg-brand-navy-midnight/80 backdrop-blur-md flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-2"><span
-                      class="material-symbols-outlined text-brand-gold-bright text-lg">verified</span><span
-                      class="font-label-caps text-label-caps text-surface-container-lowest uppercase tracking-wider">Dignity
-                      &amp; Financial Peace in Retirement</span></div><span
-                    class="px-2 py-0.5 rounded bg-brand-gold-bright text-on-secondary font-label-caps text-label-caps">CLOGSAG
-                    Tier 2 &amp; 3</span>
-                </div>
               </div>
             </div>
           </div>
@@ -317,50 +308,54 @@
           </article>
 
           <article id="pempamsie"
-            class="scheme-card flex h-full flex-col justify-between overflow-hidden rounded-2xl bg-primary-container p-6 text-surface-container-lowest shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
+            class="scheme-card grid grid-cols-1 overflow-hidden rounded-2xl bg-primary-container text-surface-container-lowest shadow-md transition-all duration-300 hover:shadow-xl md:col-span-2 lg:grid-cols-12"
             data-category="housing">
-            <div class="flex flex-col gap-5">
+            <div class="relative min-h-[17rem] overflow-hidden sm:min-h-[22rem] lg:col-span-6 lg:min-h-[30rem]">
+              <img src="./assets/images/pempamsie-home.jpg"
+                alt="Modern Ghanaian home with a landscaped garden, illustrating a primary-residence goal"
+                class="absolute inset-0 h-full w-full object-cover">
+            </div>
+            <div class="flex flex-col justify-center gap-6 p-6 sm:p-8 lg:col-span-6 lg:p-10">
               <div class="flex items-center justify-between gap-4">
-                <span class="inline-flex items-center rounded-full bg-brand-gold-bright px-3 py-1.5 font-label-md text-label-md font-semibold text-on-secondary">
+                <span class="inline-flex items-center rounded-full bg-brand-gold-bright px-3 py-1.5 font-label-md text-label-md font-semibold text-brand-navy-midnight">
                   Housing support
                 </span>
                 <span class="material-symbols-outlined text-2xl text-brand-gold-bright" aria-hidden="true">roofing</span>
               </div>
               <div>
-                <h3 class="font-headline-lg text-headline-lg text-surface-container-lowest">Pempamsie Housing Scheme</h3>
+                <h3 class="font-headline-xl text-headline-xl text-surface-container-lowest">Pempamsie Housing Scheme</h3>
                 <p class="mt-3 font-body-md text-body-md leading-relaxed text-surface-dim">
-                  Eligible members may use accrued Tier 2, Tier 3, and CLOGSAG Fund benefits as support for a primary
-                  residence, subject to scheme terms and assessment.
+                  A home project can start with a plan. Eligible members may use accrued Tier 2, Tier 3, and CLOGSAG
+                  Fund benefits to support a primary residence, subject to eligibility, scheme terms, and assessment.
                 </p>
               </div>
-              <div class="overflow-hidden rounded-xl border border-white/10">
-                <img src="./assets/images/hero-couple.jpg"
-                  alt="A Ghanaian couple at home, representing the Pempamsie housing scheme"
-                  class="h-52 w-full object-cover">
-                <div class="flex items-center gap-2 bg-white/5 px-4 py-3 font-label-caps text-label-caps text-brand-gold-light">
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">gavel</span>
-                  National Pensions Act, 2008 (Act 766)
-                </div>
+              <ul class="grid gap-3 sm:grid-cols-3" aria-label="Pempamsie housing project types">
+                <li class="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 p-3 font-label-sm text-label-sm text-surface-container-high">
+                  <span class="material-symbols-outlined text-lg text-brand-gold-bright" aria-hidden="true">landscape</span>
+                  Land purchase
+                </li>
+                <li class="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 p-3 font-label-sm text-label-sm text-surface-container-high">
+                  <span class="material-symbols-outlined text-lg text-brand-gold-bright" aria-hidden="true">construction</span>
+                  Construction
+                </li>
+                <li class="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 p-3 font-label-sm text-label-sm text-surface-container-high">
+                  <span class="material-symbols-outlined text-lg text-brand-gold-bright" aria-hidden="true">home</span>
+                  Home completion
+                </li>
+              </ul>
+              <div class="grid gap-3 sm:grid-cols-2">
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-white/25 px-4 py-3 text-center font-label-md text-label-md font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright"
+                  href="#pempamsie-guide">
+                  Explore the scheme
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+                </a>
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-brand-gold-bright px-4 py-3 text-center font-label-md text-label-md font-semibold text-brand-navy-midnight shadow-sm transition-colors hover:bg-brand-gold-deep hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright"
+                  href="./assets/docs/NEW%20PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
+                  download="NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+                  Download application
+                </a>
               </div>
-              <div class="rounded-xl border border-white/10 bg-white/5 p-4">
-                <span class="font-label-caps text-label-caps uppercase text-brand-gold-light">Designed around your goals</span>
-                <p class="mt-1 font-body-sm text-body-sm leading-relaxed text-surface-container-high">
-                  Learn about eligibility, documents, application steps, and important conditions before applying.
-                </p>
-              </div>
-            </div>
-            <div class="mt-6 grid gap-3 border-t border-white/15 pt-5 sm:grid-cols-2">
-              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-white/25 px-4 py-3 text-center font-label-md text-label-md font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright"
-                href="#pempamsie-guide">
-                Read more about Pempamsie
-                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
-              </a>
-              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-brand-gold-bright px-4 py-3 text-center font-label-md text-label-md font-semibold text-on-secondary shadow-sm transition-colors hover:bg-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright"
-                href="./assets/docs/NEW%20PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf"
-                download="NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf">
-                <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
-                Download application
-              </a>
             </div>
           </article>
 
@@ -849,7 +844,7 @@
             </p>
           </div>
           <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full sm:w-auto">
-            <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-bright text-on-secondary font-label-lg text-label-lg hover:bg-brand-gold-deep transition-all shadow-md"
+            <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-brand-gold-bright text-brand-navy-midnight font-label-lg text-label-lg hover:bg-brand-gold-deep hover:text-white transition-all shadow-md"
               href="./downloads.html">
               <span class="material-symbols-outlined text-lg">download</span>
               Download Enrollment Forms

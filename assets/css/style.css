@@ -17,6 +17,7 @@
   /* Sovereign Amber & Hedge Orange Spectrum (Official White & Orange Palette) */
   --color-amber-primary: #F5A207;
   --color-amber-hover: #EA580C;
+  --color-amber-text: #B45309;
   --color-amber-bright: #FFB020;
   --color-amber-light: #FFF7ED;
   --color-amber-soft: rgba(245, 162, 7, 0.14);
@@ -486,7 +487,7 @@ button, input, select, textarea {
 }
 
 .dropdown-item-highlight {
-  color: var(--color-amber-primary) !important;
+  color: var(--color-amber-text) !important;
   font-weight: 700;
   border-top: 1px dashed var(--color-border);
   margin-top: 0.25rem;
@@ -495,7 +496,7 @@ button, input, select, textarea {
 
 .dropdown-item-highlight:hover {
   background-color: var(--color-amber-light, #FEF3C7) !important;
-  color: var(--color-amber-hover, #A16207) !important;
+  color: var(--color-amber-text) !important;
 }
 
 /* Mobile Drawer Sublinks */
@@ -518,7 +519,7 @@ button, input, select, textarea {
 }
 
 .drawer-sublink:hover {
-  color: var(--color-amber-primary);
+  color: var(--color-amber-text);
 }
 
 /* Header CTAs */

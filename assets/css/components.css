@@ -36,14 +36,15 @@
 
 .btn-amber {
   background: linear-gradient(135deg, #F5A207 0%, #EA580C 100%);
-  color: #FFFFFF !important;
+  color: var(--color-primary-navy) !important;
   border: 1px solid #F5A207;
   box-shadow: 0 4px 16px rgba(245, 162, 7, 0.32);
 }
 
 .btn-amber:hover {
-  background: linear-gradient(135deg, #FF9500 0%, #D95400 100%);
-  border-color: #FF9500;
+  background: linear-gradient(135deg, #B45309 0%, #C2410C 100%);
+  color: #FFFFFF !important;
+  border-color: #B45309;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(245, 162, 7, 0.45);
 }
@@ -214,7 +215,7 @@
   align-items: center;
   justify-content: center;
   background: var(--color-amber-light);
-  color: var(--color-amber-primary);
+  color: var(--color-amber-text);
 }
 
 .bento-icon-wrapper.navy {
@@ -239,7 +240,7 @@
   height: 42px;
   border-radius: var(--radius-sm);
   background: var(--color-amber-light);
-  color: var(--color-amber-hover);
+  color: var(--color-amber-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -326,7 +327,7 @@
 
 .accordion-trigger .chevron {
   transition: transform var(--transition-normal);
-  color: var(--color-amber-primary);
+  color: var(--color-amber-text);
   flex-shrink: 0;
 }
 
@@ -574,7 +575,7 @@
 
 .portal-link-arrow {
   flex: 0 0 auto;
-  color: var(--color-amber-primary);
+  color: var(--color-amber-text);
 }
 
 .portal-link-row:focus-visible,
