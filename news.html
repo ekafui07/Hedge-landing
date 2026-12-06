@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News &amp; Impact | Hedge Pensions Trust</title>
+  <meta name="description"
+    content="Explore Hedge Pensions Trust scheme features, member services, facilities, and confirmed programme updates.">
+  <link rel="icon" type="image/png" href="./assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/news.css">
+  <script src="./assets/js/urgent-help-config.js"></script>
+</head>
+
+<body class="min-h-screen flex flex-col font-sans">
+  <header class="header-wrapper">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-identity" aria-label="Hedge Pensions Trust Homepage">
+        <img src="./assets/images/logo.png" alt="Hedge Pensions Trust Logo" class="brand-logo-img">
+        <div class="brand-text-lockup">
+          <span class="brand-name">HEDGE PENSIONS TRUST</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
+        </div>
+      </a>
+
+      <nav id="primaryNavigation" aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false"
+              aria-controls="downloadsNavMenu">
+              <span>Downloads</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu"
+              aria-label="Download categories"></ul>
+          </li>
+          <li><a href="./contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown" aria-expanded="false"
+              aria-controls="whatWeDoMenu">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing
+                  Scheme</a></li>
+            </ul>
+          </li>
+          <li><a href="./news.html" class="nav-link active" aria-current="page">News &amp; Impact</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./portal.html" class="btn-portal" aria-label="Go to Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
+          <span>Portal Login</span>
+        </a>
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div class="brand-identity">
+        <img src="./assets/images/logo.png" alt="Hedge Pensions Trust" style="height: 36px;">
+        <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
+      </div>
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close navigation">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Contact Us</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
+      <a href="./news.html" class="drawer-nav-link active" aria-current="page"><span>News &amp; Impact</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
+        <span>Member &amp; Employer Portal</span>
+      </a>
+    </div>
+  </aside>
+
+  <main class="flex-grow news-page">
+    <section class="news-hero">
+      <div class="news-hero-glow" aria-hidden="true"></div>
+      <div class="container news-hero-content">
+        <p class="news-eyebrow">Stories from Hedge Pensions Trust</p>
+        <h1>News <span>&amp; Impact</span></h1>
+        <p class="news-hero-copy">
+          Explore our schemes, member services, and the places where we serve. Confirmed event and programme updates
+          will be shared here as they become available.
+        </p>
+      </div>
+    </section>
+
+    <section class="news-stories container" aria-labelledby="news-stories-title">
+      <div class="news-section-heading">
+        <div>
+          <p class="news-eyebrow news-eyebrow-dark">Explore HPT</p>
+          <h2 id="news-stories-title">Schemes, services &amp; facilities</h2>
+        </div>
+        <p>Helpful information and features, with links to the details members need.</p>
+      </div>
+
+      <div class="news-story-grid">
+        <article class="news-story-card">
+          <a class="news-story-image" href="./schemes.html#pempamsie"
+            aria-label="Explore the Pempamsie Housing Scheme">
+            <img src="./assets/images/housing-pempamsie.jpg"
+              alt="A modern home in a landscaped residential community" loading="lazy">
+          </a>
+          <div class="news-story-content">
+            <p class="news-story-category">Housing scheme</p>
+            <h3><a href="./schemes.html#pempamsie">Pempamsie Housing Scheme</a></h3>
+            <p>Eligible members may use qualifying pension benefits toward a primary residence, subject to scheme terms
+              and assessment.</p>
+            <a class="news-story-link" href="./schemes.html#pempamsie">
+              Explore the scheme <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-story-card">
+          <a class="news-story-image" href="./contact.html"
+            aria-label="Find member support and regional contact details">
+            <img src="./assets/images/hpt-service-experience-center.jpg"
+              alt="Hedge Pensions Trust service experience centre in Accra" loading="lazy">
+          </a>
+          <div class="news-story-content">
+            <p class="news-story-category">Member services</p>
+            <h3><a href="./contact.html">Here to support members</a></h3>
+            <p>Find contact details for our Accra office and regional secretariats across Ghana.</p>
+            <a class="news-story-link" href="./contact.html">
+              Find a contact <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="news-story-card">
+          <a class="news-story-image" href="./contact.html"
+            aria-label="View contact information for the HPT head office">
+            <img src="./assets/images/hpt-headquarters-facade.jpg"
+              alt="Hedge Pensions Trust head office building" loading="lazy">
+          </a>
+          <div class="news-story-content">
+            <p class="news-story-category">Our facilities</p>
+            <h3><a href="./contact.html">Visit our head office</a></h3>
+            <p>Plan your visit to the CLOGSAG Building in Ministries, Accra, and find directions and contact options.</p>
+            <a class="news-story-link" href="./contact.html">
+              Plan your visit <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="news-events-section" aria-labelledby="news-events-title">
+      <div class="container">
+        <div class="news-events-card">
+          <div class="news-events-icon" aria-hidden="true">
+            <span class="material-symbols-outlined">event_available</span>
+          </div>
+          <div>
+            <p class="news-eyebrow">Events &amp; programmes</p>
+            <h2 id="news-events-title">Updates from our member engagements</h2>
+            <p>Confirmed event dates, programme notices, and recaps will be shared here. For current enquiries, our
+              team is ready to help.</p>
+          </div>
+          <a href="./contact.html" class="news-contact-link">
+            Contact our team <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <img src="./assets/images/logo.png" alt="Hedge Pensions Trust" class="footer-logo">
+            <div>
+              <div style="font-size: 1.1rem; font-weight: 800; color: #FFFFFF;">HEDGE PENSIONS TRUST</div>
+              <span class="label-caps" style="color: var(--color-amber-bright);">Corporate Trustee</span>
+            </div>
+          </div>
+          <p class="body-md" style="color: var(--color-text-inverse-muted);">
+            Established under Ghanaian law to offer short and long-term financial, pension, and provident fund
+            management services for staff of the Civil Service and Local Government Service of Ghana (CLOGSAG).
+          </p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html">What We Do</a></li>
+            <li><a href="./news.html">News &amp; Impact</a></li>
+            <li><a href="./downloads.html">Downloads &amp; Forms</a></li>
+            <li><a href="./contact.html">Contact &amp; Regional Secretariats</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Headquarters</h2>
+          <address class="news-address">
+            <span>CLOGSAG Building, Ministries, Accra, Ghana</span>
+            <a href="tel:+233505647938">+233 (0)505 647 938</a>
+            <a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a>
+            <span>Mon - Fri: 8:00 AM - 5:00 PM</span>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hedge Pensions Trust. All Rights Reserved.</span>
+        <div>
+          <a href="./about.html">Governance</a>
+          <a href="./about.html#faq">Regulatory FAQs</a>
+          <a href="./contact.html">Regional Branches</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to Top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/downloads.js"></script>
+  <script src="./assets/js/urgent-help-hours.js"></script>
+  <script src="./assets/js/urgent-help.js"></script>
+</body>
+
+</html>

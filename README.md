@@ -46,6 +46,10 @@ A modern, high-performance, mobile-first web portal and digital services hub for
 - **Employer Administration Desk**: Portal for HR officers and payroll managers to submit monthly schedules, reconcile contributions, and register new staff.
 - **Mobile USSD Quick-Access Guide**: Instructions for members to check accumulated balances offline on any mobile device.
 
+### 6. News & Impact (`news.html`)
+- **Photo-Led Features**: Highlights the Pempamsie Housing Scheme, member services, and HPT facilities using existing site photography.
+- **Events & Programmes**: Provides a dedicated space for confirmed notices, dates, and event recaps.
+
 ---
 
 ## 📱 Mobile-First Architecture & Responsiveness
@@ -91,13 +95,15 @@ Hedge-landing/
 ├── downloads.html          # Forms & Document Center: Filterable statutory PDF downloads
 ├── contact.html            # Regional Secretariat Directory: 10 offices, GPS coordinates, inquiry form
 ├── portal.html             # Member & Employer Access Hub: Login gateways & USSD balance guide
+├── news.html               # News & Impact: Scheme, member-service, facility, and programme features
 ├── README.md               # Project documentation and developer guide
 ├── .gitignore              # Git ignore configuration
 │
 └── assets/
     ├── css/
     │   ├── style.css       # Core design system, CSS variables, typography, global layout, responsive rules
-    │   └── components.css  # Bento cards, modal popups, badges, form controls, toast alerts
+    │   ├── components.css  # Bento cards, modal popups, badges, form controls, toast alerts
+    │   └── news.css        # Responsive News & Impact page layouts and story cards
     │
     ├── js/
     │   ├── main.js         # Mobile drawer, navigation highlight, scroll physics, back-to-top button
@@ -111,7 +117,7 @@ Hedge-landing/
     │   ├── Tier_2_Claim_Form.pdf
     │   ├── Survivors_Claim_Form.pdf
     │   ├── Member_Update_Form.pdf
-    │   ├── PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM.pdf
+    │   ├── Pempamsie_Housing_Scheme_Application_Form.pdf
     │   └── Online_Portal_Guide.pdf
     │
     └── images/             # Logos, leadership portraits, building photos, and scheme graphics

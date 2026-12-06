@@ -167,13 +167,13 @@ const documents = [
   },
   {
     id: 'pempamsie-housing-application',
-    title: 'Pempamsie Housing Scheme Application (Version 6.0)',
-    file: 'NEW PEMPAMSIE_HOUSING_SCHEME_APPLICATION_FORM_6.0.pdf',
+    title: 'Pempamsie Housing Scheme Application Form',
+    file: 'Pempamsie_Housing_Scheme_Application_Form.pdf',
     category: 'pempamsie',
     size: '0.72 MB',
     icon: 'home_work',
-    keywords: 'pempamsie housing scheme mortgage application version 6',
-    description: 'Apply for a Pempamsie housing mortgage using version 6.0; the older version contains the same form text and is not listed.',
+    keywords: 'pempamsie housing scheme mortgage application',
+    description: 'Download the application form for the Pempamsie Housing Scheme.',
     requirements: [
       'Complete all fields in block letters; incomplete forms will not be processed.',
       'Land title or indenture, coloured copy of the indenture and coloured site plan.',

@@ -120,6 +120,91 @@
       .forEach(element => observer.observe(element));
   }
 
+  function initHomeCarousel() {
+    const carousel = document.querySelector('[data-home-carousel]');
+    if (!carousel) return;
+
+    const slides = Array.from(carousel.querySelectorAll('[data-carousel-slide]'));
+    const indicators = Array.from(carousel.querySelectorAll('[data-carousel-indicator]'));
+    const previousButton = carousel.querySelector('[data-carousel-previous]');
+    const nextButton = carousel.querySelector('[data-carousel-next]');
+    const rotationButton = carousel.querySelector('[data-carousel-rotation]');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (slides.length < 2 || indicators.length !== slides.length || !previousButton || !nextButton || !rotationButton) {
+      return;
+    }
+
+    let activeIndex = 0;
+    let rotationPaused = reducedMotion;
+    let pointerInside = false;
+    let focusInside = false;
+    const rotationIcon = rotationButton.querySelector('.material-symbols-outlined');
+
+    function showSlide(index) {
+      activeIndex = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        const isActive = slideIndex === activeIndex;
+        slide.classList.toggle('is-active', isActive);
+        slide.setAttribute('aria-hidden', String(!isActive));
+      });
+      indicators.forEach((indicator, indicatorIndex) => {
+        const isActive = indicatorIndex === activeIndex;
+        indicator.classList.toggle('is-active', isActive);
+        if (isActive) {
+          indicator.setAttribute('aria-current', 'true');
+        } else {
+          indicator.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    function updateRotationControl() {
+      const label = rotationPaused ? 'Play slideshow' : 'Pause slideshow';
+      rotationButton.setAttribute('aria-label', label);
+      rotationButton.title = label;
+      if (rotationIcon) rotationIcon.textContent = rotationPaused ? 'play_arrow' : 'pause';
+    }
+
+    previousButton.addEventListener('click', () => showSlide(activeIndex - 1));
+    nextButton.addEventListener('click', () => showSlide(activeIndex + 1));
+    indicators.forEach(indicator => {
+      indicator.addEventListener('click', () => {
+        showSlide(Number(indicator.dataset.carouselIndicator));
+      });
+    });
+    rotationButton.addEventListener('click', () => {
+      rotationPaused = !rotationPaused;
+      if (!rotationPaused) {
+        pointerInside = false;
+        focusInside = false;
+      }
+      updateRotationControl();
+    });
+    carousel.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        showSlide(activeIndex - 1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        showSlide(activeIndex + 1);
+      }
+    });
+    carousel.addEventListener('pointerenter', () => { pointerInside = true; });
+    carousel.addEventListener('pointerleave', () => { pointerInside = false; });
+    carousel.addEventListener('focusin', () => { focusInside = true; });
+    carousel.addEventListener('focusout', event => {
+      if (!carousel.contains(event.relatedTarget)) focusInside = false;
+    });
+
+    window.setInterval(() => {
+      if (!rotationPaused && !pointerInside && !focusInside && document.visibilityState === 'visible') {
+        showSlide(activeIndex + 1);
+      }
+    }, 6500);
+    updateRotationControl();
+  }
+
   function initHomeExperience() {
     const employerSection = document.querySelector('.employer-trust-section');
     if (employerSection) {
@@ -128,6 +213,7 @@
       if (hasEmployers) renderEmployerMarquee();
     }
 
+    initHomeCarousel();
     observeHomepageMotion();
   }
 
