@@ -1353,6 +1353,206 @@ main {
   background: #FFFFFF;
 }
 
+.pension-journey-builder {
+  padding-block: clamp(3.75rem, 7vw, 6rem);
+  background: linear-gradient(180deg, #FFF9F2 0%, #FFFFFF 100%);
+}
+
+.pension-journey-heading {
+  max-width: 46rem;
+  margin-bottom: 1.75rem;
+}
+
+.pension-journey-heading h2 {
+  color: var(--color-text-primary);
+  font-size: clamp(1.75rem, 3.2vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+}
+
+.pension-journey-heading > p:last-child {
+  margin-top: 0.65rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}
+
+.pension-journey-panel {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.78fr) minmax(0, 1.5fr);
+  overflow: hidden;
+  border: 1px solid #E8E1D6;
+  border-radius: 1.25rem;
+  background: #FFFFFF;
+  box-shadow: var(--shadow-card);
+}
+
+.pension-journey-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.15rem;
+  background: #FAF8F4;
+}
+
+.pension-journey-option {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 4.5rem;
+  padding: 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 0.85rem;
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.pension-journey-option > .material-symbols-outlined:first-child {
+  display: grid;
+  width: 2.6rem;
+  height: 2.6rem;
+  place-items: center;
+  border-radius: 0.7rem;
+  background: #FFFFFF;
+  color: var(--color-amber-text);
+  font-size: 1.35rem;
+}
+
+.pension-journey-option > span:nth-child(2) {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.pension-journey-option strong {
+  color: var(--color-text-primary);
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.pension-journey-option small {
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.pension-journey-option-arrow {
+  font-size: 1.1rem;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.pension-journey-option:hover,
+.pension-journey-option:focus-visible,
+.pension-journey-option.is-active {
+  border-color: rgba(180, 83, 9, 0.2);
+  background: #FFFFFF;
+  color: var(--color-amber-text);
+}
+
+.pension-journey-option.is-active {
+  box-shadow: var(--shadow-sm);
+}
+
+.pension-journey-option.is-active .pension-journey-option-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.pension-journey-option:focus-visible {
+  outline: 3px solid var(--color-amber-primary);
+  outline-offset: 2px;
+}
+
+.pension-journey-result {
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+}
+
+.pension-journey-result-eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--color-ghana-green);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pension-journey-result h3 {
+  color: var(--color-text-primary);
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.pension-journey-result-intro {
+  max-width: 42rem;
+  margin-top: 0.55rem;
+  color: var(--color-text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.pension-journey-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  list-style: none;
+}
+
+.pension-journey-steps li {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: #FFFFFF;
+}
+
+.pension-journey-steps li > span {
+  display: grid;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: 0 0 1.5rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-amber-soft);
+  color: var(--color-amber-text);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.pension-journey-steps a {
+  color: var(--color-text-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: underline;
+  text-decoration-color: rgba(180, 83, 9, 0.3);
+  text-underline-offset: 0.2em;
+}
+
+.pension-journey-steps a:hover,
+.pension-journey-steps a:focus-visible {
+  color: var(--color-amber-text);
+}
+
+.pension-journey-note {
+  margin-top: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
 .home-journey-heading {
   display: block;
   margin-bottom: 2rem;
@@ -1699,6 +1899,18 @@ main {
 }
 
 @media (max-width: 640px) {
+  .pension-journey-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pension-journey-options {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .pension-journey-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .home-journey-card {
     display: flex;
     flex-direction: column;

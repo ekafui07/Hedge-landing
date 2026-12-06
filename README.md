@@ -44,7 +44,6 @@ A modern, high-performance, mobile-first web portal and digital services hub for
 ### 5. Digital Access Hub & Portals (`portal.html`)
 - **Member Self-Service Gateway**: Secure entry point for civil servants and contributors to track Tier 2/Tier 3 balances, view statements, and monitor claims.
 - **Employer Administration Desk**: Portal for HR officers and payroll managers to submit monthly schedules, reconcile contributions, and register new staff.
-- **Mobile USSD Quick-Access Guide**: Instructions for members to check accumulated balances offline on any mobile device.
 
 ### 6. News & Impact (`news.html`)
 - **Photo-Led Features**: Highlights the Pempamsie Housing Scheme, member services, and HPT facilities using existing site photography.
@@ -94,7 +93,7 @@ Hedge-landing/
 ├── schemes.html            # Schemes & Services: Tier 2, Tier 3, Personal, Master Trust, Pempamsie
 ├── downloads.html          # Forms & Document Center: Filterable statutory PDF downloads
 ├── contact.html            # Regional Secretariat Directory: 10 offices, GPS coordinates, inquiry form
-├── portal.html             # Member & Employer Access Hub: Login gateways & USSD balance guide
+├── portal.html             # Member & Employer Access Hub: Login gateways
 ├── news.html               # News & Impact: Scheme, member-service, facility, and programme features
 ├── README.md               # Project documentation and developer guide
 ├── .gitignore              # Git ignore configuration

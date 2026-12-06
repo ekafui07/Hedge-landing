@@ -205,6 +205,81 @@
     updateRotationControl();
   }
 
+  function initPensionJourneyBuilder() {
+    const builder = document.querySelector('.pension-journey-builder');
+    if (!builder) return;
+
+    const journeys = {
+      member: {
+        eyebrow: 'For members',
+        title: 'Build confidence in your pension',
+        intro: 'Explore your options, find the right forms, and stay connected with your pension.',
+        steps: [
+          { label: 'Explore pension schemes', href: './schemes.html' },
+          { label: 'Find member forms', href: './downloads.html' },
+          { label: 'Visit the member portal', href: './portal.html' }
+        ]
+      },
+      employer: {
+        eyebrow: 'For employers',
+        title: 'Support your team with pension services',
+        intro: 'Learn about workplace pension options and find the employer resources you need.',
+        steps: [
+          { label: 'Explore corporate pensions', href: './schemes.html#corporate-pensions' },
+          { label: 'Open the employer portal', href: './portal.html' },
+          { label: 'Contact our team', href: './contact.html' }
+        ]
+      },
+      retirement: {
+        eyebrow: 'Preparing for retirement',
+        title: 'Get ready for your next chapter',
+        intro: 'Understand the retirement process, prepare your paperwork, and find member support.',
+        steps: [
+          { label: 'Explore retirement planning', href: './schemes.html#retirement-planning' },
+          { label: 'Browse claim forms', href: './downloads.html' },
+          { label: 'Access member services', href: './portal.html' }
+        ]
+      }
+    };
+
+    const options = Array.from(builder.querySelectorAll('[data-journey-option]'));
+    const eyebrow = builder.querySelector('[data-journey-eyebrow]');
+    const title = builder.querySelector('[data-journey-title]');
+    const intro = builder.querySelector('[data-journey-intro]');
+    const steps = builder.querySelector('[data-journey-steps]');
+
+    if (!options.length || !eyebrow || !title || !intro || !steps) return;
+
+    function selectJourney(option) {
+      const journey = journeys[option.dataset.journeyOption];
+      if (!journey) return;
+
+      options.forEach(item => {
+        const isSelected = item === option;
+        item.classList.toggle('is-active', isSelected);
+        item.setAttribute('aria-pressed', String(isSelected));
+      });
+
+      eyebrow.textContent = journey.eyebrow;
+      title.textContent = journey.title;
+      intro.textContent = journey.intro;
+      steps.replaceChildren(...journey.steps.map((step, index) => {
+        const item = document.createElement('li');
+        const number = document.createElement('span');
+        number.textContent = String(index + 1);
+        const link = document.createElement('a');
+        link.href = step.href;
+        link.textContent = step.label;
+        item.append(number, link);
+        return item;
+      }));
+    }
+
+    options.forEach(option => {
+      option.addEventListener('click', () => selectJourney(option));
+    });
+  }
+
   function initHomeExperience() {
     const employerSection = document.querySelector('.employer-trust-section');
     if (employerSection) {
@@ -214,6 +289,7 @@
     }
 
     initHomeCarousel();
+    initPensionJourneyBuilder();
     observeHomepageMotion();
   }
 

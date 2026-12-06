@@ -580,25 +580,14 @@
 
 .portal-link-row:focus-visible,
 .modal-close-btn:focus-visible,
-.ussd-dial-link:focus-visible,
 .portal-guide-link:focus-visible {
   outline: 3px solid rgba(217, 119, 6, 0.55);
   outline-offset: 3px;
 }
 
 .portal-link-row:active,
-.modal-close-btn:active,
-.ussd-dial-link:active {
+.modal-close-btn:active {
   transform: scale(0.98);
-}
-
-.ussd-dial-link {
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  color: var(--color-primary-navy);
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 /* 10. TOAST NOTIFICATION */
