@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Hedge Pensions Trust Ghana</title>
+  <meta name="description"
+    content="The history, mission and leadership of Hedge Pensions Trust, the Ghanaian pensions company set up by CLOGSAG in 2011.">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+
+  <!-- Fonts & Icons (self-hosted, see assets/css/style.css) -->
+  <link rel="preload" href="./assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/material-symbols.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
+  <script src="./assets/js/urgent-help-config.js" defer></script>
+  <link rel="stylesheet" href="./assets/css/about.css">
+  <!-- Keep last: Tailwind classes override the files above. Rebuild with: node tools/update-assets.mjs -->
+  <link rel="stylesheet" href="./assets/css/tailwind.css">
+  <!-- Without JavaScript, show every history and "who does what" panel -->
+  <noscript><style>[data-tabs-panels]{gap:2.5rem}[data-tabs-panels]>[role=tabpanel]{grid-row:auto;visibility:visible;opacity:1}[data-tabs] [role=tablist],[data-tabs-controls]{display:none}</style></noscript>
+</head>
+
+<body class="bg-surface-canvas text-text-primary antialiased min-h-screen flex flex-col font-sans">
+
+
+
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="header-wrapper">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-identity" aria-label="Hedge Pensions Trust Homepage">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust Logo" class="brand-logo-img" width="160" height="144">
+        <div class="brand-text-lockup">
+          <span class="brand-name">HEDGE PENSIONS TRUST</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
+        </div>
+      </a>
+
+      <nav id="primaryNavigation" aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
+          <li><a href="./contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown"
+              aria-expanded="false" aria-controls="whatWeDoMenu">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing
+                  Scheme</a></li>
+            </ul>
+          </li>
+          <li><a href="./news.html" class="nav-link">News &amp; Impact</a></li>
+          <li><a href="./about.html" class="nav-link active" aria-current="page">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./portal.html" class="btn-portal js-open-portal-modal" aria-label="Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
+          <span>Portal Login</span>
+        </a>
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div class="brand-identity">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust" style="height: 36px; width: auto;" width="160" height="144" loading="lazy" decoding="async">
+        <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
+      </div>
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close Drawer">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Contact Us</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink"
+            style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
+      <a href="./news.html" class="drawer-nav-link"><span>News &amp; Impact</span></a>
+      <a href="./about.html" class="drawer-nav-link active" aria-current="page"><span>About Us</span></a>
+
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
+        <span>Member &amp; Employer Portal</span>
+      </a>
+      <div
+        style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+        <p><strong>Direct Helpline:</strong> <a href="https://wa.me/233505647938" target="_blank"
+            rel="noopener noreferrer">+233 (0)505 647 938</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:clientservice@hedgepensions.com.gh"
+            style="color: inherit;">clientservice@hedgepensions.com.gh</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Ministries :</strong> Accra, Ghana</p>
+      </div>
+    </div>
+  </aside>
+
+  <main class="flex-grow">
+    <div class="font-body-md flex flex-col w-full">
+      <!-- Page header -->
+      <section class="bg-brand-navy-midnight text-surface-container-lowest">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div class="flex flex-col gap-6 lg:col-span-7">
+              <h1 class="font-display-hero text-display-hero-mobile lg:text-display-hero text-surface-container-lowest tracking-tight [text-wrap:balance]">About Hedge Pensions Trust</h1>
+              <p class="font-body-xl text-body-xl max-w-2xl text-surface-container-high leading-relaxed">A Ghanaian pensions company, set up in 2011 by civil and local government staff to look after their retirement savings.</p>
+              <div class="flex flex-col gap-3 pt-2 sm:flex-row">
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-gold-bright text-brand-navy-midnight hover:bg-brand-gold-deep hover:text-white" href="#history">See our history <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span></a>
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright border border-white/25 text-white hover:bg-white/10" href="#leadership">Meet our leaders <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span></a>
+              </div>
+            </div>
+            <div class="lg:col-span-5">
+              <img src="./assets/images/hpt-headquarters-sign.webp" alt="The Hedge Pensions Trust head office at Ministries, Accra" class="w-full aspect-[3/2] rounded-xl object-cover" width="714" height="476" fetchpriority="high">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section links: stay under the header while scrolling (assets/js/about.js) -->
+      <nav id="aboutNav" class="sticky top-[var(--header-height)] z-30 border-b border-surface-border bg-surface-card" aria-label="On this page">
+        <ul class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 relative flex gap-6 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:gap-8">
+          <li class="shrink-0"><a class="flex h-12 items-center border-b-2 border-transparent text-sm font-semibold text-text-secondary transition-colors hover:text-text-primary aria-[current=true]:border-brand-gold-deep aria-[current=true]:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-gold-deep" href="#who">Who we are</a></li>
+          <li class="shrink-0"><a class="flex h-12 items-center border-b-2 border-transparent text-sm font-semibold text-text-secondary transition-colors hover:text-text-primary aria-[current=true]:border-brand-gold-deep aria-[current=true]:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-gold-deep" href="#history">Our history</a></li>
+          <li class="shrink-0"><a class="flex h-12 items-center border-b-2 border-transparent text-sm font-semibold text-text-secondary transition-colors hover:text-text-primary aria-[current=true]:border-brand-gold-deep aria-[current=true]:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-gold-deep" href="#purpose">Our purpose</a></li>
+          <li class="shrink-0"><a class="flex h-12 items-center border-b-2 border-transparent text-sm font-semibold text-text-secondary transition-colors hover:text-text-primary aria-[current=true]:border-brand-gold-deep aria-[current=true]:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-gold-deep" href="#protection">Your money</a></li>
+          <li class="shrink-0"><a class="flex h-12 items-center border-b-2 border-transparent text-sm font-semibold text-text-secondary transition-colors hover:text-text-primary aria-[current=true]:border-brand-gold-deep aria-[current=true]:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-gold-deep" href="#leadership">Leadership</a></li>
+          <li class="shrink-0"><a class="flex h-12 items-center border-b-2 border-transparent text-sm font-semibold text-text-secondary transition-colors hover:text-text-primary aria-[current=true]:border-brand-gold-deep aria-[current=true]:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-brand-gold-deep" href="#faq">Questions</a></li>
+        </ul>
+      </nav>
+
+      <!-- Who we are -->
+      <section id="who" class="scroll-mt-12 max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 w-full py-14 lg:py-20" aria-labelledby="who-heading">
+        <div class="grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
+          <div class="lg:col-span-6">
+            <h2 id="who-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-text-primary">Who we are</h2>
+            <div class="mt-6 grid gap-5 text-lg leading-8 text-text-secondary">
+              <p>Hedge Pensions Trust was set up by CLOGSAG, the Civil and Local Government Staff Association, to manage second and third tier pensions under the National Pensions Act.</p>
+              <p>We started with staff of the Civil Service and the Local Government Service. Today we also serve other public services, private employers and self-employed people.</p>
+              <p>We work with the National Pensions Regulatory Authority, the Office of the Head of the Civil Service, and the Controller and Accountant-General’s Department.</p>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-surface-border bg-surface-card px-6 py-2 shadow-sm sm:px-8 sm:py-4 lg:col-span-6">
+            <dl class="divide-y divide-surface-border">
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Founded</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">29 December 2011</dd>
+              </div>
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Owner</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">Civil and Local Government Staff Association, Ghana (CLOGSAG)</dd>
+              </div>
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Role</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">Corporate trustee for Tier 2 and Tier 3 pensions</dd>
+              </div>
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Regulator</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">National Pensions Regulatory Authority (NPRA)</dd>
+              </div>
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Law</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">National Pensions Act, 2008 (Act 766)</dd>
+              </div>
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Retirees paid</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">15,000+</dd>
+              </div>
+              <div class="grid gap-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
+                <dt class="text-sm leading-6 text-text-secondary">Offices</dt>
+                <dd class="text-base font-semibold leading-6 text-text-primary">10 regions, with the head office in Accra</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- History: dates from the previous website's FAQ and news reports of each event -->
+      <section id="history" class="scroll-mt-12 bg-brand-navy-midnight" aria-labelledby="history-heading">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <div data-tabs>
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <h2 id="history-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-white">Our history</h2>
+              <div class="flex gap-2" data-tabs-controls>
+                <button type="button" data-tabs-previous disabled aria-label="Earlier" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright !px-3 border border-white/25 text-white hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40"><span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_back</span></button>
+                <button type="button" data-tabs-next aria-label="Later" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright !px-3 border border-white/25 text-white hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40"><span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_forward</span></button>
+              </div>
+            </div>
+            <div role="tablist" aria-label="Choose a date" class="relative mt-8 flex snap-x overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              <button type="button" role="tab" id="history-tab-0" aria-controls="history-panel-0" aria-selected="true" data-passed="false" tabindex="0" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Jan 2011
+              </button>
+              <button type="button" role="tab" id="history-tab-1" aria-controls="history-panel-1" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Dec 2011
+              </button>
+              <button type="button" role="tab" id="history-tab-2" aria-controls="history-panel-2" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Apr 2012
+              </button>
+              <button type="button" role="tab" id="history-tab-3" aria-controls="history-panel-3" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Dec 2019
+              </button>
+              <button type="button" role="tab" id="history-tab-4" aria-controls="history-panel-4" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Early 2020
+              </button>
+              <button type="button" role="tab" id="history-tab-5" aria-controls="history-panel-5" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Sep 2020
+              </button>
+              <button type="button" role="tab" id="history-tab-6" aria-controls="history-panel-6" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Dec 2020
+              </button>
+              <button type="button" role="tab" id="history-tab-7" aria-controls="history-panel-7" aria-selected="false" data-passed="false" tabindex="-1" class="group relative min-w-[8rem] flex-1 snap-center pb-3 pt-8 text-left text-sm font-semibold text-slate-300 transition-colors hover:text-white aria-selected:text-brand-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-gold-bright">
+                <span class="absolute left-0 top-[11px] h-0.5 w-full hidden bg-white/20 transition-colors duration-300 group-data-[passed=true]:bg-brand-gold-bright" aria-hidden="true"></span>
+                <span class="absolute left-0 top-1 h-4 w-4 rounded-full border-2 border-slate-400 bg-brand-navy-midnight transition-colors duration-300 group-hover:border-white group-aria-selected:border-brand-gold-bright group-aria-selected:bg-brand-gold-bright group-data-[passed=true]:border-brand-gold-bright" aria-hidden="true"></span>
+                Oct 2023
+              </button>
+            </div>
+            <div class="mt-10 grid lg:mt-14" data-tabs-panels>
+              <div role="tabpanel" id="history-panel-0" aria-labelledby="history-tab-0" data-active="true" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2011</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">January 2011</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">The decision to start a pensions trust</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">At its 11th Quadrennial Congress in Cape Coast, CLOGSAG asks its national executives to set up a trust to manage members’ second and third tier pensions.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-1" aria-labelledby="history-tab-1" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2011</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">29 December 2011</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">Hedge Pensions Trust is founded</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">CLOGSAG incorporates the company. It owns Hedge, but Hedge runs as an independent organisation.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-2" aria-labelledby="history-tab-2" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2012</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">10 April 2012</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">Licensed as a corporate trustee</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">Hedge receives its licence to run pension schemes under the National Pensions Act.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-3" aria-labelledby="history-tab-3" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2019</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">December 2019</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">Offices open across the regions</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">Members no longer have to travel to Accra. Offices are now open in Bolgatanga, Tamale, Kumasi, Sunyani, Takoradi, Cape Coast and Koforidua.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-4" aria-labelledby="history-tab-4" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2020</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">January to March 2020</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">The first retirees are paid</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">All 214 pensioners who applied for their Tier 2 benefits in the first three months of the year are paid.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-5" aria-labelledby="history-tab-5" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2020</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">29 September 2020</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">The Pempamsie Fund is launched</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">Workers can now save extra towards retirement through a voluntary Tier 3 plan.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-6" aria-labelledby="history-tab-6" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2020</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">December 2020</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">A new head office in Accra</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">CLOGSAG commissions the Hedge Pensions Trust building at Ministries, with a conference room and access for people with disabilities.</p>
+                </div>
+              </div>
+              <div role="tabpanel" id="history-panel-7" aria-labelledby="history-tab-7" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100 grid content-start gap-4 lg:grid-cols-12 lg:gap-16">
+                <p class="text-7xl font-extrabold leading-none tracking-tight text-brand-gold-bright lg:col-span-4 lg:text-8xl" aria-hidden="true">2023</p>
+                <div class="lg:col-span-8">
+                  <p class="text-sm font-semibold text-slate-300">17 October 2023</p>
+                  <h3 class="mt-2 text-2xl font-bold leading-tight text-white lg:text-3xl">Pempamsie Housing is launched</h3>
+                  <p class="mt-3 max-w-2xl text-lg leading-8 text-slate-300">Hedge and CLOGSAG start a scheme that helps members build or complete their own homes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission, vision and objectives -->
+      <section id="purpose" class="scroll-mt-12 bg-surface-card" aria-label="Our mission, vision and objectives">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <div class="grid gap-6 lg:grid-cols-2">
+            <div class="rounded-2xl bg-[#FFF9F2] p-7 sm:p-10">
+              <h2 class="text-xl font-bold text-brand-gold-deep">Our mission</h2>
+              <p class="mt-4 text-xl font-semibold leading-relaxed text-text-primary lg:text-2xl lg:leading-relaxed">To provide an adequate and dignified retirement package to each member through safe, prudent and strategic investment policies.</p>
+            </div>
+            <div class="rounded-2xl bg-brand-navy-midnight p-7 sm:p-10">
+              <h2 class="text-xl font-bold text-brand-gold-bright">Our vision</h2>
+              <p class="mt-4 text-xl font-semibold leading-relaxed text-white lg:text-2xl lg:leading-relaxed">To achieve operational excellence, superior financial performance, first class customer satisfaction and secured pension income.</p>
+            </div>
+          </div>
+          <h2 class="mt-14 text-2xl font-bold text-text-primary">What we work towards</h2>
+          <ul class="mt-6 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="border-t border-surface-border pt-6">
+              <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">savings</span>
+              <h3 class="mt-3 text-lg font-bold text-text-primary">Pay a second income</h3>
+              <p class="mt-2 text-base leading-7 text-text-secondary">Pay members an extra benefit when they retire or leave work, or pay their family if they die.</p>
+            </li>
+            <li class="border-t border-surface-border pt-6">
+              <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">handshake</span>
+              <h3 class="mt-3 text-lg font-bold text-text-primary">Support employers</h3>
+              <p class="mt-2 text-base leading-7 text-text-secondary">Help employers meet their duties under the National Pensions Act.</p>
+            </li>
+            <li class="border-t border-surface-border pt-6">
+              <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">trending_up</span>
+              <h3 class="mt-3 text-lg font-bold text-text-primary">Invest with care</h3>
+              <p class="mt-2 text-base leading-7 text-text-secondary">Manage and invest every contribution properly, weighing the risk against the return.</p>
+            </li>
+            <li class="border-t border-surface-border pt-6">
+              <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">volunteer_activism</span>
+              <h3 class="mt-3 text-lg font-bold text-text-primary">Encourage saving</h3>
+              <p class="mt-2 text-base leading-7 text-text-secondary">Help workers build the habit of saving for their future.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Who does what -->
+      <section id="protection" class="scroll-mt-12 border-t border-surface-border" aria-labelledby="protection-heading">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <h2 id="protection-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-text-primary">How your money is protected</h2>
+          <p class="mt-3 max-w-2xl text-base leading-7 text-text-secondary">The law splits the work between separate organisations, so no single one controls your pension. Choose one to see what it does.</p>
+          <div class="mt-8 grid items-start gap-6 lg:grid-cols-12 lg:gap-10" data-tabs>
+            <div role="tablist" aria-label="Choose an organisation" class="grid grid-cols-2 gap-3 lg:col-span-5 lg:grid-cols-1">
+              <button type="button" role="tab" id="role-tab-0" aria-controls="role-panel-0" aria-selected="true" tabindex="0" class="group flex min-h-11 items-center gap-3 rounded-xl border border-surface-border bg-surface-card p-4 text-left transition-colors hover:border-brand-gold-deep aria-selected:border-brand-navy-midnight aria-selected:bg-brand-navy-midnight sm:gap-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep">
+                <span class="material-symbols-outlined text-2xl text-brand-gold-deep group-aria-selected:text-brand-gold-bright" aria-hidden="true">badge</span>
+                <span class="min-w-0">
+                  <span class="block text-base font-bold leading-6 text-text-primary group-aria-selected:text-white">Trustee</span>
+                  <span class="hidden text-sm leading-6 text-text-secondary group-aria-selected:text-slate-300 lg:block">Hedge Pensions Trust</span>
+                </span>
+              </button>
+              <button type="button" role="tab" id="role-tab-1" aria-controls="role-panel-1" aria-selected="false" tabindex="-1" class="group flex min-h-11 items-center gap-3 rounded-xl border border-surface-border bg-surface-card p-4 text-left transition-colors hover:border-brand-gold-deep aria-selected:border-brand-navy-midnight aria-selected:bg-brand-navy-midnight sm:gap-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep">
+                <span class="material-symbols-outlined text-2xl text-brand-gold-deep group-aria-selected:text-brand-gold-bright" aria-hidden="true">account_balance</span>
+                <span class="min-w-0">
+                  <span class="block text-base font-bold leading-6 text-text-primary group-aria-selected:text-white">Custodian</span>
+                  <span class="hidden text-sm leading-6 text-text-secondary group-aria-selected:text-slate-300 lg:block">A separate licensed bank</span>
+                </span>
+              </button>
+              <button type="button" role="tab" id="role-tab-2" aria-controls="role-panel-2" aria-selected="false" tabindex="-1" class="group flex min-h-11 items-center gap-3 rounded-xl border border-surface-border bg-surface-card p-4 text-left transition-colors hover:border-brand-gold-deep aria-selected:border-brand-navy-midnight aria-selected:bg-brand-navy-midnight sm:gap-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep">
+                <span class="material-symbols-outlined text-2xl text-brand-gold-deep group-aria-selected:text-brand-gold-bright" aria-hidden="true">trending_up</span>
+                <span class="min-w-0">
+                  <span class="block text-base font-bold leading-6 text-text-primary group-aria-selected:text-white">Fund manager</span>
+                  <span class="hidden text-sm leading-6 text-text-secondary group-aria-selected:text-slate-300 lg:block">A licensed investment company</span>
+                </span>
+              </button>
+              <button type="button" role="tab" id="role-tab-3" aria-controls="role-panel-3" aria-selected="false" tabindex="-1" class="group flex min-h-11 items-center gap-3 rounded-xl border border-surface-border bg-surface-card p-4 text-left transition-colors hover:border-brand-gold-deep aria-selected:border-brand-navy-midnight aria-selected:bg-brand-navy-midnight sm:gap-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep">
+                <span class="material-symbols-outlined text-2xl text-brand-gold-deep group-aria-selected:text-brand-gold-bright" aria-hidden="true">policy</span>
+                <span class="min-w-0">
+                  <span class="block text-base font-bold leading-6 text-text-primary group-aria-selected:text-white">Regulator</span>
+                  <span class="hidden text-sm leading-6 text-text-secondary group-aria-selected:text-slate-300 lg:block">National Pensions Regulatory Authority</span>
+                </span>
+              </button>
+            </div>
+            <div class="grid rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm sm:p-8 lg:col-span-7" data-tabs-panels>
+              <div role="tabpanel" id="role-panel-0" aria-labelledby="role-tab-0" data-active="true" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100">
+                <p class="text-sm font-semibold text-brand-gold-deep">Hedge Pensions Trust</p>
+                <h3 class="mt-2 text-2xl font-bold leading-tight text-text-primary">We run the schemes and answer to members.</h3>
+                <ul class="mt-6 grid gap-4">
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Keep a record of what every member has paid in</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Share investment returns to each member’s account</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Update members through statements and text messages</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Hold annual general meetings with members</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">File compliance reports with the regulator</span></li>
+                </ul>
+              </div>
+              <div role="tabpanel" id="role-panel-1" aria-labelledby="role-tab-1" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100">
+                <p class="text-sm font-semibold text-brand-gold-deep">A separate licensed bank</p>
+                <h3 class="mt-2 text-2xl font-bold leading-tight text-text-primary">The custodian holds the money. Hedge does not.</h3>
+                <ul class="mt-6 grid gap-4">
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Receives the contributions</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Keeps the money and investments safe until a payment is due</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Releases money to the fund manager on the trustee’s instructions</span></li>
+                </ul>
+              </div>
+              <div role="tabpanel" id="role-panel-2" aria-labelledby="role-tab-2" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100">
+                <p class="text-sm font-semibold text-brand-gold-deep">A licensed investment company</p>
+                <h3 class="mt-2 text-2xl font-bold leading-tight text-text-primary">The fund manager puts the money to work.</h3>
+                <ul class="mt-6 grid gap-4">
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Invests the contributions in a mix of assets</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Weighs the risk before investing</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Reports the results to the trustee</span></li>
+                </ul>
+              </div>
+              <div role="tabpanel" id="role-panel-3" aria-labelledby="role-tab-3" data-active="false" class="col-start-1 row-start-1 invisible opacity-0 transition-[opacity,visibility] duration-300 motion-reduce:transition-none data-[active=true]:visible data-[active=true]:opacity-100">
+                <p class="text-sm font-semibold text-brand-gold-deep">National Pensions Regulatory Authority</p>
+                <h3 class="mt-2 text-2xl font-bold leading-tight text-text-primary">The NPRA watches over all three.</h3>
+                <ul class="mt-6 grid gap-4">
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Licenses trustees, custodians and fund managers</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Sets the rules they must follow under Act 766</span></li>
+                  <li class="flex items-start gap-3 text-base leading-7 text-text-secondary"><span class="material-symbols-outlined mt-1 text-xl leading-none text-brand-gold-deep" aria-hidden="true">check</span><span class="min-w-0 flex-1">Checks the reports they send</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="mt-14 text-2xl font-bold text-text-primary">What we keep private</h3>
+          <p class="mt-3 max-w-2xl text-base leading-7 text-text-secondary">Confidentiality is one of the most important parts of our service. We protect these three things for every member.</p>
+          <ul class="mt-6 grid gap-6 border-t border-surface-border pt-6 md:grid-cols-3 md:gap-8">
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined mt-0.5 text-2xl text-brand-gold-deep" aria-hidden="true">payments</span>
+              <div>
+                <h4 class="text-base font-bold text-text-primary">Your pay</h4>
+                <p class="mt-1 text-base leading-7 text-text-secondary">Your salary, and what is deducted from it.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined mt-0.5 text-2xl text-brand-gold-deep" aria-hidden="true">folder_shared</span>
+              <div>
+                <h4 class="text-base font-bold text-text-primary">Your records</h4>
+                <p class="mt-1 text-base leading-7 text-text-secondary">Your details, work history and balance.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined mt-0.5 text-2xl text-brand-gold-deep" aria-hidden="true">family_restroom</span>
+              <div>
+                <h4 class="text-base font-bold text-text-primary">Your beneficiaries</h4>
+                <p class="mt-1 text-base leading-7 text-text-secondary">The people you named to receive your benefits.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Leadership -->
+      <section id="leadership" class="scroll-mt-12 bg-[#FFF9F2]" aria-labelledby="leadership-heading">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <h2 id="leadership-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-text-primary">Leadership</h2>
+          <div class="mt-8 flex items-center gap-5 sm:gap-6">
+            <img src="./assets/images/paul-boachie-yiadom.webp" alt="Paul Boachie-Yiadom" class="h-28 w-28 shrink-0 rounded-2xl object-cover sm:h-36 sm:w-36" width="500" height="500" loading="lazy" decoding="async">
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold leading-7 text-text-primary sm:text-2xl sm:leading-8">Paul Boachie-Yiadom</h3>
+              <p class="mt-1 text-base leading-7 text-text-secondary">Chief Executive Officer</p>
+            </div>
+          </div>
+
+          <!-- Board list: confirm any change with the office before editing -->
+          <div id="board" class="board-tree scroll-mt-20 pt-14 lg:pt-20">
+            <div class="board-top">
+              <div class="mb-8 md:mb-0 md:self-start">
+                <h3 class="text-2xl font-bold text-text-primary">Board of Trustees</h3>
+                <p class="mt-3 max-w-sm text-base leading-7 text-text-secondary">The board oversees how the schemes are run, on behalf of everyone who saves with Hedge.</p>
+              </div>
+              <div class="board-chair flex items-center gap-4 rounded-2xl bg-brand-navy-midnight p-5 md:flex-col md:p-6 md:text-center" style="--row: 0">
+                <span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-brand-gold-bright text-lg font-bold text-brand-navy-midnight md:h-20 md:w-20 md:text-2xl" aria-hidden="true">EA</span>
+                <div class="min-w-0">
+                  <p class="text-lg font-bold leading-7 text-white">Mrs. Emma Ofori Agyeman</p>
+                  <p class="text-sm font-semibold leading-6 text-brand-gold-bright">Chairperson</p>
+                </div>
+              </div>
+              <div class="board-branch board-independent" style="--row: 1">
+                <div class="board-node flex items-center gap-4 rounded-xl border border-brand-navy-midnight bg-surface-card p-3.5 md:p-4">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-navy-midnight text-sm font-bold text-white md:hidden lg:flex" aria-hidden="true">RD</span>
+                  <div class="min-w-0">
+                    <p class="text-base font-semibold leading-6 text-text-primary">Mr. Ransford A. Dankyira</p>
+                    <p class="text-sm leading-6 text-text-secondary">Independent Trustee</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="board-label" style="--row: 2"><span class="relative inline-block rounded-full bg-brand-gold-light px-4 py-1.5 text-sm font-semibold text-brand-gold-deep">Board members</span></p>
+            <ul class="board-members">
+              <li class="board-branch" style="--row: 3">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">ED</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Dr. Evans A. Dzikum</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 3">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">RA</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mrs. Rhodaline Amoako-Mensah</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 4">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">LA</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Longman Attakumah</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 4">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">BO</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Benjamin Otoo</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 5">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">AN</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Alfred Nortey</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 5">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">NT</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Noah Tumfo</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 6">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">SC</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Samuel Collison</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 6">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">EA</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Emmanuel Acquah</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 7">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">KA</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Kofi Boateng Achampong</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 7">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">FA</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Forster Akpoka</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 8">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">SW</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. Sylvester Williams</span>
+                </div>
+              </li>
+              <li class="board-branch" style="--row: 8">
+                <div class="board-node flex h-full items-center gap-4 rounded-xl border border-[#EBD9BC] bg-surface-card p-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">JO</span>
+                  <span class="min-w-0 text-base font-semibold leading-6 text-text-primary">Mr. James Oppong-Mensah</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Common questions -->
+      <section id="faq" class="scroll-mt-12 border-t border-surface-border" aria-labelledby="faq-heading">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <div class="grid items-start gap-8 lg:grid-cols-12 lg:gap-16">
+            <div class="lg:col-span-5">
+              <h2 id="faq-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-text-primary">Common questions</h2>
+              <p class="mt-4 max-w-md text-base leading-7 text-text-secondary">Looking for a claim or update form? Go to <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./downloads.html">Downloads</a>. For anything else, <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./contact.html#inquiry-form">send us a message</a>.</p>
+            </div>
+            <div class="lg:col-span-7">
+              <details class="group border-t border-surface-border last:border-b">
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-semibold text-text-primary transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep [&::-webkit-details-marker]:hidden">
+                  Who owns Hedge Pensions Trust?
+                  <span class="material-symbols-outlined shrink-0 text-2xl text-text-secondary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="max-w-2xl pb-6 text-base leading-7 text-text-secondary">CLOGSAG, the Civil and Local Government Staff Association, owns 100% of it. Hedge still runs as an independent organisation, with its own board of trustees.</p>
+              </details>
+              <details class="group border-t border-surface-border last:border-b">
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-semibold text-text-primary transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep [&::-webkit-details-marker]:hidden">
+                  Does Hedge hold my money?
+                  <span class="material-symbols-outlined shrink-0 text-2xl text-text-secondary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="max-w-2xl pb-6 text-base leading-7 text-text-secondary">No. A separate custodian bank holds it, and a licensed fund manager invests it. We run the scheme, keep your records and pay your benefits.</p>
+              </details>
+              <details class="group border-t border-surface-border last:border-b">
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-semibold text-text-primary transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep [&::-webkit-details-marker]:hidden">
+                  Do I have my own account?
+                  <span class="material-symbols-outlined shrink-0 text-2xl text-text-secondary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="max-w-2xl pb-6 text-base leading-7 text-text-secondary">Yes. What you pay in, and the returns it earns, go into your own account in the scheme.</p>
+              </details>
+              <details class="group border-t border-surface-border last:border-b">
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-semibold text-text-primary transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep [&::-webkit-details-marker]:hidden">
+                  Do I have to be a CLOGSAG member to join?
+                  <span class="material-symbols-outlined shrink-0 text-2xl text-text-secondary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="max-w-2xl pb-6 text-base leading-7 text-text-secondary">No. Other employees and self-employed people can join our pension schemes too.</p>
+              </details>
+              <details class="group border-t border-surface-border last:border-b">
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-semibold text-text-primary transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep [&::-webkit-details-marker]:hidden">
+                  How do I check my balance?
+                  <span class="material-symbols-outlined shrink-0 text-2xl text-text-secondary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="max-w-2xl pb-6 text-base leading-7 text-text-secondary">Log in to the <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./portal.html">member portal</a>, or ask at your <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./contact.html">nearest office</a>.</p>
+              </details>
+              <details class="group border-t border-surface-border last:border-b">
+                <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 py-5 text-lg font-semibold text-text-primary transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep [&::-webkit-details-marker]:hidden">
+                  How do I make a complaint?
+                  <span class="material-symbols-outlined shrink-0 text-2xl text-text-secondary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p class="max-w-2xl pb-6 text-base leading-7 text-text-secondary">Fill in the <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./downloads.html#download-client-complaint">Client Complaint Form</a>, or call us on <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight whitespace-nowrap" href="tel:+233505647938">+233 (0)505 647 938</a>.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-lockup">
+            <img src="./assets/images/logo.webp" alt="" class="footer-logo" width="160" height="144" loading="lazy" decoding="async">
+            <div>
+              <div class="footer-brand-name">HEDGE PENSIONS TRUST</div>
+              <span class="label-caps footer-brand-role">Corporate Trustee</span>
+            </div>
+          </div>
+          <p>We manage Tier 2 and Tier 3 pensions for civil servants, local government staff and other workers in Ghana.</p>
+          <p>Regulated by the National Pensions Regulatory Authority (NPRA) under the National Pensions Act, 2008 (Act 766).</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">What We Do</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
+            <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
+            <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="./schemes.html#pempamsie">Pempamsie Housing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Get Help</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#how-to-join">Join a scheme</a></li>
+            <li><a href="./downloads.html#download-tier-2-claim">Claim your benefits</a></li>
+            <li><a href="./downloads.html">All forms</a></li>
+            <li><a href="./portal.html">Member portal</a></li>
+            <li><a href="./portal.html#employer">Employer portal</a></li>
+            <li><a href="./about.html#faq">Common questions</a></li>
+            <li><a href="./downloads.html#download-client-complaint">Make a complaint</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Head Office</h2>
+          <address>
+            <div><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>CLOGSAG Building, Ministries, Accra<br>P.O. Box M336, Ministries-Accra</span></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">call</span><a href="tel:+233505647938">+233 (0)505 647 938</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">mail</span><a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">schedule</span><span>Monday to Friday, 8:00 AM to 5:00 PM</span></div>
+          </address>
+          <a class="footer-office-link" href="./contact.html">Find your nearest office <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-current-year>2026</span> Hedge Pensions Trust. All rights reserved.</div>
+        <nav class="footer-bottom-links" aria-label="Footer">
+          <a href="./about.html">About Us</a>
+          <a href="./news.html">News &amp; Impact</a>
+          <a href="./contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PORTAL QUICK-ACCESS MODAL -->
+  <div id="portalModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <button id="closePortalModal" class="modal-close-btn" aria-label="Close Portal Modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+        <div class="bento-icon-wrapper navy" style="width: 44px; height: 44px;">
+          <span class="material-symbols-outlined">lock</span>
+        </div>
+        <div>
+          <h3 class="headline-md">Hedge Pensions Trust Digital Portals</h3>
+          <span class="body-sm">Select your authenticated access gateway</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">person</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Member Self-Service Portal</div>
+              <span class="body-sm">Check Tier 2 &amp; 3 balances and formal statements</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://client.clogsag.org.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">CLOGSAG Member Portal</div>
+              <span class="body-sm">Access the CLOGSAG member authentication portal</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">domain</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Employer Administration Portal</div>
+              <span class="body-sm">Upload contribution schedules &amp; employee data</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
+        </a>
+
+      </div>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="./portal.html"
+          style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
+          Need Portal Registration Guide or Password Reset? Learn More &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to Top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/about.js" defer></script>
+  <script src="./assets/js/downloads.js" defer></script>
+  <script src="./assets/js/contact.js" defer></script>
+  <script src="./assets/js/urgent-help-hours.js" defer></script>
+  <script src="./assets/js/urgent-help.js" defer></script>
+</body>
+
+</html>

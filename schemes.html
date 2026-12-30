@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pension Schemes and Pempamsie Housing | Hedge Pensions Trust</title>
+  <meta name="description"
+    content="Compare Tier 2 and Tier 3 pensions from Hedge Pensions Trust, and see who can apply for a Pempamsie home loan, what it costs and what to bring.">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+
+  <!-- Fonts & Icons (self-hosted, see assets/css/style.css) -->
+  <link rel="preload" href="./assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/material-symbols.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
+  <link rel="stylesheet" href="./assets/css/moving-strip.css">
+  <script src="./assets/js/urgent-help-config.js" defer></script>
+  <!-- Keep last: Tailwind classes override the files above. Rebuild with: node tools/update-assets.mjs -->
+  <link rel="stylesheet" href="./assets/css/tailwind.css">
+</head>
+
+<body class="bg-surface-canvas text-text-primary antialiased min-h-screen flex flex-col font-sans">
+
+
+
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="header-wrapper">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-identity" aria-label="Hedge Pensions Trust Homepage">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust Logo" class="brand-logo-img" width="160" height="144">
+        <div class="brand-text-lockup">
+          <span class="brand-name">HEDGE PENSIONS TRUST</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
+        </div>
+      </a>
+
+      <nav id="primaryNavigation" aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
+          <li><a href="./contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown active" aria-current="page"
+              aria-expanded="false" aria-controls="whatWeDoMenu">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing
+                  Scheme</a></li>
+            </ul>
+          </li>
+          <li><a href="./news.html" class="nav-link">News &amp; Impact</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./portal.html" class="btn-portal js-open-portal-modal" aria-label="Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
+          <span>Portal Login</span>
+        </a>
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div class="brand-identity">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust" style="height: 36px; width: auto;" width="160" height="144" loading="lazy" decoding="async">
+        <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
+      </div>
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close navigation">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Contact Us</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link active" aria-current="page"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink"
+            style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
+      <a href="./news.html" class="drawer-nav-link"><span>News &amp; Impact</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
+        <span>Member &amp; Employer Portal</span>
+      </a>
+      <div
+        style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+        <p><strong>Direct Helpline:</strong> <a href="https://wa.me/233505647938" target="_blank"
+            rel="noopener noreferrer">+233 (0)505 647 938</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:clientservice@hedgepensions.com.gh"
+            style="color: inherit;">clientservice@hedgepensions.com.gh</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Ministries :</strong> Accra, Ghana</p>
+      </div>
+    </div>
+  </aside>
+
+  <main class="flex-grow">
+    <div class="flex flex-col w-full">
+      <!-- Page Header -->
+      <section class="relative w-full bg-brand-navy-midnight text-surface-container-lowest overflow-hidden">
+        <!-- Subtle Ambient Glows -->
+        <div
+          class="absolute -top-32 -left-24 w-96 h-96 rounded-full bg-brand-gold-deep/15 blur-3xl pointer-events-none">
+        </div>
+        <div
+          class="absolute -bottom-24 right-0 w-[30rem] h-[30rem] rounded-full bg-primary-container/60 blur-3xl pointer-events-none">
+        </div>
+        <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-14 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="flex flex-col gap-6 lg:col-span-7">
+              <h1 class="font-display-hero text-display-hero-mobile lg:text-display-hero text-surface-container-lowest tracking-tight">Our Pension Schemes and Services</h1>
+              <p class="font-body-xl text-body-xl text-surface-container-high leading-relaxed">Tier 2 and Tier 3 pensions for civil servants, local government staff, other employees and the self-employed. CLOGSAG members can also apply for a home loan through Pempamsie Housing.</p>
+              <div class="font-body-md flex flex-col gap-3 pt-2 sm:flex-row">
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-gold-bright text-brand-navy-midnight hover:bg-brand-gold-deep hover:text-white" href="#schemes-breakdown">See pension schemes <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span></a>
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright border border-white/25 text-white hover:bg-white/10" href="#pempamsie">Pempamsie Housing <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span></a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+              <div class="relative rounded-xl overflow-hidden shadow-md bg-surface-container-lowest/10"><img
+                  src="./assets/images/couple-planning-preview.webp"
+                  alt="A smiling couple planning together with a notebook, phone and laptop"
+                  class="w-full aspect-[3/2] object-cover rounded-xl" width="612" height="408" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Pension schemes -->
+      <section class="font-body-md scroll-mt-20 max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 w-full py-14 lg:py-20" id="schemes-breakdown">
+        <h2 class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-text-primary">Pension schemes</h2>
+        <p class="mt-3 text-base text-text-secondary">Choose the one that matches how you work.</p>
+        <div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <article id="personal-pensions" class="scroll-mt-28 flex h-full flex-col justify-between rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm sm:p-8">
+              <div>
+                <div class="flex items-start justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full bg-brand-gold-light px-3 py-1.5 text-xs font-semibold text-brand-gold-deep">Tier 3 · Self-employed</span>
+                  <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">person</span>
+                </div>
+                <h3 class="mt-5 text-2xl font-bold text-text-primary">Personal Pensions</h3>
+                <p class="mt-3 text-base leading-relaxed text-text-secondary">For self-employed people, traders and informal workers. You decide how much to save.</p>
+                <ul class="mt-5 grid gap-3 text-sm leading-6 text-text-secondary">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">A retirement account, for when you stop working</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">A savings account you can use before then</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">Pay by direct debit or post-dated cheque</span>
+                </li>
+                </ul>
+              </div>
+              <div class="mt-6 border-t border-surface-border pt-4">
+                <a class="inline-flex min-h-11 items-center gap-2 rounded-lg text-sm font-semibold text-brand-navy-midnight transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep" href="./downloads.html#download-tier-3-enrollment">
+                  Get the Tier 3 form
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+            <article id="corporate-pensions" class="scroll-mt-28 flex h-full flex-col justify-between rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm sm:p-8">
+              <div>
+                <div class="flex items-start justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full bg-brand-gold-light px-3 py-1.5 text-xs font-semibold text-brand-gold-deep">Tier 2 and Tier 3 · Employees</span>
+                  <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">corporate_fare</span>
+                </div>
+                <h3 class="mt-5 text-2xl font-bold text-text-primary">Corporate Pensions</h3>
+                <p class="mt-3 text-base leading-relaxed text-text-secondary">For employers and their staff, including the civil service and local government.</p>
+                <ul class="mt-5 grid gap-3 text-sm leading-6 text-text-secondary">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">Tier 2: the mandatory 5% pension</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">Tier 3: extra savings on top, if you want them</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">Contributions are deducted from salary</span>
+                </li>
+                </ul>
+              </div>
+              <div class="mt-6 border-t border-surface-border pt-4">
+                <a class="inline-flex min-h-11 items-center gap-2 rounded-lg text-sm font-semibold text-brand-navy-midnight transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep" href="./downloads.html#download-tier-2-enrollment">
+                  Get the Tier 2 form
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+            <article id="retirement-planning" class="scroll-mt-28 flex h-full flex-col justify-between rounded-2xl border border-surface-border bg-surface-card p-6 shadow-sm sm:p-8">
+              <div>
+                <div class="flex items-start justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full bg-brand-gold-light px-3 py-1.5 text-xs font-semibold text-brand-gold-deep">Close to retirement</span>
+                  <span class="material-symbols-outlined text-2xl text-brand-gold-deep" aria-hidden="true">event_available</span>
+                </div>
+                <h3 class="mt-5 text-2xl font-bold text-text-primary">Retirement Planning</h3>
+                <p class="mt-3 text-base leading-relaxed text-text-secondary">Find out what you can claim, and what to bring, before you stop working.</p>
+                <ul class="mt-5 grid gap-3 text-sm leading-6 text-text-secondary">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">Claim when you retire, if you can no longer work, or if you leave Ghana for good</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">Bring your retirement letter, last payslip, valid ID, bank details and a passport photograph</span>
+                </li>
+                </ul>
+              </div>
+              <div class="mt-6 border-t border-surface-border pt-4">
+                <a class="inline-flex min-h-11 items-center gap-2 rounded-lg text-sm font-semibold text-brand-navy-midnight transition-colors hover:text-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep" href="./downloads.html#download-tier-2-claim">
+                  See the claim forms
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+        </div>
+
+        <!-- One table for every screen size: rows become cards below the lg breakpoint -->
+        <div id="comparison-matrix" class="scroll-mt-28 pt-14 lg:pt-16">
+          <h2 class="text-2xl font-bold text-text-primary">Compare the pension schemes</h2>
+          <table role="table" class="mt-6 block w-full text-left text-base text-text-primary lg:table lg:overflow-hidden lg:rounded-2xl lg:bg-surface-card lg:text-sm lg:leading-6 lg:shadow-sm">
+            <thead role="rowgroup" class="sr-only lg:not-sr-only lg:table-header-group">
+              <tr role="row" class="bg-surface-container-low text-text-secondary">
+                <th role="columnheader" scope="col" class="whitespace-nowrap px-6 py-4 text-sm font-semibold">Scheme</th>
+                <th role="columnheader" scope="col" class="whitespace-nowrap px-6 py-4 text-sm font-semibold">Who it is for</th>
+                <th role="columnheader" scope="col" class="whitespace-nowrap px-6 py-4 text-sm font-semibold">What you pay</th>
+                <th role="columnheader" scope="col" class="whitespace-nowrap px-6 py-4 text-sm font-semibold">Tax</th>
+                <th role="columnheader" scope="col" class="whitespace-nowrap px-6 py-4 text-sm font-semibold">When you are paid</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup" class="grid gap-4 md:grid-cols-2 lg:table-row-group lg:divide-y lg:divide-surface-container">
+                <tr role="row" class="block rounded-2xl border border-surface-border bg-surface-card p-5 lg:table-row lg:border-0 lg:p-0">
+                  <th role="rowheader" scope="row" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top text-left text-lg font-bold lg:text-base">Tier 2
+                    <span class="mt-0.5 block text-sm font-normal text-text-secondary">Hedge Master Trust Occupational Pension Scheme</span></th>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">Who it is for</span>Employees. It is mandatory.</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">What you pay</span>5% of basic salary</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">Tax</span>Tax-exempt</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">When you are paid</span>As a lump sum when you retire. You can also claim if you can no longer work or you leave Ghana for good.</td>
+                </tr>
+                <tr role="row" class="block rounded-2xl border border-surface-border bg-surface-card p-5 lg:table-row lg:border-0 lg:p-0">
+                  <th role="rowheader" scope="row" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top text-left text-lg font-bold lg:text-base">Tier 3
+                    <span class="mt-0.5 block text-sm font-normal text-text-secondary">Pempamsie Fund</span></th>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">Who it is for</span>Employees who want to save more. It is voluntary.</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">What you pay</span>You choose the amount</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">Tax</span>Relief on contributions up to 16.5% of your income</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">When you are paid</span>As a lump sum when you retire. Money taken out in your first 10 years may be taxed.</td>
+                </tr>
+                <tr role="row" class="block rounded-2xl border border-surface-border bg-surface-card p-5 lg:table-row lg:border-0 lg:p-0">
+                  <th role="rowheader" scope="row" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top text-left text-lg font-bold lg:text-base">Tier 3 personal pension</th>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">Who it is for</span>Self-employed people, traders and informal workers</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">What you pay</span>You choose the amount</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">Tax</span>Relief on contributions, and no tax on investment returns</td>
+                  <td role="cell" class="block py-2 lg:table-cell lg:px-6 lg:py-5 lg:align-top"><span class="block text-xs font-semibold text-text-secondary lg:hidden">When you are paid</span>Savings account: before you retire. Retirement account: when you retire. Money taken out in your first 5 years may be taxed.</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Pempamsie Housing Scheme: what it is, terms, who can apply, steps -->
+      <section id="pempamsie" class="font-body-md scroll-mt-20 w-full bg-white py-14 lg:py-20" aria-labelledby="pempamsie-heading">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
+          <div class="grid grid-cols-1 overflow-hidden rounded-2xl bg-primary-container text-white shadow-md lg:grid-cols-12">
+            <div class="relative min-h-[14rem] overflow-hidden sm:min-h-[20rem] lg:col-span-5 lg:min-h-[26rem]">
+              <img src="./assets/images/pempamsie-home.webp" alt="A two-storey house behind a front wall and gate" class="absolute inset-0 h-full w-full object-cover" width="640" height="480" loading="lazy" decoding="async">
+            </div>
+            <div class="flex flex-col justify-center p-6 sm:p-8 lg:col-span-7 lg:p-12">
+              <h2 id="pempamsie-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl">Pempamsie Housing Scheme</h2>
+              <p class="mt-2 text-sm text-brand-gold-bright">Named after the Adinkra symbol for preparedness and foresight</p>
+              <p class="mt-3 max-w-xl text-base leading-relaxed text-slate-200">A home loan for CLOGSAG members, secured by your pension savings. It must be for your main home, and you can use it to:</p>
+              <ul class="mt-6 grid max-w-xl grid-cols-2 gap-3">
+                <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/5 p-3 text-sm"><span class="material-symbols-outlined text-xl text-brand-gold-bright" aria-hidden="true">landscape</span>Buy land</li>
+                <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/5 p-3 text-sm"><span class="material-symbols-outlined text-xl text-brand-gold-bright" aria-hidden="true">construction</span>Start building</li>
+                <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/5 p-3 text-sm"><span class="material-symbols-outlined text-xl text-brand-gold-bright" aria-hidden="true">home</span>Finish building</li>
+                <li class="flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/5 p-3 text-sm"><span class="material-symbols-outlined text-xl text-brand-gold-bright" aria-hidden="true">add_home</span>Extend your home</li>
+              </ul>
+              <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-gold-bright text-brand-navy-midnight hover:bg-brand-gold-deep hover:text-white" href="#pempamsie-eligibility">Check if you can apply <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span></a>
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright border border-white/25 text-white hover:bg-white/10" href="./assets/docs/Pempamsie_Housing_Scheme_Application_Form.pdf" download="Pempamsie Housing Scheme Application Form.pdf"><span class="material-symbols-outlined text-base" aria-hidden="true">download</span> Application form (PDF)</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- House ideas, moved by assets/js/moving-strip.js. The pictures are by creatorinlet.com, used with its
+             permission (confirmed by Hedge, December 2026). Its name stays on them until it sends copies without it. -->
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 mt-12 flex min-h-11 items-center justify-between gap-4">
+          <h3 class="text-2xl font-bold text-text-primary">Ideas for your home</h3>
+          <button type="button" data-roll-pause hidden aria-label="Pause the moving houses" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-surface-border text-text-primary transition-colors hover:border-brand-gold-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-deep"><span class="material-symbols-outlined text-xl" aria-hidden="true">pause</span></button>
+        </div>
+        <div class="roll-strip roll-houses max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 mt-4" data-roll="houses">
+          <div class="roll-track">
+            <ul class="roll-set grid grid-cols-2 items-start gap-3 lg:grid-cols-3 lg:gap-4">
+              <li class="roll-item"><img src="./assets/images/housing-idea-1.webp" alt="A white two-storey house with a long glass balcony and wooden screens" class="w-full rounded-2xl" width="720" height="540" loading="lazy" decoding="async"></li>
+              <li class="roll-item"><img src="./assets/images/housing-idea-2.webp" alt="A swimming pool beside a house at night, with a lit stone wall" class="w-full rounded-2xl" width="720" height="544" loading="lazy" decoding="async"></li>
+              <li class="roll-item"><img src="./assets/images/housing-idea-3.webp" alt="A small pool under a balcony, with a curtain of falling water" class="w-full rounded-2xl" width="720" height="547" loading="lazy" decoding="async"></li>
+              <li class="roll-item"><img src="./assets/images/housing-idea-4.webp" alt="A walled house at night, seen from above, with a pool and palm trees" class="w-full rounded-2xl" width="720" height="540" loading="lazy" decoding="async"></li>
+              <li class="roll-item"><img src="./assets/images/housing-idea-5.webp" alt="A white and grey house seen from the front, with a wide balcony" class="w-full rounded-2xl" width="720" height="547" loading="lazy" decoding="async"></li>
+              <li class="roll-item"><img src="./assets/images/housing-idea-6.webp" alt="A house at sunset with tall wooden screens and warm lights" class="w-full rounded-2xl" width="720" height="540" loading="lazy" decoding="async"></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12">
+          <h3 class="mt-12 text-2xl font-bold text-text-primary">The loan at a glance</h3>
+          <dl class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-2xl border border-surface-border bg-surface-canvas p-5">
+              <dt class="text-sm text-text-secondary">You can borrow</dt>
+              <dd class="mt-1 text-xl font-bold text-text-primary">Up to GHS 100,000</dd>
+              <dd class="mt-2 text-sm leading-6 text-text-secondary">The amount depends on what you can afford to repay.</dd>
+            </div>
+            <div class="rounded-2xl border border-surface-border bg-surface-canvas p-5">
+              <dt class="text-sm text-text-secondary">You repay over</dt>
+              <dd class="mt-1 text-xl font-bold text-text-primary">6 to 60 months</dd>
+              <dd class="mt-2 text-sm leading-6 text-text-secondary">The approved term depends on our assessment.</dd>
+            </div>
+            <div class="rounded-2xl border border-surface-border bg-surface-canvas p-5">
+              <dt class="text-sm text-text-secondary">Interest</dt>
+              <dd class="mt-1 text-xl font-bold text-text-primary">Based on Treasury Bill rates</dd>
+              <dd class="mt-2 text-sm leading-6 text-text-secondary">Ask us for the current rate before you apply.</dd>
+            </div>
+            <div class="rounded-2xl border border-surface-border bg-surface-canvas p-5">
+              <dt class="text-sm text-text-secondary">You repay from</dt>
+              <dd class="mt-1 text-xl font-bold text-text-primary">Your monthly salary</dd>
+              <dd class="mt-2 text-sm leading-6 text-text-secondary">Deducted by the Controller and Accountant-General's Department (CAGD).</dd>
+            </div>
+          </dl>
+
+          <div class="mt-12 grid gap-6 lg:grid-cols-2">
+            <section class="scroll-mt-28 rounded-2xl border border-surface-border p-6 sm:p-8" id="pempamsie-eligibility" aria-labelledby="pempamsie-who">
+              <h3 id="pempamsie-who" class="text-2xl font-bold text-text-primary">Who can apply</h3>
+              <p class="mt-2 text-base text-text-secondary">All of these must be true:</p>
+              <ul class="mt-5 grid gap-3 text-base leading-7 text-text-secondary">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">You are a CLOGSAG member.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">You contribute to Tier 2 and the Pempamsie Fund (Tier 3).</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">You have paid into the CLOGSAG Fund for at least five years.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">You can afford the monthly repayments.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">check</span>
+                  <span class="min-w-0 flex-1">You do not own, and have not owned, a house through a government agency.</span>
+                </li>
+              </ul>
+              <p class="mt-6 border-t border-surface-border pt-4 text-sm leading-6 text-text-secondary">Not a CLOGSAG member? <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./contact.html">Contact us</a> before you apply.</p>
+            </section>
+            <section class="rounded-2xl border border-surface-border p-6 sm:p-8" aria-labelledby="pempamsie-documents">
+              <h3 id="pempamsie-documents" class="text-2xl font-bold text-text-primary">What to bring</h3>
+              <p class="mt-2 text-base text-text-secondary">Incomplete applications are not processed.</p>
+              <ul class="mt-5 grid gap-3 text-base leading-7 text-text-secondary">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">description</span>
+                  <span class="min-w-0 flex-1">Land title, or an indenture with stamp duty and a barcode. Land documents must be originals.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">description</span>
+                  <span class="min-w-0 flex-1">Coloured copies of your indenture and site plan.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">description</span>
+                  <span class="min-w-0 flex-1">Building permit, or a receipt showing it is being processed.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">description</span>
+                  <span class="min-w-0 flex-1">Mandate form with the OTP code that CAGD texts you, and your most recent payslip.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">description</span>
+                  <span class="min-w-0 flex-1">Coloured copy of your Ghana Card and two passport photographs.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined mt-0.5 text-lg leading-none text-brand-gold-deep" aria-hidden="true">description</span>
+                  <span class="min-w-0 flex-1">Proof of your bank details.</span>
+                </li>
+              </ul>
+              <p class="mt-6 border-t border-surface-border pt-4 text-sm leading-6 text-text-secondary">Buying land and do not have these papers yet? <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./contact.html">Contact us</a> before you apply.</p>
+            </section>
+          </div>
+
+          <section class="mt-12" aria-labelledby="pempamsie-process">
+            <h3 id="pempamsie-process" class="text-2xl font-bold text-text-primary">How it works</h3>
+            <ol class="mt-6 grid gap-6 lg:grid-cols-5">
+              <li class="flex gap-4 lg:block">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-navy-midnight text-sm font-bold text-white" aria-hidden="true">1</span>
+                <div>
+                  <p class="text-base font-bold text-text-primary lg:mt-4">Apply</p>
+                  <p class="mt-1 text-sm leading-6 text-text-secondary">Fill in the form and ask your head of department to complete the employer sections. Submit it with your documents.</p>
+                </div>
+              </li>
+              <li class="flex gap-4 lg:block">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-navy-midnight text-sm font-bold text-white" aria-hidden="true">2</span>
+                <div>
+                  <p class="text-base font-bold text-text-primary lg:mt-4">We review it</p>
+                  <p class="mt-1 text-sm leading-6 text-text-secondary">We check your documents, the property and what you can afford to repay.</p>
+                </div>
+              </li>
+              <li class="flex gap-4 lg:block">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-navy-midnight text-sm font-bold text-white" aria-hidden="true">3</span>
+                <div>
+                  <p class="text-base font-bold text-text-primary lg:mt-4">We check the land</p>
+                  <p class="mt-1 text-sm leading-6 text-text-secondary">We confirm your land documents with the Lands Commission.</p>
+                </div>
+              </li>
+              <li class="flex gap-4 lg:block">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-navy-midnight text-sm font-bold text-white" aria-hidden="true">4</span>
+                <div>
+                  <p class="text-base font-bold text-text-primary lg:mt-4">You sign</p>
+                  <p class="mt-1 text-sm leading-6 text-text-secondary">If you are approved, read the loan letter carefully, then sign it.</p>
+                </div>
+              </li>
+              <li class="flex gap-4 lg:block">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-navy-midnight text-sm font-bold text-white" aria-hidden="true">5</span>
+                <div>
+                  <p class="text-base font-bold text-text-primary lg:mt-4">You get the money</p>
+                  <p class="mt-1 text-sm leading-6 text-text-secondary">The custodian bank pays out the loan and CAGD starts the monthly deductions.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="mt-10 flex flex-col gap-4 border-t border-surface-border pt-6 sm:flex-row sm:items-center sm:justify-between">
+              <p class="text-sm leading-6 text-text-secondary">Approved by the National Pensions Regulatory Authority (NPRA) and provided under sections 103(2) and 114(2) of the National Pensions Act, 2008 (Act 766).</p>
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-gold-bright text-brand-navy-midnight hover:bg-brand-gold-deep hover:text-white shrink-0" href="./assets/docs/Pempamsie_Housing_Scheme_Application_Form.pdf" download="Pempamsie Housing Scheme Application Form.pdf"><span class="material-symbols-outlined text-base" aria-hidden="true">download</span> Download application form</a>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- How to join, with contact details -->
+      <section class="font-body-md max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 w-full py-14 lg:py-20" id="how-to-join" aria-labelledby="join-heading">
+        <div class="grid items-start gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <h2 id="join-heading" class="font-headline-xl text-headline-xl-mobile lg:text-headline-xl text-text-primary">How to join</h2>
+            <ol class="mt-7 grid gap-5">
+              <li class="flex items-start gap-4">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">1</span>
+                <p class="max-w-xl pt-1 text-base leading-7 text-text-secondary">Download the Tier 2 or Tier 3 form and fill it in using CAPITAL LETTERS.</p>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">2</span>
+                <p class="max-w-xl pt-1 text-base leading-7 text-text-secondary">Add your passport photograph and thumbprints. Government employees joining Tier 3 also attach their mandate form.</p>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">3</span>
+                <p class="max-w-xl pt-1 text-base leading-7 text-text-secondary">If you are employed, ask your head of department to sign and stamp it.</p>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-gold-light text-sm font-bold text-brand-gold-deep" aria-hidden="true">4</span>
+                <p class="max-w-xl pt-1 text-base leading-7 text-text-secondary">Submit it at your <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./contact.html">nearest office</a>.</p>
+              </li>
+            </ol>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-navy-midnight text-white hover:bg-slate-800" href="./assets/docs/Tier_2_Enrollment%20%20or%20application_Form.pdf" download="Tier 2 Enrollment Form.pdf"><span class="material-symbols-outlined text-base" aria-hidden="true">download</span> Tier 2 form (PDF, 3.7 MB)</a>
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-navy-midnight text-white hover:bg-slate-800" href="./assets/docs/TIER%203%20APPLICATION%20FORM.pdf" download="Tier 3 Enrollment Form.pdf"><span class="material-symbols-outlined text-base" aria-hidden="true">download</span> Tier 3 form (PDF, 5.1 MB)</a>
+            </div>
+            <p class="mt-6 max-w-xl text-base leading-7 text-text-secondary">Already with another trustee? Use the <a class="text-brand-gold-deep font-semibold underline underline-offset-4 hover:text-brand-navy-midnight" href="./downloads.html#download-member-porting">Member Porting Form</a> to move your contributions to us.</p>
+          </div>
+          <aside class="overflow-hidden rounded-2xl border border-surface-border bg-surface-card shadow-sm lg:col-span-5" aria-labelledby="help-heading">
+            <img src="./assets/images/hpt-service-experience-center.webp" alt="Entrance to the Hedge Pensions Trust Service Experience Center" class="aspect-video w-full object-cover" width="960" height="540" loading="lazy" decoding="async">
+            <div class="p-6 sm:p-8">
+              <h3 id="help-heading" class="text-xl font-bold text-text-primary">Need help?</h3>
+              <p class="mt-2 text-base leading-7 text-text-secondary">Visit our Service Experience Center in Accra, or contact the office nearest you.</p>
+              <div class="mt-5 grid gap-3">
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright bg-brand-navy-midnight text-white hover:bg-slate-800" href="https://wa.me/233505647938" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-base" aria-hidden="true">chat</span> WhatsApp +233 (0)505 647 938</a>
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-3 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright border border-surface-border text-text-primary hover:text-brand-gold-deep" href="mailto:clientservice@hedgepensions.com.gh"><span class="material-symbols-outlined text-base" aria-hidden="true">mail</span> clientservice@hedgepensions.com.gh</a>
+                <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold-bright border border-surface-border text-text-primary hover:text-brand-gold-deep" href="./contact.html"><span class="material-symbols-outlined text-base" aria-hidden="true">location_on</span> Find your nearest office</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-lockup">
+            <img src="./assets/images/logo.webp" alt="" class="footer-logo" width="160" height="144" loading="lazy" decoding="async">
+            <div>
+              <div class="footer-brand-name">HEDGE PENSIONS TRUST</div>
+              <span class="label-caps footer-brand-role">Corporate Trustee</span>
+            </div>
+          </div>
+          <p>We manage Tier 2 and Tier 3 pensions for civil servants, local government staff and other workers in Ghana.</p>
+          <p>Regulated by the National Pensions Regulatory Authority (NPRA) under the National Pensions Act, 2008 (Act 766).</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">What We Do</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
+            <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
+            <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="./schemes.html#pempamsie">Pempamsie Housing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Get Help</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#how-to-join">Join a scheme</a></li>
+            <li><a href="./downloads.html#download-tier-2-claim">Claim your benefits</a></li>
+            <li><a href="./downloads.html">All forms</a></li>
+            <li><a href="./portal.html">Member portal</a></li>
+            <li><a href="./portal.html#employer">Employer portal</a></li>
+            <li><a href="./about.html#faq">Common questions</a></li>
+            <li><a href="./downloads.html#download-client-complaint">Make a complaint</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Head Office</h2>
+          <address>
+            <div><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>CLOGSAG Building, Ministries, Accra<br>P.O. Box M336, Ministries-Accra</span></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">call</span><a href="tel:+233505647938">+233 (0)505 647 938</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">mail</span><a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">schedule</span><span>Monday to Friday, 8:00 AM to 5:00 PM</span></div>
+          </address>
+          <a class="footer-office-link" href="./contact.html">Find your nearest office <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-current-year>2026</span> Hedge Pensions Trust. All rights reserved.</div>
+        <nav class="footer-bottom-links" aria-label="Footer">
+          <a href="./about.html">About Us</a>
+          <a href="./news.html">News &amp; Impact</a>
+          <a href="./contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PORTAL QUICK-ACCESS MODAL -->
+  <div id="portalModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <button id="closePortalModal" class="modal-close-btn" aria-label="Close Portal Modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+        <div class="bento-icon-wrapper navy" style="width: 44px; height: 44px;">
+          <span class="material-symbols-outlined">lock</span>
+        </div>
+        <div>
+          <h3 class="headline-md">Hedge Pensions Trust Digital Portals</h3>
+          <span class="body-sm">Select your authenticated access gateway</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">person</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Member Self-Service Portal</div>
+              <span class="body-sm">Check Tier 2 &amp; 3 balances and formal statements</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://client.clogsag.org.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">CLOGSAG Member Portal</div>
+              <span class="body-sm">Access the CLOGSAG member authentication portal</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">domain</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Employer Administration Portal</div>
+              <span class="body-sm">Upload contribution schedules &amp; employee data</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
+        </a>
+
+      </div>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="./portal.html"
+          style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
+          Need Portal Registration Guide or Password Reset? Learn More &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to Top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="./assets/js/moving-strip.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/downloads.js" defer></script>
+  <script src="./assets/js/urgent-help-hours.js" defer></script>
+  <script src="./assets/js/urgent-help.js" defer></script>
+</body>
+
+</html>

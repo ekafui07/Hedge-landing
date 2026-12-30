@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & Regional Secretariats Directory | Hedge Pensions Trust</title>
+  <meta name="description"
+    content="Visit our Principal Secretariat in Accra Ministries  or locate any of our 10 Regional Secretariats across Ghana. Submit official member inquiries online.">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+
+  <!-- Fonts & Icons (self-hosted, see assets/css/style.css) -->
+  <link rel="preload" href="./assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/material-symbols.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
+  <link rel="stylesheet" href="./assets/css/contact.css">
+  <!-- Not deferred: the enquiry form script further down reads this file -->
+  <script src="./assets/js/urgent-help-config.js"></script>
+
+  <style>
+    @keyframes wa-pulse-glow {
+
+      0%,
+      100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 0px rgba(37, 211, 102, 0));
+      }
+
+      50% {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 6px rgba(37, 211, 102, 0.6));
+      }
+    }
+
+    .whatsapp-animated-icon {
+      animation: wa-pulse-glow 2s ease-in-out infinite;
+    }
+  </style>
+  <!-- Keep last: Tailwind classes override the files above. Rebuild with: node tools/update-assets.mjs -->
+  <link rel="stylesheet" href="./assets/css/tailwind.css">
+</head>
+
+<body class="bg-surface-canvas text-text-primary antialiased min-h-screen flex flex-col font-sans">
+
+
+
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="header-wrapper">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-identity" aria-label="Hedge Pensions Trust Homepage">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust Logo" class="brand-logo-img" width="160" height="144">
+        <div class="brand-text-lockup">
+          <span class="brand-name">HEDGE PENSIONS TRUST</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
+        </div>
+      </a>
+
+      <nav id="primaryNavigation" aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown" aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
+          <li><a href="./contact.html" class="nav-link active" aria-current="page">Contact Us</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown"
+              aria-expanded="false" aria-controls="whatWeDoMenu">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing
+                  Scheme</a></li>
+            </ul>
+          </li>
+          <li><a href="./news.html" class="nav-link">News &amp; Impact</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./portal.html" class="btn-portal js-open-portal-modal" aria-label="Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
+          <span>Portal Login</span>
+        </a>
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div class="brand-identity">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust" style="height: 36px; width: auto;" width="160" height="144" loading="lazy" decoding="async">
+        <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
+      </div>
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close navigation">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
+      <a href="./downloads.html" class="drawer-nav-link"><span>Downloads</span></a>
+      <a href="./contact.html" class="drawer-nav-link active" aria-current="page"><span>Contact Us</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink"
+            style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
+      <a href="./news.html" class="drawer-nav-link"><span>News &amp; Impact</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
+        <span>Member &amp; Employer Portal</span>
+      </a>
+      <div
+        style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+        <p><strong>Direct Helpline:</strong> <a href="https://wa.me/233505647938" target="_blank"
+            rel="noopener noreferrer">+233 (0)505 647 938</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:clientservice@hedgepensions.com.gh"
+            style="color: inherit;">clientservice@hedgepensions.com.gh</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Ministries :</strong> Accra, Ghana</p>
+      </div>
+    </div>
+  </aside>
+
+  <main class="flex-grow">
+    <div class="flex flex-col w-full">
+      <!-- Atmospheric Page Breadcrumb & Strategic Banner -->
+      <section class="relative w-full bg-brand-navy-midnight text-surface-container-lowest overflow-hidden">
+        <div
+          class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-brand-gold-bright/10 blur-3xl pointer-events-none">
+        </div>
+        <div
+          class="absolute left-1/3 -bottom-20 w-80 h-80 rounded-full bg-surface-container-high/5 blur-2xl pointer-events-none">
+        </div>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-12 lg:py-16 relative z-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <h1 class="font-headline-xl text-headline-xl text-surface-container-lowest tracking-tight">
+                Where to find us
+              </h1>
+              <p class="font-body-lg text-body-lg text-surface-dim">
+                Dedicated institutional support desks, direct claims verification, and certified liaison personnel
+                stationed across all 10 administrative regions of Ghana.
+              </p>
+            </div>
+            <!-- Quick Access Stat Bar -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 shrink-0 w-full sm:w-auto">
+              <div class="bg-surface-container-lowest/5 p-4 rounded-xl">
+                <span class="font-label-caps text-label-caps text-brand-gold-bright block mb-1">REGIONAL DESKS</span>
+                <span class="font-stat-numeric text-stat-numeric text-surface-container-lowest leading-none">10</span>
+                <span class="font-body-sm text-body-sm text-surface-dim block mt-1">Coast to Sahel</span>
+              </div>
+              <div class="bg-surface-container-lowest/5 p-4 rounded-xl">
+                <span class="font-label-caps text-label-caps text-brand-gold-bright block mb-1">AVG RESPONSE</span>
+                <span
+                  class="font-stat-numeric text-stat-numeric text-surface-container-lowest leading-none">&lt;2h</span>
+                <span class="font-body-sm text-body-sm text-surface-dim block mt-1">Official Working Hours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Accra Ministries Map & Head Office Secretariat Box -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 -mt-8 z-20 w-full mb-20">
+        <div class="bg-surface-card rounded-xl shadow-xl p-6 lg:p-8">
+          <!-- Box Header: Head Office & Secretariat -->
+          <div
+            class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-surface-border">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 rounded-xl bg-brand-navy-midnight text-brand-gold-bright flex items-center justify-center shrink-0 shadow-md">
+                <span class="material-symbols-outlined text-2xl">account_balance</span>
+              </div>
+              <div>
+                <span class="font-label-caps text-label-caps text-brand-gold-deep tracking-wider uppercase block">Head
+                  Office &amp; Secretariat</span>
+                <h2 class="font-headline-md text-headline-md text-text-primary">Principal Headquarters, Accra</h2>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span
+                class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-md text-label-md shrink-0 flex items-center gap-1.5 font-bold">
+                <span class="w-2 h-2 rounded-full bg-success animate-pulse"></span>
+                Operational Center
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-surface-container font-label-caps text-label-caps text-text-secondary flex items-center gap-1">
+                <span class="material-symbols-outlined text-[14px]">directions_walk</span>
+                Walk-Ins Welcomed
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-surface-container font-label-caps text-label-caps text-text-secondary flex items-center gap-1">
+                <span class="material-symbols-outlined text-[14px]">accessible</span>
+                Fully Accessible
+              </span>
+            </div>
+          </div>
+          <!-- Regional coverage and contact details -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-7 rounded-xl bg-surface-canvas p-4 sm:p-6 border border-surface-border/60">
+              <div class="mb-5">
+                <span class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider">Regional support</span>
+                <h3 class="font-headline-sm text-headline-sm text-text-primary mt-1">Serving members across all 10 traditional regions</h3>
+                <p class="font-body-sm text-body-sm text-text-secondary mt-2">
+                  Choose your region on the map to reach your nearest liaison secretariat.
+                </p>
+              </div>
+              <div class="region-map-panel">
+                <div class="region-map" id="regionMap">
+                  <svg class="region-map__svg" viewBox="-8 -10 456 664" role="group" aria-label="Map of Ghana. Choose a region to see its secretariat.">
+                    <!-- Region outlines: Natural Earth (public domain), 10 traditional regions -->
+                    <a class="region-map__region" href="#branch-upper-west" data-region="upper-west" aria-label="Upper West Region, Wa">
+                      <path d="M181.9 14.5L168.2 13.6L164.6 16.6L127.6 16.9L50.6 17.7L42.1 16.5L44.2 23.3L39.4 29.8L37.6 36.5L33.7 44.1L35.4 47L32.6 52.8L36.7 64L44.3 76.8L41.7 81.9L42.5 85.6L49.9 89.6L49.9 92.7L45.9 97.2L46.9 112.3L49.6 117.7L49.7 129.1L52 132.9L46.2 144.1L51.4 150.8L62.5 149.2L70.3 143.7L73.2 139.1L83.1 137.8L92.3 134.9L101.6 135.5L107.9 134.3L117.8 135L130.7 132.1L148.3 132.7L154.6 128L156 123.3L154.7 117.8L156.1 114.9L161.2 113.6L162.4 109.9L167.7 106.8L160.2 100.1L162.5 88.3L171.2 79.6L175.3 73.6L178.7 73.4L187.6 77.1L187.8 70.5L179.9 68.4L178.6 63.3L168.8 57.4L166.6 48.4L167.7 43.8L174.2 38.1L174.7 35L179 31.1L179.4 20.8Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-upper-east" data-region="upper-east" aria-label="Upper East Region, Bolgatanga">
+                      <path d="M313.7 46.2L314.5 40.6L319.6 34.9L319.2 30.9L321.3 20.9L324.1 17.9L324.3 10L319.5 6.4L312.5 7.5L306.3 2.8L292.9 0L293.2 3.5L286.2 9.8L282.6 6.1L278.8 8.5L278.1 12.3L271.6 17.4L264.3 18L259.9 25.5L255.2 20.9L253.9 16.9L237.6 17L235.4 19.4L230.5 16L216.9 14.9L213.2 16.8L188.7 16.6L181.9 14.5L179.4 20.8L179 31.1L174.7 35L174.2 38.1L167.7 43.8L166.6 48.4L168.8 57.4L178.6 63.3L179.9 68.4L187.8 70.5L187.6 77.1L191.3 82.6L200.8 86.3L203.2 84.4L202.6 78L211.5 67.2L221.9 63.4L232.6 65.3L238.3 62.7L244.4 52.6L252 52.2L256.1 64.4L259.8 61.7L264.5 62.2L272 60.9L275 54.5L283.1 55.5L290.6 52.4L305.5 49.9Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-northern" data-region="northern" aria-label="Northern Region, Tamale">
+                      <path d="M187.6 77.1L178.7 73.4L175.3 73.6L171.2 79.6L162.5 88.3L160.2 100.1L167.7 106.8L162.4 109.9L161.2 113.6L156.1 114.9L154.7 117.8L156 123.3L154.6 128L148.3 132.7L130.7 132.1L117.8 135L107.9 134.3L101.6 135.5L92.3 134.9L83.1 137.8L73.2 139.1L70.3 143.7L62.5 149.2L51.4 150.8L49.1 155.2L49.6 159.5L58.1 168.9L57.9 180.4L54.2 184.9L59.6 188.8L49.8 202.5L48.2 210.5L50.6 212.3L59.5 214.5L61.8 222.9L63.6 223.6L66 233.2L65.2 237.5L69.3 239L76 244.7L78.9 250.2L86.3 257.8L88.3 265.1L93.2 270.9L95.9 278.4L96.7 284.7L104.6 292.6L107.7 294.2L111.9 300.1L119.8 300.9L129.2 299L135.6 290.9L140.1 290.2L146.1 292.6L149 290.7L147.6 283.4L137 282.3L133.5 274.1L136.6 267.5L136.9 257.2L139 253.6L143 251.8L150.4 254.2L159.9 248.2L170.3 248.9L174 246.4L177.5 240.3L186.4 239.8L197.2 247.4L206.8 249.5L209.7 259.2L207.7 263.4L202.6 268L200.7 275.7L197.1 280.3L203.7 287.2L214.3 316.8L218.8 319.2L222.5 314.6L223 310.5L221 305.9L221.7 301.6L229.3 297.8L231.9 292L242 284.1L254.4 284.3L259.2 289.6L269.5 298L275 301.2L283.7 302L287.7 295.5L295.2 293.6L300 295.1L305.8 292.3L308 286.5L315.7 282.4L320.1 282.8L327.3 286.4L332.9 291.9L342.3 290.5L341.5 284.5L347 282L343.3 276.5L332.7 277.2L331.6 271.6L335.3 268.6L332 265.2L335 257.3L339.6 257.1L337.2 251.4L341.7 243.2L341.8 239.4L359.1 239.8L365.3 236.5L369.6 236.6L372.8 229.4L371.5 224.5L365.4 213.3L368.6 202.3L372.7 197.3L371.5 190.2L374.4 187.5L375.9 178.3L370.6 173.4L370.6 169.1L365.3 167.2L355.8 168.1L353.8 172.4L345.6 174.2L345.3 168.7L352.2 166.4L344.8 162.6L345.5 158.5L357.8 159L357.3 154.7L350.2 155.4L348.6 150.4L356 151L357.3 148L354.6 140L356.8 132.3L356.3 127.1L359.4 121.4L357.3 113.3L361.7 112.9L361.8 108.9L357.7 104.6L359 85.7L354.2 84.5L350.3 79.5L350.7 76.5L342.2 75.2L340.2 76.4L335.2 67L328.4 62.1L324.7 57.4L314 52.9L313.7 46.2L305.5 49.9L290.6 52.4L283.1 55.5L275 54.5L272 60.9L264.5 62.2L259.8 61.7L256.1 64.4L252 52.2L244.4 52.6L238.3 62.7L232.6 65.3L221.9 63.4L211.5 67.2L202.6 78L203.2 84.4L200.8 86.3L191.3 82.6Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-bono" data-region="bono" aria-label="Bono Region, Sunyani">
+                      <path d="M65.2 237.5L65.7 239L74.8 295L68.3 299.6L65.1 298.8L63.6 303.6L65.6 308.9L64.5 311.9L56.5 314.9L48.6 322.8L46 329.7L41.8 333.8L40.2 338.7L31.8 358.1L26.9 388.7L27.8 396.2L23.2 401.9L21.4 408.6L16.3 410.4L19.2 419.8L21.9 421.9L29.1 420.1L37.2 425.2L41.6 435.1L41.4 444.2L43 450.7L52.9 455.9L58 455.6L62 457.7L63.8 461.9L68.9 464.4L73.3 473.8L82.8 477L81.3 470.5L87.6 461.2L87.8 456.8L83.6 451.2L84.1 447.4L88.9 447.8L94.6 445.7L96.9 436.5L99.9 430.6L91.3 429.7L94 416.8L100.2 409.9L104.3 409.1L107.4 412.4L119.4 411.7L126.7 407.5L131.5 401.8L137.1 400.6L139.1 392.4L132.4 390.2L126.1 384.3L121.2 384.8L117.1 381.6L110.9 380.4L113.7 369.9L124 369.1L131.3 370.1L138.7 368.9L141.5 370.6L142.4 377L150.6 381.9L163 380.1L166.4 376L172 375.2L170.9 368.2L178.4 362.8L183.6 355.5L188.6 353.9L192.4 358.8L192.7 364.7L195.2 368.9L201.5 369.8L215.3 367.5L220 361.9L229.2 363.4L230.9 364.9L238.7 363.9L244.7 366.3L253.6 361.8L259.7 366.4L265.4 376.8L269.9 378.6L280.2 380.4L294.2 385.6L297.2 388.7L301.6 396.5L326.6 397.5L332.9 399.9L338.8 397.4L344.9 399L346.2 388.9L346.2 381.5L342.5 378.4L336.2 375.7L333.1 363.2L326.6 352L323.2 342.4L317 340.4L312.3 333.5L311.6 328.8L305 315.5L291.3 304.4L283.7 302L275 301.2L269.5 298L259.2 289.6L254.4 284.3L242 284.1L231.9 292L229.3 297.8L221.7 301.6L221 305.9L223 310.5L222.5 314.6L218.8 319.2L214.3 316.8L203.7 287.2L197.1 280.3L200.7 275.7L202.6 268L207.7 263.4L209.7 259.2L206.8 249.5L197.2 247.4L186.4 239.8L177.5 240.3L174 246.4L170.3 248.9L159.9 248.2L150.4 254.2L143 251.8L139 253.6L136.9 257.2L136.6 267.5L133.5 274.1L137 282.3L147.6 283.4L149 290.7L146.1 292.6L140.1 290.2L135.6 290.9L129.2 299L119.8 300.9L111.9 300.1L107.7 294.2L104.6 292.6L96.7 284.7L95.9 278.4L93.2 270.9L88.3 265.1L86.3 257.8L78.9 250.2L76 244.7L69.3 239Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-ashanti" data-region="ashanti" aria-label="Ashanti Region, Kumasi">
+                      <path d="M82.8 477L88.5 478L91 467.4L92.8 464.7L104 469L102.3 477.5L110.5 479.6L114.3 485.6L117.9 485.9L124 488L122.2 495.1L123.6 502.8L127.3 505.4L128.7 509.3L133.6 514.2L143.7 513.6L143.7 517.1L147.3 519.9L157.3 524.3L169.7 523.4L178 527L188 523.9L195.4 527.3L200.1 524.1L199.7 517.9L205.3 500.2L205 495L208.8 492.1L212.5 480.5L216.8 473.8L229.6 460.5L234.6 454.3L233.4 450.7L229.1 446.7L229 441.6L235.2 438.3L244.3 436L262.1 411.1L264.7 409.8L277.9 409.5L280.9 406.8L287.7 404.3L294.1 398.2L301.6 396.5L297.2 388.7L294.2 385.6L280.2 380.4L269.9 378.6L265.4 376.8L259.7 366.4L253.6 361.8L244.7 366.3L238.7 363.9L230.9 364.9L229.2 363.4L220 361.9L215.3 367.5L201.5 369.8L195.2 368.9L192.7 364.7L192.4 358.8L188.6 353.9L183.6 355.5L178.4 362.8L170.9 368.2L172 375.2L166.4 376L163 380.1L150.6 381.9L142.4 377L141.5 370.6L138.7 368.9L131.3 370.1L124 369.1L113.7 369.9L110.9 380.4L117.1 381.6L121.2 384.8L126.1 384.3L132.4 390.2L139.1 392.4L137.1 400.6L131.5 401.8L126.7 407.5L119.4 411.7L107.4 412.4L104.3 409.1L100.2 409.9L94 416.8L91.3 429.7L99.9 430.6L96.9 436.5L94.6 445.7L88.9 447.8L84.1 447.4L83.6 451.2L87.8 456.8L87.6 461.2L81.3 470.5Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-volta" data-region="volta" aria-label="Volta Region, Ho">
+                      <path d="M283.7 302L291.3 304.4L305 315.5L311.6 328.8L312.3 333.5L317 340.4L323.2 342.4L326.6 352L333.1 363.2L336.2 375.7L342.5 378.4L346.2 381.5L346.2 388.9L344.9 399L345.3 404.4L343.2 411.4L344 417.9L342.7 422.2L337.2 430.1L337.6 434.4L343.6 439.4L343.2 446.3L336.1 452.1L333.7 462.3L339.2 463.4L344.2 474.9L339.9 485.6L331.8 490L333.2 494.8L332.4 501.8L338.8 505.9L347.3 506L354.1 510.5L354.4 521.2L356.2 518.5L362.5 515.6L370.5 516L378.2 517.7L381.4 520.1L384.9 529.7L394 536.7L389.4 539.7L394.3 540.1L413.2 537.9L417.2 536.5L421.2 531.7L422.8 523L426.4 516.4L431.4 510.9L440 505.6L439.1 500.5L430.9 499.6L422.6 491.2L420 483.2L412.5 483.2L406 477.8L398.6 473.7L393.8 466.8L393.4 457.3L388.8 457.1L384.7 451.2L385.5 444.6L379.8 440.3L374.1 432.5L376.5 426L375.6 422.2L371.7 418.4L378.7 416.8L381.9 412.6L381.9 399.9L384.2 393.9L386.6 383.4L384.4 376L377 377.5L372.3 370.3L372.1 359.6L378.3 354.6L379.2 347.5L383.3 345.9L381.4 314.3L379.6 303.4L381.4 300.8L379.5 295.5L392.5 287.6L390.5 277.7L386.7 274.5L383.7 267.1L377.2 264L366.6 255.3L362.7 249.8L359.1 239.8L341.8 239.4L341.7 243.2L337.2 251.4L339.6 257.1L335 257.3L332 265.2L335.3 268.6L331.6 271.6L332.7 277.2L343.3 276.5L347 282L341.5 284.5L342.3 290.5L332.9 291.9L327.3 286.4L320.1 282.8L315.7 282.4L308 286.5L305.8 292.3L300 295.1L295.2 293.6L287.7 295.5Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-eastern" data-region="eastern" aria-label="Eastern Region, Koforidua">
+                      <path d="M344.9 399L338.8 397.4L332.9 399.9L326.6 397.5L301.6 396.5L294.1 398.2L287.7 404.3L280.9 406.8L277.9 409.5L264.7 409.8L262.1 411.1L244.3 436L235.2 438.3L229 441.6L229.1 446.7L233.4 450.7L234.6 454.3L229.6 460.5L216.8 473.8L212.5 480.5L208.8 492.1L205 495L205.3 500.2L199.7 517.9L200.1 524.1L206.3 526.9L212.3 537.8L222.4 537.9L228.7 540.1L233.5 539.4L248.8 542.2L265.5 540.8L272.6 543L273 537.6L279.6 536.5L282.8 540L290 541.7L296.8 537.2L302.9 539.1L307.1 536.9L311.7 527.2L317 524.3L318.6 518.4L322.8 520L328.6 516.7L333.2 516.4L335.5 520L346.7 528.5L354.4 521.2L354.1 510.5L347.3 506L338.8 505.9L332.4 501.8L333.2 494.8L331.8 490L339.9 485.6L344.2 474.9L339.2 463.4L333.7 462.3L336.1 452.1L343.2 446.3L343.6 439.4L337.6 434.4L337.2 430.1L342.7 422.2L344 417.9L343.2 411.4L345.3 404.4Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-western" data-region="western" aria-label="Western Region, Sekondi">
+                      <path d="M16.3 410.4L15.1 411.1L3.7 430.8L1.9 438.3L5.2 444.1L0 454L7.8 489.3L12.2 493.7L14.3 499.3L17.3 516L22.5 526.5L24 533.8L23 545.2L29.5 544.6L29 553.4L33.3 554.5L38.1 551.9L45.1 553.7L47.6 557.7L49.5 570.1L52.4 580L46.8 580.9L46.1 587L48.2 591.6L47.6 600.4L41.4 600.6L33 603.3L28.3 607L24.4 604.1L17.3 604L15.7 606.7L29.4 611L43.7 613.5L56.6 614.5L72.9 620.1L89.6 623.5L99.9 627.6L101.4 630.6L110.6 637L114.2 637.9L115.9 641.8L126.7 640.2L133.6 633.4L141.2 630L149.8 627.8L153.9 621.8L160.7 618.4L161.4 614.2L167.5 613.6L167.1 603.6L169.8 597.8L176.5 595.4L181.8 590.7L180.2 587.2L171.7 580.2L170.3 576.7L163.7 570.6L163.3 564.3L165.9 560.3L162.4 556.4L151.4 552.4L144.7 554L142.5 548.7L145.3 537.7L142.7 535.6L143.2 530.6L139.7 525.4L133.6 522.1L127.2 513.6L120.7 510L117.5 505.1L109.6 501.3L108.3 494L113.9 490.7L117.9 485.9L114.3 485.6L110.5 479.6L102.3 477.5L104 469L92.8 464.7L91 467.4L88.5 478L82.8 477L73.3 473.8L68.9 464.4L63.8 461.9L62 457.7L58 455.6L52.9 455.9L43 450.7L41.4 444.2L41.6 435.1L37.2 425.2L29.1 420.1L21.9 421.9L19.2 419.8Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-central" data-region="central" aria-label="Central Region, Cape Coast">
+                      <path d="M167.5 613.6L171.5 611.5L178.3 610.5L192.2 606.1L200.7 605.4L208.6 600.1L218.9 595.7L236.3 595.1L243.6 594L253.3 585.5L259.6 581.5L272.5 578.7L278.7 572.4L287.2 565.7L284.1 556.8L277.8 552.5L272.6 543L265.5 540.8L248.8 542.2L233.5 539.4L228.7 540.1L222.4 537.9L212.3 537.8L206.3 526.9L200.1 524.1L195.4 527.3L188 523.9L178 527L169.7 523.4L157.3 524.3L147.3 519.9L143.7 517.1L143.7 513.6L133.6 514.2L128.7 509.3L127.3 505.4L123.6 502.8L122.2 495.1L124 488L117.9 485.9L113.9 490.7L108.3 494L109.6 501.3L117.5 505.1L120.7 510L127.2 513.6L133.6 522.1L139.7 525.4L143.2 530.6L142.7 535.6L145.3 537.7L142.5 548.7L144.7 554L151.4 552.4L162.4 556.4L165.9 560.3L163.3 564.3L163.7 570.6L170.3 576.7L171.7 580.2L180.2 587.2L181.8 590.7L176.5 595.4L169.8 597.8L167.1 603.6Z" />
+                    </a>
+                    <a class="region-map__region" href="#branch-greater-accra" data-region="greater-accra" aria-label="Greater Accra Region, Accra">
+                      <path d="M354.4 521.2L346.7 528.5L335.5 520L333.2 516.4L328.6 516.7L322.8 520L318.6 518.4L317 524.3L311.7 527.2L307.1 536.9L302.9 539.1L296.8 537.2L290 541.7L282.8 540L279.6 536.5L273 537.6L272.6 543L277.8 552.5L284.1 556.8L287.2 565.7L292.3 564.8L313.5 557.9L326.2 552.7L330.2 547.8L338.3 543.1L354.6 537.7L358.8 537.5L389.4 539.7L394 536.7L384.9 529.7L381.4 520.1L378.2 517.7L370.5 516L362.5 515.6L356.2 518.5Z" />
+                    </a>
+                    <path class="region-map__lift" aria-hidden="true" />
+                    <g class="region-map__labels" aria-hidden="true">
+                      <g class="region-map__marker" data-region="upper-west">
+                        <circle class="region-map__pulse" cx="74.5" cy="110.1" r="6" />
+                        <circle class="region-map__pin" cx="74.5" cy="110.1" r="5" />
+                        <text x="112" y="66">Upper West</text>
+                      </g>
+                      <g class="region-map__marker region-map__marker--outside" data-region="upper-east">
+                        <circle class="region-map__pulse" cx="238.5" cy="37.7" r="6" />
+                        <circle class="region-map__pin" cx="238.5" cy="37.7" r="5" />
+                        <text x="222" y="8">Upper East</text>
+                      </g>
+                      <g class="region-map__marker" data-region="northern">
+                        <circle class="region-map__pulse" cx="239.7" cy="176" r="6" />
+                        <circle class="region-map__pin" cx="239.7" cy="176" r="5" />
+                        <text x="222" y="222">Northern</text>
+                      </g>
+                      <g class="region-map__marker" data-region="bono">
+                        <circle class="region-map__pulse" cx="92.6" cy="381.8" r="6" />
+                        <circle class="region-map__pin" cx="92.6" cy="381.8" r="5" />
+                        <text x="168" y="338">Bono</text>
+                      </g>
+                      <g class="region-map__marker" data-region="ashanti">
+                        <circle class="region-map__pulse" cx="162" cy="446.9" r="6" />
+                        <circle class="region-map__pin" cx="162" cy="446.9" r="5" />
+                        <text x="188" y="424">Ashanti</text>
+                      </g>
+                      <g class="region-map__marker" data-region="volta">
+                        <circle class="region-map__pulse" cx="369.4" cy="455.6" r="6" />
+                        <circle class="region-map__pin" cx="369.4" cy="455.6" r="5" />
+                        <text x="344" y="318">Volta</text>
+                      </g>
+                      <g class="region-map__marker" data-region="eastern">
+                        <circle class="region-map__pulse" cx="297.1" cy="506.2" r="6" />
+                        <circle class="region-map__pin" cx="297.1" cy="506.2" r="5" />
+                        <text x="272" y="474">Eastern</text>
+                      </g>
+                      <g class="region-map__marker" data-region="western">
+                        <circle class="region-map__pulse" cx="154.2" cy="622.1" r="6" />
+                        <circle class="region-map__pin" cx="154.2" cy="622.1" r="5" />
+                        <text x="80" y="534">Western</text>
+                      </g>
+                      <g class="region-map__marker" data-region="central">
+                        <circle class="region-map__pulse" cx="199.4" cy="605" r="6" />
+                        <circle class="region-map__pin" cx="199.4" cy="605" r="5" />
+                        <text x="212" y="566">Central</text>
+                      </g>
+                      <g class="region-map__marker region-map__marker--outside" data-region="greater-accra">
+                        <circle class="region-map__pulse" cx="303.3" cy="560" r="6" />
+                        <circle class="region-map__pin" cx="303.3" cy="560" r="5" />
+                        <text x="338" y="592">Greater Accra</text>
+                      </g>
+                    </g>
+                  </svg>
+                  <svg class="region-map__leader" aria-hidden="true"><path pathLength="1" /></svg>
+                  <div class="region-map__aside">
+                    <p class="region-map__hint">
+                      <span class="material-symbols-outlined" aria-hidden="true">touch_app</span>
+                      <span>Tap a region to see its office phone, address and email.</span>
+                    </p>
+                    <div class="region-popup" id="regionPopup" role="dialog" aria-label="Regional secretariat details" tabindex="-1" hidden>
+                      <button class="region-popup__close" type="button" aria-label="Close office details">
+                        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                      </button>
+                      <!-- Filled from the matching office below (see initRegionMap in contact.js) -->
+                      <div class="region-popup__body"></div>
+                    </div>
+                    <!-- Office details, one per region: edit these to change what the map shows -->
+                    <div class="region-offices">
+                      <!-- 1. Greater Accra Region -->
+                      <div id="branch-greater-accra" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps uppercase font-bold">Headquarters</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Greater Accra Region (Head Office)</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            Hedge Pensions Trust, CLOGSAG Building, Ministries, Accra
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="https://wa.me/233505647938" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">chat</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">+233 (0)505 647 938</span>
+                          </a>
+                          <a href="mailto:clientservice@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">clientservice@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=5.551163,-0.196246" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 2. Ashanti Region -->
+                      <div id="branch-ashanti" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Middle
+                              Zone</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Ashanti Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            CLOGSAG Building at Adum, adjacent to National Service Secretariat (NSS), Kumasi
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964316"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 316</span>
+                          </a>
+                          <a href="mailto:kumasi@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">kumasi@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=6.676372,-1.572043" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 3. Bono Region -->
+                      <div id="branch-bono" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Trans-Bono
+                              Hub</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Bono Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            Veterinary Junction, CLOGSAG Building, Sunyani
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964317"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 317</span>
+                          </a>
+                          <a href="mailto:sunyani@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">sunyani@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=7.332092,-2.316558" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 4. Central Region -->
+                      <div id="branch-central" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Coastal
+                              Zone</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Central Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            CLOGSAG Building, Chapel Square, opposite Regional Electoral Commission, Cape Coast
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302966071"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 966 071</span>
+                          </a>
+                          <a href="mailto:capecoast@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">capecoast@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=5.105665,-1.241726" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 5. Eastern Region -->
+                      <div id="branch-eastern" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Eastern
+                              Belt</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Eastern Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            Ministries CLOGSAG Block, Koforidua
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964386"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 386</span>
+                          </a>
+                          <a href="mailto:koforidua@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">koforidua@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=6.110716,-0.264275" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 6. Northern Region -->
+                      <div id="branch-northern" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Northern
+                              Belt</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Northern Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            PWD Building behind Tamale Central Hospital, Tamale
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964320"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 320</span>
+                          </a>
+                          <a href="mailto:tamale@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">tamale@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=9.220380,-1.862023" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 7. Upper East Region -->
+                      <div id="branch-upper-east" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Upper
+                              Belt</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Upper East Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            CLOGSAG Building opposite Regional Electoral Commission, Bolgatanga
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964321"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 321</span>
+                          </a>
+                          <a href="mailto:bolga@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">bolga@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=10.779938,-0.858505" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 8. Upper West Region -->
+                      <div id="branch-upper-west" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Upper
+                              Belt</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Upper West Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            Ministries Block D, Wa
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964318"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 318</span>
+                          </a>
+                          <a href="mailto:wa@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">wa@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=10.418071,-2.073388" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 9. Western Region -->
+                      <div id="branch-western" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Western
+                              Corridor</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Western Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            Same Yard as Western Regional Coordinating Council, Sekondi
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302964408"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 964 408</span>
+                          </a>
+                          <a href="mailto:takoradi@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">takoradi@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=4.909664,-1.757479" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- 10. Volta Region -->
+                      <div id="branch-volta" class="region-office">
+                        <div>
+                          <div class="flex items-start justify-between gap-2 mb-3">
+                            <span
+                              class="px-2.5 py-0.5 rounded-full bg-surface-container text-text-secondary font-label-caps text-label-caps uppercase font-bold">Volta
+                              Basin</span>
+                          </div>
+                          <h3 class="font-headline-sm text-headline-sm text-text-primary">Volta Region</h3>
+                          <p class="font-body-md text-body-md text-text-secondary mt-2">
+                            PWD Yard near Ghana Highway Authority, Ho
+                          </p>
+                        </div>
+                        <div class="mt-6 pt-4 bg-surface-canvas rounded-lg p-3.5 flex flex-col gap-2.5">
+                          <a href="tel:+233302955970"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">call</span>
+                            <span class="font-body-sm text-body-sm font-medium text-text-primary">0302 955 970</span>
+                          </a>
+                          <a href="mailto:ho@hedgepensions.com.gh"
+                            class="flex items-center gap-2 text-text-secondary hover:text-brand-gold-deep transition-colors">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">mail</span>
+                            <span class="font-body-sm text-body-sm">ho@hedgepensions.com.gh</span>
+                          </a>
+                          <div class="flex items-center gap-2 text-text-secondary">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">markunread_mailbox</span>
+                            <span class="font-body-sm text-body-sm">P.O. Box M336, Ministries-Accra</span>
+                          </div>
+                          <div class="flex items-center gap-2 text-text-secondary pt-1.5 border-t border-surface-border/60">
+                            <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                            <a href="https://maps.google.com/?q=7.110450,0.580610" target="_blank" rel="noopener noreferrer"
+                              class="font-body-sm text-body-sm text-text-secondary hover:text-brand-gold-deep flex items-center gap-1 transition-colors group"
+                              title="Open GPS location in Google Maps">
+                              <span>Get directions</span>
+                              <span
+                                aria-hidden="true" class="material-symbols-outlined text-[13px] opacity-60 group-hover:opacity-100">open_in_new</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Physical Address, Hours & Checklist -->
+            <div class="lg:col-span-5 flex flex-col gap-4">
+              <div class="bg-surface-canvas rounded-xl p-5 border border-surface-border/60">
+                <h3 class="font-headline-sm text-headline-sm text-text-primary mb-3">Contact Channels</h3>
+                <div class="flex flex-col gap-3">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label-md text-label-md text-[#0B6B3A]">WhatsApp · Fastest</span>
+                    <a data-urgent-help-contact-whatsapp href="#"
+                      target="_blank" rel="noopener noreferrer"
+                      class="font-body-md text-body-md text-text-primary underline underline-offset-2">
+                      WhatsApp Customer Service
+                    </a>
+                    <span class="font-body-sm text-body-sm text-text-secondary" data-urgent-help-response-time>
+                      Replies in minutes
+                    </span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label-md text-label-md text-text-primary">Email · 1-2 working days</span>
+                    <a href="mailto:clientservice@hedgepensions.com.gh"
+                      class="font-body-md text-body-md text-text-primary underline underline-offset-2">
+                      clientservice@hedgepensions.com.gh
+                    </a>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label-md text-label-md text-text-primary">Phone · Office hours only</span>
+                    <a href="https://wa.me/233505647938" target="_blank" rel="noopener noreferrer"
+                      class="font-body-md text-body-md text-text-primary underline underline-offset-2">
+                      +233 (0)505 647 938
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <!-- Physical Address Box -->
+              <div class="bg-surface-canvas rounded-xl p-5 border border-surface-border/60">
+                <div class="flex items-start gap-3">
+                  <div
+                    class="w-10 h-10 rounded-lg bg-brand-navy-midnight text-brand-gold-bright flex items-center justify-center shrink-0 shadow-sm">
+                    <span class="material-symbols-outlined text-[20px]">location_on</span>
+                  </div>
+                  <div>
+                    <span
+                      class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider block">Physical
+                      Address</span>
+                    <p class="font-body-md text-body-md text-text-primary font-medium mt-1 leading-relaxed">
+                      Hedge Pensions Trust<br>
+                      CLOGSAG National Secretariat Building<br>
+                      Ministries, Accra, Ghana
+                    </p>
+                    <a href="https://maps.google.com/?q=5.551163,-0.196246" target="_blank" rel="noopener noreferrer"
+                      class="mt-2 inline-flex items-center gap-1 font-label-sm text-label-sm text-brand-gold-deep hover:underline">
+                      Get directions
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Office Working Hours Box -->
+              <div class="bg-surface-canvas rounded-xl p-5 border border-surface-border/60">
+                <div class="flex items-start gap-3">
+                  <div
+                    class="w-10 h-10 rounded-lg bg-brand-navy-midnight text-brand-gold-bright flex items-center justify-center shrink-0 shadow-sm">
+                    <span class="material-symbols-outlined text-[20px]">schedule</span>
+                  </div>
+                  <div>
+                    <span
+                      class="font-label-caps text-label-caps text-brand-gold-deep uppercase tracking-wider block">Office
+                      Working Hours</span>
+                    <p class="font-body-md text-body-md text-text-primary font-medium mt-1">
+                      <span data-urgent-help-office-hours>Monday – Friday: 8:00 AM – 5:00 PM</span>
+                    </p>
+                    <p class="font-body-sm text-body-sm text-text-muted mt-0.5">
+                      Closed on Weekends &amp; Statutory Holidays
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Walk-In Advisory Guidance -->
+              <div class="bg-surface-canvas rounded-xl p-5 border border-surface-border/60">
+                <h3 class="font-headline-sm text-headline-sm text-text-primary mb-2">Walk-In Advisory Checklist</h3>
+                <p class="font-body-sm text-body-sm text-text-secondary mb-3">
+                  Mandatory requirements for expedited in-person consultation &amp; claim submissions:
+                </p>
+                <ul class="flex flex-col gap-2 font-body-sm text-body-sm text-text-secondary">
+                  <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px] shrink-0 mt-0.5">check_circle</span>
+                    <span>Valid Ghana Card (mandatory for identity verification)</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px] shrink-0 mt-0.5">check_circle</span>
+                    <span>CAGD Staff ID or Recent Pay Slip</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-success text-[18px] shrink-0 mt-0.5">check_circle</span>
+                    <span>SSNIT Social Security Number</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Direct Contact & Official Inquiry Form Section -->
+      <section class="w-full bg-surface-container-low py-16" id="inquiry-form">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left Explanatory Column -->
+            <div class="lg:col-span-5 flex flex-col justify-start">
+              <div>
+                <span
+                  class="px-3 py-1 rounded-full bg-brand-gold-light text-brand-gold-deep font-label-caps text-label-caps tracking-widest uppercase">
+                  Official Trust Secretariat
+                </span>
+                <h2 class="font-headline-xl text-headline-xl text-text-primary mt-3 mb-4">
+                  Submit an Official Member Inquiry
+                </h2>
+                <p class="font-body-lg text-body-lg text-text-secondary mb-6">
+                  Whether you are an active civil servant inquiring about Tier 2 statement reconciliations, an HR
+                  director setting up institutional Tier 3 contributions, or applying for the Pempamsie Housing Scheme,
+                  our team will review your case file.
+                </p>
+                <div class="space-y-4">
+                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
+                    <span class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">verified_user</span>
+                    <div>
+                      <h4 class="font-label-lg text-label-lg text-text-primary">Data Protection Assured</h4>
+                      <p class="font-body-sm text-body-sm text-text-secondary">
+                        Your SSNIT number and Staff ID are protected strictly under the Data Protection Act (Act 843)
+                        and Act 766 statutory guidelines.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
+                    <span
+                      class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">assignment_turned_in</span>
+                    <div>
+                      <h4 class="font-label-lg text-label-lg text-text-primary">Ticket Tracking Dispatch</h4>
+                      <p class="font-body-sm text-body-sm text-text-secondary">
+                        Every inquiry generates a permanent member service case ticket sent immediately to your
+                        registered email and phone.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 bg-surface-card p-4 rounded-xl shadow-sm">
+                    <span class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0">support_agent</span>
+                    <div>
+                      <h4 class="font-label-lg text-label-lg text-text-primary">Dedicated Member Support</h4>
+                      <p class="font-body-sm text-body-sm text-text-secondary">
+                        Inquiries receive prompt attention from institutional trustee officers. For urgent member
+                        assistance, contact customer service directly on <a data-urgent-help-contact-whatsapp href="#"
+                          target="_blank" rel="noopener noreferrer"
+                          class="font-bold text-brand-gold-deep hover:text-brand-navy-midnight transition-colors underline">WhatsApp Customer Service</a>.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Right Inquiry Form Container -->
+            <div class="lg:col-span-7">
+              <div class="bg-surface-card rounded-2xl p-8 shadow-xl border border-surface-border border-t-4 border-t-[#F5A207]">
+                <form class="space-y-6" id="contactInquiryForm">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Full Name -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="fullName">
+                        Full Legal Name <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="fullName" placeholder="e.g. Kwame Mensah" required="" type="text">
+                    </div>
+                    <!-- Email Address -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="emailAddr">
+                        Email Address <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="emailAddr" placeholder="e.g. member@domain.com" required="" type="email">
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Phone Number -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="phoneNum">
+                        Phone / WhatsApp Number <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="phoneNum" placeholder="+233 24 XXX XXXX" required="" type="tel">
+                    </div>
+                    <!-- Staff / SSNIT / Member ID -->
+                    <div class="flex flex-col gap-1.5">
+                      <label class="font-label-md text-label-md text-text-primary" for="memberId">
+                        Staff ID / SSNIT / Member ID <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                        id="memberId" placeholder="e.g. CAGD-884920 or SSNIT ID" required="" type="text">
+                    </div>
+                  </div>
+                  <!-- Scheme Selection -->
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-md text-label-md text-text-primary" for="schemeInterest">
+                      Scheme / Inquiry Area <span class="text-danger">*</span>
+                    </label>
+                    <select
+                      class="h-11 px-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all"
+                      id="schemeInterest" required="">
+                      <option disabled="" selected="" value="">Select service or scheme...</option>
+                      <option value="retirement-planning">Retirement Planning &amp; Advisory</option>
+                      <option value="personal-pensions">Personal Pensions (Informal &amp; Self-Employed)</option>
+                      <option value="corporate-pensions">Corporate Pensions (Master-Trust)</option>
+                      <option value="pempamsie">Pempamsie Housing Scheme (Mortgage Collateral)</option>
+                      <option value="claim">Terminal / Retirement Claim Processing</option>
+                      <option value="general">General Support &amp; Verification</option>
+                    </select>
+                  </div>
+                  <!-- Message Text -->
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-md text-label-md text-text-primary" for="inquiryMsg">
+                      Detailed Message / Case Description <span class="text-danger">*</span>
+                    </label>
+                    <textarea
+                      class="p-4 rounded-lg bg-surface-canvas text-text-primary font-body-md text-body-md focus:bg-surface-card focus:outline-none focus:ring-2 focus:ring-brand-gold-bright transition-all resize-none"
+                      id="inquiryMsg"
+                      placeholder="Kindly outline your query, relevant Ministry/Department/Agency (MDA), and any pending claim references..."
+                      required="" rows="4"></textarea>
+                  </div>
+                  <!-- Submission CTA & Consent -->
+                  <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                    <div class="flex items-center gap-2">
+                      <input class="rounded w-4 h-4 accent-brand-navy-midnight cursor-pointer" id="consentCheck"
+                        required="" type="checkbox">
+                      <label class="font-body-sm text-body-sm text-text-secondary cursor-pointer" for="consentCheck">
+                        I consent to Hedge Pensions Trust verifying my pension record.
+                      </label>
+                    </div>
+                    <button
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-lg bg-brand-navy-midnight text-surface-container-lowest font-label-lg text-label-lg hover:bg-primary-container transition-all shadow-md active:scale-95 group"
+                      type="submit" id="submitInquiryBtn">
+                      <span class="relative flex items-center justify-center w-5 h-5 shrink-0">
+                        <span
+                          class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-35"></span>
+                        <svg
+                          class="relative w-5 h-5 fill-[#25D366] whatsapp-animated-icon group-hover:scale-115 transition-transform"
+                          viewBox="0 0 24 24">
+                          <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-5.805 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                        </svg>
+                      </span>
+                      <span>Submit Official Inquiry via WhatsApp</span>
+                    </button>
+                  </div>
+                </form>
+                <!-- Official Inquiry Status Notification -->
+                <div
+                  class="hidden mt-4 p-4 rounded-lg bg-surface-canvas border border-border-subtle text-text-primary flex items-start gap-3"
+                  id="formSuccessMessage">
+                  <span
+                    class="material-symbols-outlined text-brand-gold-deep text-2xl shrink-0 mt-0.5">check_circle</span>
+                  <div class="flex-1">
+                    <p class="font-body-md text-body-md font-medium text-text-primary">
+                      Thank you. Your official inquiry ticket (<span id="ticketNumberBadge"
+                        class="font-mono font-bold text-brand-gold-deep">HPT-INQ-000000</span>) has been generated and
+                      dispatched to Customer Service (+233 (0)505 647 938).
+                    </p>
+                    <div class="mt-2 flex items-center gap-4">
+                      <a id="whatsappDirectLink" href="#" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 font-label-md text-label-md text-brand-gold-deep hover:underline font-semibold">
+                        <span>Proceed to Customer Service</span>
+                        <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Frequently Asked Support Queries & Downloadable Resources -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-16 w-full">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="font-label-caps text-label-caps text-brand-gold-deep tracking-wider uppercase">Knowledge
+              Base</span>
+            <h2 class="font-headline-lg text-headline-lg text-text-primary mt-1">Frequently Inquired Topics</h2>
+            <p class="font-body-md text-body-md text-text-secondary">Common procedures, document preparation, and quick
+              solutions before your branch visit.</p>
+          </div>
+          <a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-brand-navy-midnight hover:text-brand-gold-deep transition-colors"
+            data-path="downloads" href="#">
+            <span class="material-symbols-outlined text-[20px]">download</span>
+            <span class="">Access Official PDF Forms</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- FAQ Card 1 -->
+          <div class="bg-surface-card p-6 rounded-xl shadow-sm flex flex-col justify-between">
+            <div>
+              <div
+                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-brand-gold-deep mb-4">
+                <span class="material-symbols-outlined text-xl">payments</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-text-primary mb-2">How do I submit my Tier 2 Claim?</h3>
+              <p class="font-body-md text-body-md text-text-secondary">
+                Download and execute the official Tier 2 Claim Form. Attach a copy of your Ghana Card, CAGD pay slips,
+                retirement letter, and bank mandate slip, then deliver to any of our 10 regional secretariats.
+              </p>
+            </div>
+            <div class="pt-4 mt-4 bg-surface-canvas rounded-lg px-3 py-2 flex items-center justify-between">
+              <span class="font-label-caps text-label-caps text-text-muted">PROCESSING TIME</span>
+              <span class="font-label-md text-label-md text-text-primary">5 - 10 Business Days</span>
+            </div>
+          </div>
+          <!-- FAQ Card 2 -->
+          <div class="bg-surface-card p-6 rounded-xl shadow-sm flex flex-col justify-between">
+            <div>
+              <div
+                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-brand-gold-deep mb-4">
+                <span class="material-symbols-outlined text-xl">home_work</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-text-primary mb-2">Pempamsie Housing Eligibility?</h3>
+              <p class="font-body-md text-body-md text-text-secondary">
+                CLOGSAG members who have actively contributed to the voluntary Tier 3 scheme for a minimum required
+                tenure may leverage their accrued benefits to apply for the housing mortgage guarantee.
+              </p>
+            </div>
+            <div class="pt-4 mt-4 bg-surface-canvas rounded-lg px-3 py-2 flex items-center justify-between">
+              <span class="font-label-caps text-label-caps text-text-muted">SCHEME PORTAL</span>
+              <a href="./assets/docs/Pempamsie_Housing_Scheme_Application_Form.pdf"
+                download="Pempamsie_Housing_Scheme_Application_Form.pdf"
+                class="font-label-md text-label-md text-brand-gold-deep hover:underline inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-sm">download</span>
+                <span>Download Housing Form</span>
+              </a>
+            </div>
+          </div>
+          <!-- FAQ Card 3 -->
+          <div class="bg-surface-card p-6 rounded-xl shadow-sm flex flex-col justify-between">
+            <div>
+              <div
+                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-brand-gold-deep mb-4">
+                <span class="material-symbols-outlined text-xl">lock_reset</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-text-primary mb-2">Portal Access &amp; Bio-Data Updates?
+              </h3>
+              <p class="font-body-md text-body-md text-text-secondary">
+                To view real-time statement dividends online, navigate to the Member Portal. For lost credentials or
+                beneficiary updates, complete the HPT Member Update Form endorsed by your regional secretariat.
+              </p>
+            </div>
+            <div class="pt-4 mt-4 bg-surface-canvas rounded-lg px-3 py-2 flex items-center justify-between">
+              <span class="font-label-caps text-label-caps text-text-muted">SUPPORT CHANNEL</span>
+              <a href="mailto:clientservice@hedgepensions.com.gh"
+                class="font-label-md text-label-md text-text-primary hover:text-brand-gold-deep transition-colors">clientservice@hedgepensions.com.gh</a>
+            </div>
+          </div>
+        </div>
+    </div>
+    <script>
+      // Official inquiry form submission to Customer Service WhatsApp.
+      const contactForm = document.getElementById('contactInquiryForm');
+      const successMsg = document.getElementById('formSuccessMessage');
+      const whatsappDirectLink = document.getElementById('whatsappDirectLink');
+      const ticketNumberBadge = document.getElementById('ticketNumberBadge');
+
+      const CUSTOMER_SERVICE_PHONE = window.URGENT_HELP_CONFIG.WHATSAPP_NUMBER;
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            return;
+          }
+
+          const fullName = (document.getElementById('fullName')?.value || '').trim();
+          const emailAddr = (document.getElementById('emailAddr')?.value || '').trim();
+          const phoneNum = (document.getElementById('phoneNum')?.value || '').trim();
+          const memberId = (document.getElementById('memberId')?.value || '').trim() || 'Not Provided';
+          const schemeSelect = document.getElementById('schemeInterest');
+          const schemeText = schemeSelect && schemeSelect.selectedIndex > 0
+            ? schemeSelect.options[schemeSelect.selectedIndex].text
+            : 'General Inquiry / Member Support';
+          const inquiryMsg = (document.getElementById('inquiryMsg')?.value || '').trim();
+
+          const nameSlug = fullName.replace(/[^a-zA-Z0-9]/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').toUpperCase() || 'MEMBER';
+          const ticketId = `HPT-INQ-${nameSlug}`;
+
+          const messageLines = [
+            '🏛️ HEDGE PENSIONS TRUST - OFFICIAL MEMBER INQUIRY',
+            '━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+            `🔖 Ticket Ref: ${ticketId}`,
+            `👤 Full Name: ${fullName}`,
+            `📧 Email: ${emailAddr}`,
+            `📞 Contact Phone: ${phoneNum}`,
+            `🪪 Staff / SSNIT ID: ${memberId}`,
+            `📋 Inquiry Area: ${schemeText}`,
+            '━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+            '💬 Inquiry Message:',
+            inquiryMsg,
+            '━━━━━━━━━━━━━━━━━━━━━━━━━━━━',
+            '🔒 _Submitted via Official Website_'
+          ];
+
+          const fullMessage = messageLines.join('\n');
+          const encodedMessage = encodeURIComponent(fullMessage);
+          const whatsappUrl = `https://api.whatsapp.com/send?phone=${CUSTOMER_SERVICE_PHONE}&text=${encodedMessage}`;
+
+          if (ticketNumberBadge) {
+            ticketNumberBadge.textContent = ticketId;
+          }
+          if (whatsappDirectLink) {
+            whatsappDirectLink.href = whatsappUrl;
+          }
+
+          try {
+            window.open(whatsappUrl, '_blank');
+          } catch (err) {
+            console.log('Popup prevented; fallback button available in notification.');
+          }
+
+          if (successMsg) {
+            successMsg.classList.remove('hidden');
+            successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+
+          contactForm.reset();
+        });
+      }
+    </script>
+  </main>
+
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-lockup">
+            <img src="./assets/images/logo.webp" alt="" class="footer-logo" width="160" height="144" loading="lazy" decoding="async">
+            <div>
+              <div class="footer-brand-name">HEDGE PENSIONS TRUST</div>
+              <span class="label-caps footer-brand-role">Corporate Trustee</span>
+            </div>
+          </div>
+          <p>We manage Tier 2 and Tier 3 pensions for civil servants, local government staff and other workers in Ghana.</p>
+          <p>Regulated by the National Pensions Regulatory Authority (NPRA) under the National Pensions Act, 2008 (Act 766).</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">What We Do</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
+            <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
+            <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="./schemes.html#pempamsie">Pempamsie Housing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Get Help</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#how-to-join">Join a scheme</a></li>
+            <li><a href="./downloads.html#download-tier-2-claim">Claim your benefits</a></li>
+            <li><a href="./downloads.html">All forms</a></li>
+            <li><a href="./portal.html">Member portal</a></li>
+            <li><a href="./portal.html#employer">Employer portal</a></li>
+            <li><a href="./about.html#faq">Common questions</a></li>
+            <li><a href="./downloads.html#download-client-complaint">Make a complaint</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Head Office</h2>
+          <address>
+            <div><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>CLOGSAG Building, Ministries, Accra<br>P.O. Box M336, Ministries-Accra</span></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">call</span><a href="tel:+233505647938">+233 (0)505 647 938</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">mail</span><a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">schedule</span><span>Monday to Friday, 8:00 AM to 5:00 PM</span></div>
+          </address>
+          <a class="footer-office-link" href="./contact.html">Find your nearest office <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-current-year>2026</span> Hedge Pensions Trust. All rights reserved.</div>
+        <nav class="footer-bottom-links" aria-label="Footer">
+          <a href="./about.html">About Us</a>
+          <a href="./news.html">News &amp; Impact</a>
+          <a href="./contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PORTAL QUICK-ACCESS MODAL -->
+  <div id="portalModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <button id="closePortalModal" class="modal-close-btn" aria-label="Close Portal Modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+        <div class="bento-icon-wrapper navy" style="width: 44px; height: 44px;">
+          <span class="material-symbols-outlined">lock</span>
+        </div>
+        <div>
+          <h3 class="headline-md">Hedge Pensions Trust Digital Portals</h3>
+          <span class="body-sm">Select your authenticated access gateway</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">person</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Member Self-Service Portal</div>
+              <span class="body-sm">Check Tier 2 &amp; 3 balances and formal statements</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://client.clogsag.org.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">CLOGSAG Member Portal</div>
+              <span class="body-sm">Access the CLOGSAG member authentication portal</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">domain</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Employer Administration Portal</div>
+              <span class="body-sm">Upload contribution schedules &amp; employee data</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
+        </a>
+
+      </div>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="./portal.html"
+          style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
+          Need Portal Registration Guide or Password Reset? Learn More &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to Top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/downloads.js" defer></script>
+  <script src="./assets/js/contact.js" defer></script>
+  <script src="./assets/js/urgent-help-hours.js" defer></script>
+  <script src="./assets/js/urgent-help.js" defer></script>
+</body>
+
+</html>

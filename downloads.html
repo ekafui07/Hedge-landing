@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Forms | Hedge Pensions Trust</title>
+  <meta name="description"
+    content="Download Hedge Pensions Trust forms: Tier 2 and Tier 3 enrollment, retirement and survivor claims, member updates, CLOGSAG Fund and Pempamsie Housing.">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+
+  <!-- Fonts & Icons (self-hosted, see assets/css/style.css) -->
+  <link rel="preload" href="./assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/material-symbols.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Sovereign Trust CSS Design System (Zero-Build, XAMPP Ready) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/downloads.css">
+  <script src="./assets/js/urgent-help-config.js" defer></script>
+  <!-- Keep last: Tailwind classes override the files above. Rebuild with: node tools/update-assets.mjs -->
+  <link rel="stylesheet" href="./assets/css/tailwind.css">
+</head>
+
+<body class="bg-surface-canvas text-text-primary antialiased min-h-screen flex flex-col font-sans">
+
+
+
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="header-wrapper">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-identity" aria-label="Hedge Pensions Trust Homepage">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust Logo" class="brand-logo-img" width="160" height="144">
+        <div class="brand-text-lockup">
+          <span class="brand-name">HEDGE PENSIONS TRUST</span>
+          <span class="brand-tagline">Your Pension Our Concern</span>
+        </div>
+      </a>
+
+      <nav id="primaryNavigation" aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown-wrapper downloads-nav-wrapper">
+            <a href="./downloads.html" class="nav-link nav-link-dropdown active" aria-current="page"
+              aria-expanded="false" aria-controls="downloadsNavMenu">
+              <span>Downloads</span><span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul id="downloadsNavMenu" class="nav-dropdown-menu downloads-nav-menu" aria-label="Download categories"></ul>
+          </li>
+          <li><a href="./contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-dropdown-wrapper">
+            <a href="./schemes.html" class="nav-link nav-link-dropdown"
+              aria-expanded="false" aria-controls="whatWeDoMenu">
+              <span>What We Do</span>
+              <span class="material-symbols-outlined nav-dropdown-arrow">expand_more</span>
+            </a>
+            <ul class="nav-dropdown-menu" id="whatWeDoMenu">
+              <li><a href="./schemes.html#retirement-planning" class="dropdown-item">Retirement Planning</a></li>
+              <li><a href="./schemes.html#personal-pensions" class="dropdown-item">Personal Pensions</a></li>
+              <li><a href="./schemes.html#corporate-pensions" class="dropdown-item">Corporate Pensions</a></li>
+              <li><a href="./schemes.html#pempamsie" class="dropdown-item dropdown-item-highlight">Pempamsie Housing
+                  Scheme</a></li>
+            </ul>
+          </li>
+          <li><a href="./news.html" class="nav-link">News &amp; Impact</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./portal.html" class="btn-portal js-open-portal-modal" aria-label="Portal Login">
+          <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px;">lock</span>
+          <span>Portal Login</span>
+        </a>
+        <button id="mobileToggleBtn" class="mobile-toggle-btn" aria-label="Open navigation"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="drawerOverlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true"
+    aria-label="Mobile navigation" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div class="brand-identity">
+        <img src="./assets/images/logo.webp" alt="Hedge Pensions Trust" style="height: 36px; width: auto;" width="160" height="144" loading="lazy" decoding="async">
+        <span class="brand-name" style="font-size: 0.95rem;">HEDGE PENSIONS TRUST</span>
+      </div>
+      <button id="closeDrawerBtn" class="mobile-toggle-btn" aria-label="Close navigation">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a href="./index.html" class="drawer-nav-link"><span>Home</span></a>
+      <a href="./downloads.html" class="drawer-nav-link active" aria-current="page"><span>Downloads</span></a>
+      <a href="./contact.html" class="drawer-nav-link"><span>Contact Us</span></a>
+      <div class="drawer-group">
+        <a href="./schemes.html" class="drawer-nav-link"><span>What We Do</span></a>
+        <div class="drawer-sublinks">
+          <a href="./schemes.html#retirement-planning" class="drawer-sublink">Retirement Planning</a>
+          <a href="./schemes.html#personal-pensions" class="drawer-sublink">Personal Pensions</a>
+          <a href="./schemes.html#corporate-pensions" class="drawer-sublink">Corporate Pensions</a>
+          <a href="./schemes.html#pempamsie" class="drawer-sublink"
+            style="color: var(--color-amber-primary); font-weight: 700;">Pempamsie Housing Scheme</a>
+        </div>
+      </div>
+      <a href="./news.html" class="drawer-nav-link"><span>News &amp; Impact</span></a>
+      <a href="./about.html" class="drawer-nav-link"><span>About Us</span></a>
+
+      <a href="./portal.html" class="drawer-nav-link">
+        <span class="material-symbols-outlined" aria-hidden="true">login</span>
+        <span>Member &amp; Employer Portal</span>
+      </a>
+      <div
+        style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text-muted);">
+        <p><strong>Direct Helpline:</strong> <a href="https://wa.me/233505647938" target="_blank"
+            rel="noopener noreferrer">+233 (0)505 647 938</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Email:</strong> <a href="mailto:clientservice@hedgepensions.com.gh"
+            style="color: inherit;">clientservice@hedgepensions.com.gh</a></p>
+        <p style="margin-top: 0.35rem;"><strong>Ministries :</strong> Accra, Ghana</p>
+      </div>
+    </div>
+  </aside>
+
+  <main class="flex-grow">
+    <div class="flex flex-col w-full">
+      <!-- Page Header -->
+      <section
+        class="relative w-full bg-brand-navy-midnight text-surface-container-lowest overflow-hidden py-14">
+        <!-- Ambient glowing accents -->
+        <div
+          class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-gold-deep/20 blur-3xl pointer-events-none">
+        </div>
+        <div
+          class="absolute -bottom-24 -left-20 w-80 h-80 rounded-full bg-brand-navy-midnight/80 blur-2xl pointer-events-none">
+        </div>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+          <div class="flex flex-col max-w-3xl">
+            <h1 class="font-headline-xl text-headline-xl text-surface-container-lowest font-bold tracking-tight mb-4">
+              Forms and Downloads
+            </h1>
+            <p class="font-body-lg text-body-lg text-surface-container-high max-w-2xl leading-relaxed">
+              Forms to join a scheme, claim your benefits, update your details or apply for Pempamsie Housing.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Interactive Search, Filter, and Category Navigation Section -->
+      <section class="w-full bg-surface-canvas py-8 px-4 sm:px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto flex flex-col gap-6">
+          <!-- Dynamic Control Bar -->
+          <div
+            class="bg-surface-card rounded-xl p-4 shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
+            <!-- Live Instant Search -->
+            <div class="relative w-full md:w-96">
+              <span
+                class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted text-[20px]">search</span>
+              <input
+                class="w-full h-11 pl-11 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-text-primary placeholder:text-text-muted outline-none focus:bg-surface-container-lowest transition-all"
+                id="formSearchInput" placeholder="Search forms, e.g. retirement"
+                type="text">
+              <button
+                class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary text-xs"
+                id="clearSearchBtn">
+                <span class="material-symbols-outlined text-[16px]">close</span>
+              </button>
+            </div>
+            <!-- Filter Pill Chips -->
+            <div class="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0"
+              id="categoryFilterContainer">
+              <button
+                class="category-filter-btn active px-4 py-2 rounded-lg font-label-md text-label-md bg-brand-navy-midnight text-on-primary transition-all whitespace-nowrap shadow-sm"
+                data-category="all">
+                All Documents (16)
+              </button>
+              <button
+                class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
+                data-category="general">
+                General (4)
+              </button>
+              <button
+                class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
+                data-category="tier2">
+                Tier 2 (2)
+              </button>
+              <button
+                class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
+                data-category="tier3">
+                Tier 3 &amp; CLOGSAG Fund (8)
+              </button>
+              <button
+                class="category-filter-btn px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap"
+                data-category="pempamsie">
+                Pempamsie Housing (2)
+              </button>
+            </div>
+          </div>
+          <!-- Live Notice Banner for Regulatory Compliance -->
+          <div
+            class="bg-brand-gold-light/40 rounded-xl p-4 flex items-start sm:items-center justify-between gap-4 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-8 h-8 rounded-lg bg-brand-gold-bright/20 flex items-center justify-center text-brand-gold-deep shrink-0">
+                <span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+              </div>
+              <p class="font-body-sm text-body-sm text-text-primary">
+                <strong>Check before you submit:</strong> attach every document listed for your form. Missing documents can
+                delay your application or payment.
+              </p>
+            </div>
+          </div>
+          <!-- Bento-style Categorized Forms Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="documentsGrid">
+            <!-- Cards are built from the list in assets/js/downloads.js -->
+            <noscript>
+              <p class="font-body-md text-body-md text-text-secondary">The list of forms needs JavaScript. You can also ask for any form at your
+                <a href="./contact.html" class="underline">nearest regional office</a>.</p>
+            </noscript>
+          </div>
+          <!-- Zero State Container for Searches with no matches -->
+          <div
+            class="hidden bg-surface-card rounded-xl p-12 text-center flex flex-col items-center justify-center shadow-sm"
+            id="noResultsNotice">
+            <span class="material-symbols-outlined text-text-muted text-5xl mb-3">find_in_page</span>
+            <h4 class="font-headline-sm text-headline-sm text-text-primary">No forms found</h4>
+            <p class="font-body-md text-body-md text-text-secondary max-w-md mt-1 mb-4">
+              Try a different word, or clear the search to see every form.
+            </p>
+            <button class="px-4 py-2 rounded-lg bg-brand-navy-midnight text-on-primary font-label-md text-label-md"
+              onclick="window.resetDownloadLibrary()">
+              Clear search and filters
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Step-by-Step Submission Guide Workflow Section -->
+      <section class="w-full bg-surface-container-low py-16 px-4 sm:px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto flex flex-col gap-10">
+          <!-- Section Title Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col">
+              <h2 class="font-headline-lg text-headline-lg text-text-primary font-bold">
+                How to submit your form
+              </h2>
+            </div>
+          </div>
+          <!-- 3-Step Bento Process Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Step 1 Card -->
+            <div
+              class="bg-surface-card rounded-xl p-6 shadow-sm flex flex-col justify-between relative overflow-hidden group">
+              <span
+                class="font-stat-numeric text-stat-numeric text-surface-container-high/70 absolute top-4 right-5 select-none pointer-events-none">01</span>
+              <div class="flex flex-col gap-4 relative z-10">
+                <div
+                  class="w-12 h-12 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
+                  <span class="material-symbols-outlined text-2xl">edit_document</span>
+                </div>
+                <div>
+                  <span class="font-label-caps text-label-caps uppercase text-brand-gold-deep">Step 1</span>
+                  <h3 class="font-headline-sm text-headline-sm text-text-primary mt-1">Fill in the form</h3>
+                  <p class="font-body-md text-body-md text-text-secondary mt-2 leading-relaxed">
+                    Download and print it, then fill it in using BLOCK LETTERS. Complete every section that applies to you.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 flex items-center gap-2 text-text-secondary font-body-sm text-body-sm">
+                <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">info</span>
+                <span class="">Leave the "official use only" boxes blank</span>
+              </div>
+            </div>
+            <!-- Step 2 Card -->
+            <div
+              class="bg-surface-card rounded-xl p-6 shadow-sm flex flex-col justify-between relative overflow-hidden group">
+              <span
+                class="font-stat-numeric text-stat-numeric text-surface-container-high/70 absolute top-4 right-5 select-none pointer-events-none">02</span>
+              <div class="flex flex-col gap-4 relative z-10">
+                <div
+                  class="w-12 h-12 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
+                  <span class="material-symbols-outlined text-2xl">attach_file</span>
+                </div>
+                <div>
+                  <span class="font-label-caps text-label-caps uppercase text-brand-gold-deep">Step 2</span>
+                  <h3 class="font-headline-sm text-headline-sm text-text-primary mt-1">Attach your documents</h3>
+                  <p class="font-body-md text-body-md text-text-secondary mt-2 leading-relaxed">
+                    Use the list on your form's card above. If it asks for a mandate form and OTP, CAGD texts you the OTP once
+                    the mandate form is generated. Write it on the mandate form.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 flex items-center gap-2 text-text-secondary font-body-sm text-body-sm">
+                <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">verified</span>
+                <span class="">Check that stamps and copies are easy to read</span>
+              </div>
+            </div>
+            <!-- Step 3 Card -->
+            <div
+              class="bg-surface-card rounded-xl p-6 shadow-sm flex flex-col justify-between relative overflow-hidden group">
+              <span
+                class="font-stat-numeric text-stat-numeric text-surface-container-high/70 absolute top-4 right-5 select-none pointer-events-none">03</span>
+              <div class="flex flex-col gap-4 relative z-10">
+                <div
+                  class="w-12 h-12 rounded-lg bg-brand-gold-light flex items-center justify-center text-brand-gold-deep">
+                  <span class="material-symbols-outlined text-2xl">send</span>
+                </div>
+                <div>
+                  <span class="font-label-caps text-label-caps uppercase text-brand-gold-deep">Step 3</span>
+                  <h3 class="font-headline-sm text-headline-sm text-text-primary mt-1">Send it to us</h3>
+                  <p class="font-body-md text-body-md text-text-secondary mt-2 leading-relaxed">
+                    Take it to your nearest regional office, or post it to P.O. Box M336, Ministries-Accra. Some forms can also
+                    be emailed. The address is printed on the form.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 flex items-center gap-2 text-text-secondary font-body-sm text-body-sm">
+                <span class="material-symbols-outlined text-brand-gold-deep text-[18px]">location_on</span>
+                <a href="./contact.html" class="underline underline-offset-2 hover:text-brand-gold-deep">Find your nearest office</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Dedicated Support, Document Verification & Consultation Banner -->
+      <section class="w-full bg-surface-canvas py-14 px-4 sm:px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto">
+          <div
+            class="bg-gradient-to-r from-brand-navy-midnight via-primary-container to-brand-navy-midnight rounded-xl p-8 lg:p-12 text-surface-container-lowest shadow-xl flex flex-col lg:flex-row items-center justify-between gap-8 relative overflow-hidden">
+            <!-- Subtle decorative glow ring -->
+            <div
+              class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-brand-gold-bright/10 blur-3xl pointer-events-none">
+            </div>
+            <div class="flex flex-col max-w-2xl gap-3 text-center lg:text-left">
+              <div class="inline-flex items-center gap-2 justify-center lg:justify-start">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-gold-bright"></span>
+                <span class="font-label-caps text-label-caps uppercase tracking-wider text-brand-gold-bright">Member support</span>
+              </div>
+              <h3 class="font-headline-lg text-headline-lg text-surface-container-lowest font-bold">
+                Need help with a form?
+              </h3>
+              <p class="font-body-lg text-body-lg text-surface-dim">
+                If you are not sure which form you need or what to attach, call or email us. We are open Monday to Friday,
+                8:00 AM to 5:00 PM.
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full sm:w-auto">
+              <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-brand-gold-bright text-brand-navy-midnight font-label-lg text-label-lg hover:bg-brand-gold-deep hover:text-white transition-all shadow-md"
+                href="tel:+233505647938">
+                <span class="material-symbols-outlined text-[20px]">call</span>
+                <span class="">+233 (0)505 647 938</span>
+              </a>
+              <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-surface-container-lowest/10 text-surface-container-lowest font-label-lg text-label-lg hover:bg-surface-container-lowest/20 transition-all shadow-sm"
+                href="mailto:clientservice@hedgepensions.com.gh">
+                <span class="material-symbols-outlined text-[20px]">mail</span>
+                <span class="">clientservice@hedgepensions.com.gh</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Download Toast Confirmation Micro-interaction -->
+      <div
+        class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none"
+        id="downloadToast">
+        <div class="bg-brand-navy-midnight text-on-primary px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3">
+          <span class="material-symbols-outlined text-brand-gold-bright text-2xl">check_circle</span>
+          <div class="flex flex-col">
+            <span class="font-label-md text-label-md text-surface-container-lowest" id="toastFileName">Form</span>
+            <span class="font-body-sm text-body-sm text-surface-dim">Download started</span>
+          </div>
+        </div>
+      </div>
+      <!-- Client-side Interactive Filter and Search Logic -->
+      <script>
+        let currentCategory = 'all';
+
+        function setFilter(category) {
+          currentCategory = category;
+
+          // Update button visual states
+          const filterButtons = document.querySelectorAll('.category-filter-btn');
+          filterButtons.forEach(btn => {
+            if (btn.getAttribute('data-category') === category) {
+              btn.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+              btn.classList.add('bg-brand-navy-midnight', 'text-on-primary', 'shadow-sm');
+            } else {
+              btn.classList.remove('bg-brand-navy-midnight', 'text-on-primary', 'shadow-sm');
+              btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+            }
+          });
+
+          filterForms();
+        }
+
+        function filterForms() {
+          const searchVal = document.getElementById('formSearchInput').value.toLowerCase().trim();
+          const clearBtn = document.getElementById('clearSearchBtn');
+
+          if (searchVal.length > 0) {
+            clearBtn.classList.remove('hidden');
+          } else {
+            clearBtn.classList.add('hidden');
+          }
+
+          const cards = document.querySelectorAll('.form-card');
+          let visibleCount = 0;
+
+          cards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
+            const textContent = card.innerText.toLowerCase();
+
+            const matchesCategory = (currentCategory === 'all' || cardCategory === currentCategory);
+            const matchesSearch = (!searchVal || keywords.includes(searchVal) || textContent.includes(searchVal));
+
+            if (matchesCategory && matchesSearch) {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+
+          const noResultsNotice = document.getElementById('noResultsNotice');
+          if (visibleCount === 0) {
+            noResultsNotice.classList.remove('hidden');
+          } else {
+            noResultsNotice.classList.add('hidden');
+          }
+        }
+
+        function clearSearch() {
+          document.getElementById('formSearchInput').value = '';
+          filterForms();
+        }
+
+        function resetSearchAndFilter() {
+          document.getElementById('formSearchInput').value = '';
+          setFilter('all');
+        }
+
+        function triggerDownload(fileName) {
+          const toast = document.getElementById('downloadToast');
+          const toastFileName = document.getElementById('toastFileName');
+
+          if (toast && toastFileName) {
+            toastFileName.innerText = fileName.replace(/_/g, ' ');
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+              toast.classList.remove('translate-y-0', 'opacity-100');
+              toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3200);
+          }
+        }
+      </script>
+    </div>
+  </main>
+
+  <!-- Document Preview Modal -->
+  <div id="formPreviewModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <button id="closePreviewModal" class="modal-close-btn" aria-label="Close Preview Modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+        <div class="bento-icon-wrapper" style="width: 44px; height: 44px;">
+          <span class="material-symbols-outlined">description</span>
+        </div>
+        <div>
+          <h3 id="previewModalTitle" class="headline-md">Document Preview</h3>
+          <span id="previewModalCode" class="badge-pill badge-navy" style="margin-top: 0.25rem;">Official PDF
+            Document</span>
+        </div>
+      </div>
+      <div
+        style="background: var(--color-canvas); padding: 1.25rem; border-radius: var(--radius-md); margin-bottom: 1.25rem;">
+        <p id="previewModalDesc" class="body-md" style="margin-bottom: 0.75rem;"></p>
+        <div id="previewModalMeta" class="body-sm" style="font-weight: 600; color: var(--color-text-muted);"></div>
+      </div>
+      <div style="margin-bottom: 1.5rem;">
+        <h4 class="headline-sm" style="margin-bottom: 0.5rem;">Required Accompanying Documents:</h4>
+        <p id="previewModalReqs" class="body-sm" style="color: var(--color-text-secondary); line-height: 1.6;"></p>
+      </div>
+      <div style="display: flex; justify-content: flex-end; gap: 0.75rem;">
+        <button onclick="window.closeModal(document.getElementById('formPreviewModal'))"
+          class="btn btn-secondary">Close</button>
+        <button id="previewModalDownloadBtn" class="btn btn-amber">
+          <span class="material-symbols-outlined">download</span>
+          <span>Download Official PDF</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-lockup">
+            <img src="./assets/images/logo.webp" alt="" class="footer-logo" width="160" height="144" loading="lazy" decoding="async">
+            <div>
+              <div class="footer-brand-name">HEDGE PENSIONS TRUST</div>
+              <span class="label-caps footer-brand-role">Corporate Trustee</span>
+            </div>
+          </div>
+          <p>We manage Tier 2 and Tier 3 pensions for civil servants, local government staff and other workers in Ghana.</p>
+          <p>Regulated by the National Pensions Regulatory Authority (NPRA) under the National Pensions Act, 2008 (Act 766).</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">What We Do</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#personal-pensions">Personal Pensions</a></li>
+            <li><a href="./schemes.html#corporate-pensions">Corporate Pensions</a></li>
+            <li><a href="./schemes.html#retirement-planning">Retirement Planning</a></li>
+            <li><a href="./schemes.html#pempamsie">Pempamsie Housing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Get Help</h2>
+          <ul class="footer-links">
+            <li><a href="./schemes.html#how-to-join">Join a scheme</a></li>
+            <li><a href="./downloads.html#download-tier-2-claim">Claim your benefits</a></li>
+            <li><a href="./downloads.html">All forms</a></li>
+            <li><a href="./portal.html">Member portal</a></li>
+            <li><a href="./portal.html#employer">Employer portal</a></li>
+            <li><a href="./about.html#faq">Common questions</a></li>
+            <li><a href="./downloads.html#download-client-complaint">Make a complaint</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Head Office</h2>
+          <address>
+            <div><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>CLOGSAG Building, Ministries, Accra<br>P.O. Box M336, Ministries-Accra</span></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">call</span><a href="tel:+233505647938">+233 (0)505 647 938</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">mail</span><a href="mailto:clientservice@hedgepensions.com.gh">clientservice@hedgepensions.com.gh</a></div>
+            <div><span class="material-symbols-outlined" aria-hidden="true">schedule</span><span>Monday to Friday, 8:00 AM to 5:00 PM</span></div>
+          </address>
+          <a class="footer-office-link" href="./contact.html">Find your nearest office <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-current-year>2026</span> Hedge Pensions Trust. All rights reserved.</div>
+        <nav class="footer-bottom-links" aria-label="Footer">
+          <a href="./about.html">About Us</a>
+          <a href="./news.html">News &amp; Impact</a>
+          <a href="./contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PORTAL QUICK-ACCESS MODAL -->
+  <div id="portalModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <button id="closePortalModal" class="modal-close-btn" aria-label="Close Portal Modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+        <div class="bento-icon-wrapper navy" style="width: 44px; height: 44px;">
+          <span class="material-symbols-outlined">lock</span>
+        </div>
+        <div>
+          <h3 class="headline-md">Hedge Pensions Trust Digital Portals</h3>
+          <span class="body-sm">Select your authenticated access gateway</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <a href="https://member.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">person</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Member Self-Service Portal</div>
+              <span class="body-sm">Check Tier 2 &amp; 3 balances and formal statements</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://client.clogsag.org.gh/member_portal/" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">badge</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">CLOGSAG Member Portal</div>
+              <span class="body-sm">Access the CLOGSAG member authentication portal</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-amber-primary);">open_in_new</span>
+        </a>
+
+        <a href="https://employer.hedgepensions.com.gh" target="_blank" rel="noopener noreferrer"
+          style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none;"
+          class="bento-card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="bento-icon-wrapper navy" style="width: 40px; height: 40px;">
+              <span class="material-symbols-outlined">domain</span>
+            </div>
+            <div>
+              <div style="font-weight: 700; color: var(--color-primary-navy);">Employer Administration Portal</div>
+              <span class="body-sm">Upload contribution schedules &amp; employee data</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined" style="color: var(--color-primary-navy);">open_in_new</span>
+        </a>
+
+      </div>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="./portal.html"
+          style="font-size: 0.88rem; font-weight: 700; color: var(--color-primary-navy); text-decoration: underline;">
+          Need Portal Registration Guide or Password Reset? Learn More &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to Top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/downloads.js" defer></script>
+  <script src="./assets/js/urgent-help-hours.js" defer></script>
+  <script src="./assets/js/urgent-help.js" defer></script>
+</body>
+
+</html>

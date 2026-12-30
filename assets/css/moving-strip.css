@@ -1,0 +1,57 @@
+/* ==========================================================================
+   MOVING STRIP: a row that rolls along without stopping
+   Used for the employer logos (index.html) and the house ideas (schemes.html).
+   Run by assets/js/moving-strip.js.
+   ========================================================================== */
+
+/* Without scripts, or with motion turned off, the items stay in a grid.
+   moving-strip.js adds .is-rolling and enough copies to fill the screen. */
+.roll-strip.is-rolling {
+  max-width: none;
+  padding-inline: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+}
+
+.is-rolling .roll-track {
+  display: flex;
+  width: max-content;
+  animation: roll-along var(--roll-time, 34s) linear infinite;
+}
+
+.is-rolling .roll-set {
+  display: flex;
+  flex: none;
+  gap: 1rem;
+  padding: 0.25rem 1rem 0.25rem 0;
+}
+
+.is-rolling .roll-item {
+  flex: none;
+  width: 13.5rem;
+}
+
+/* The houses move the other way, and are bigger */
+.roll-houses.is-rolling .roll-track {
+  animation-direction: reverse;
+}
+
+.roll-houses.is-rolling .roll-item {
+  width: clamp(16rem, 70vw, 23rem);
+}
+
+.roll-strip:hover .roll-track,
+.roll-strip:focus-within .roll-track,
+.roll-strip.is-paused .roll-track {
+  animation-play-state: paused;
+}
+
+[data-roll-pause][hidden] {
+  display: none;
+}
+
+/* Moves by exactly one set of logos, so the loop has no visible jump */
+@keyframes roll-along {
+  to { transform: translateX(calc(-100% / var(--roll-copies, 2))); }
+}

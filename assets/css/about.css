@@ -1,0 +1,251 @@
+/* ==========================================================================
+   ABOUT PAGE: board of trustees tree
+   Phones: one trunk down the left. From 768px: the chairperson in the middle,
+   with members branching off both sides of a central trunk.
+   Each person draws their own piece of the trunk (::before) and their own
+   branch (::after), so people can be added or removed without other changes.
+   ========================================================================== */
+
+.board-tree {
+  --tree-line: #E3C79B;
+  --tree-lit: #B45309;
+  --tree-gap: 0.75rem;
+  --tree-reach: 2rem;
+  --tree-curve: 0.875rem;
+}
+
+.board-node {
+  position: relative;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.board-chair {
+  transition: box-shadow 200ms ease;
+}
+
+.board-branch,
+.board-label {
+  position: relative;
+  margin-top: var(--tree-gap);
+  margin-left: 3.5rem;
+}
+
+.board-branch::before,
+.board-branch::after,
+.board-label::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+/* Trunk */
+.board-branch::before,
+.board-label::before {
+  top: calc(var(--tree-gap) * -1);
+  bottom: 0;
+  left: calc(var(--tree-reach) * -1);
+  width: 2px;
+  background: var(--tree-line);
+}
+
+.board-members > .board-branch:last-child::before {
+  bottom: calc(50% + var(--tree-curve));
+}
+
+/* Branch: a short curve from the trunk to the person */
+.board-branch::after {
+  top: calc(50% - var(--tree-curve));
+  left: calc(var(--tree-reach) * -1);
+  width: var(--tree-reach);
+  height: var(--tree-curve);
+  border: 0 solid var(--tree-line);
+  border-width: 0 0 2px 2px;
+  border-bottom-left-radius: var(--tree-curve);
+}
+
+.board-independent::after {
+  border-style: dashed;
+}
+
+@media (min-width: 768px) {
+  .board-tree {
+    --tree-gap: 1rem;
+    --tree-reach: 2.5rem;
+    --tree-curve: 1.25rem;
+  }
+
+  .board-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: end;
+    column-gap: var(--tree-reach);
+  }
+
+  .board-chair {
+    width: 14rem;
+  }
+
+  /* The independent trustee sits beside the board line, on a dashed link */
+  .board-independent {
+    margin: 0 0 1.5rem;
+    max-width: 21rem;
+  }
+
+  .board-independent::before {
+    display: none;
+  }
+
+  .board-independent::after {
+    top: 50%;
+    height: 0;
+    border-width: 2px 0 0;
+    border-radius: 0;
+  }
+
+  .board-label {
+    margin: 0;
+    padding: 1.75rem 0;
+    text-align: center;
+  }
+
+  .board-label::before {
+    top: 0;
+    left: calc(50% - 1px);
+  }
+
+  .board-members {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: var(--tree-gap) calc(var(--tree-reach) * 2);
+    max-width: 58rem;
+    margin-inline: auto;
+  }
+
+  .board-members > .board-branch {
+    margin: 0;
+  }
+
+  .board-members > .board-branch::after {
+    width: calc(var(--tree-reach) + 1px);
+  }
+
+  /* The left-hand person in each row draws the trunk down to that row */
+  .board-members > .board-branch:nth-child(odd)::before {
+    top: calc(-50% - var(--tree-gap) - var(--tree-curve));
+    bottom: calc(50% + var(--tree-curve));
+    left: calc(100% + var(--tree-reach) - 1px);
+  }
+
+  .board-members > .board-branch:first-child::before {
+    top: 0;
+  }
+
+  .board-members > .board-branch:nth-child(even)::before {
+    display: none;
+  }
+
+  .board-members > .board-branch:nth-child(odd)::after {
+    right: calc(var(--tree-reach) * -1);
+    left: auto;
+    border-width: 0 2px 2px 0;
+    border-radius: 0 0 var(--tree-curve) 0;
+    margin-right: -1px;
+  }
+
+  .board-members > .board-branch:nth-child(even)::after {
+    margin-left: -1px;
+  }
+
+  .board-members > .board-branch:nth-child(odd) .board-node {
+    flex-direction: row-reverse;
+    text-align: right;
+  }
+
+  /* Drawn in from the top the first time it is seen (assets/js/about.js) */
+  .board-tree.is-waiting .board-chair,
+  .board-tree.is-waiting .board-node,
+  .board-tree.is-waiting .board-label span {
+    opacity: 0;
+  }
+
+  .board-tree.is-waiting .board-label::before,
+  .board-tree.is-waiting .board-branch::before {
+    transform: scaleY(0);
+  }
+
+  .board-tree.is-waiting .board-branch::after {
+    opacity: 0;
+  }
+
+  .board-tree.is-growing .board-chair,
+  .board-tree.is-growing .board-node,
+  .board-tree.is-growing .board-label span {
+    animation: board-appear 360ms ease-out both;
+    animation-delay: calc(var(--row, 0) * 110ms);
+  }
+
+  .board-tree.is-growing .board-label::before,
+  .board-tree.is-growing .board-branch::before {
+    transform-origin: top;
+    animation: board-trunk 130ms linear both;
+    animation-delay: calc(var(--row, 0) * 110ms);
+  }
+
+  .board-tree.is-growing .board-branch::after {
+    animation: board-branch 200ms ease-out both;
+    animation-delay: calc(var(--row, 0) * 110ms + 60ms);
+  }
+}
+
+@media (min-width: 1024px) {
+  .board-chair {
+    width: 18rem;
+  }
+}
+
+@keyframes board-appear {
+  from { opacity: 0; transform: translateY(-8px); }
+}
+
+@keyframes board-trunk {
+  from { transform: scaleY(0); }
+}
+
+@keyframes board-branch {
+  from { opacity: 0; }
+}
+
+/* Pointing at someone lights the line from them up to the chairperson */
+@media (hover: hover) {
+  .board-branch:hover .board-node {
+    border-color: var(--tree-lit);
+    box-shadow: 0 6px 18px -6px rgba(180, 83, 9, 0.35);
+  }
+
+  .board-branch:hover::after {
+    border-color: var(--tree-lit);
+    z-index: 1;
+  }
+
+  .board-members > .board-branch:hover::before,
+  .board-members > .board-branch:has(~ .board-branch:hover)::before,
+  .board-tree:has(.board-members .board-branch:hover) .board-label::before {
+    background: var(--tree-lit);
+  }
+
+  .board-tree:has(.board-branch:hover) .board-chair {
+    box-shadow: 0 0 0 3px #F59E0B;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board-node,
+  .board-chair,
+  .board-branch::before,
+  .board-branch::after,
+  .board-label::before {
+    transition: none;
+  }
+}

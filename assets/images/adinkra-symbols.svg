@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Interpretive starter drawings: ask a Ghanaian cultural designer to verify or replace with official/licensed artwork before production. -->
+  <symbol id="sankofa" viewBox="0 0 64 64" data-name="Sankofa"
+    data-meaning="Learn from the past as we shape what comes next."
+    data-usage="Our story and heritage">
+    <title>Sankofa</title>
+    <desc>A stylised bird looking back, representing learning from the past.</desc>
+    <path d="M13 48c4-8 11-13 21-15-6-4-9-10-8-18 7 2 12 6 15 12 3-5 7-8 13-10-1 7-5 12-11 15 7 1 12 5 16 11-9-1-15 1-20 5-6-3-12-3-18 0-3 1-6 1-8 0Z"
+      fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="43" cy="19" r="2" fill="currentColor"/>
+    <path d="m36 18-7-3 2 7M22 52l-2 5m26-7 3 6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="gye-nyame" viewBox="0 0 64 64" data-name="Gye Nyame"
+    data-meaning="The supremacy of God; a symbol of faith and trust."
+    data-usage="Trust and security messaging">
+    <title>Gye Nyame</title>
+    <desc>A stylised circular motif representing faith, trust, and divine supremacy.</desc>
+    <path d="M32 7 38 14 48 11 49 21 57 27 51 35 53 45 43 47 37 56 29 50 19 53 17 43 8 37 14 29 11 19 21 17Z"
+      fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M23 39c7-1 10-5 9-13-1-5 2-9 8-11m-20 4c7 3 10 8 8 15-1 5 2 8 9 10m-21-9c4-6 10-8 17-6 5 2 9 0 12-5"
+      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="akoma" viewBox="0 0 64 64" data-name="Akoma"
+    data-meaning="Patience, love, and understanding."
+    data-usage="Retirement and care">
+    <title>Akoma</title>
+    <desc>A heart-shaped mark representing patience and love.</desc>
+    <path d="M32 53 11 33C-1 20 16 5 29 17l3 3 3-3C48 5 65 20 53 33Z"
+      fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 31h9l5-9 6 18 5-9h7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>

@@ -1,0 +1,306 @@
+/* ==========================================================================
+   CONTACT PAGE - INTERACTIVE REGIONAL MAP
+   ========================================================================== */
+
+.region-map-panel {
+  container-type: inline-size;
+}
+
+.region-map {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.region-map__svg {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin-inline: auto;
+  overflow: visible;
+}
+
+/* Regions */
+.region-map__region {
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.region-map__region path {
+  fill: var(--color-navy-surface);
+  stroke: var(--color-canvas);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: fill 160ms ease;
+}
+
+.region-map__region:hover path {
+  fill: var(--color-slate-muted);
+}
+
+.region-map__region:focus-visible path {
+  fill: var(--color-amber-text);
+}
+
+/* Copy of the chosen region, drawn above its neighbours so it can rise */
+.region-map__lift {
+  display: none;
+  fill: var(--color-amber-primary);
+  stroke: #fff;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  pointer-events: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  filter: drop-shadow(0 6px 8px rgba(9, 13, 26, 0.35));
+}
+
+.region-map.is-open .region-map__lift {
+  display: block;
+  transform: scale(1.05);
+  animation: region-lift 320ms cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+/* Labels and town pins */
+.region-map__labels {
+  pointer-events: none;
+}
+
+.region-map__marker text {
+  fill: #fff;
+  font-family: var(--font-main);
+  font-size: 17px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+.region-map__marker--outside text,
+.region-map__marker.is-active text {
+  fill: var(--color-primary-navy);
+}
+
+.region-map__pin {
+  fill: var(--color-amber-bright);
+  stroke: var(--color-navy-surface);
+  stroke-width: 2;
+}
+
+.region-map__marker.is-active .region-map__pin {
+  fill: var(--color-primary-navy);
+  stroke: #fff;
+}
+
+.region-map__pulse {
+  display: none;
+  fill: var(--color-primary-navy);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.region-map__marker.is-active .region-map__pulse {
+  display: block;
+  opacity: 0;
+  animation: region-pulse 1.6s ease-out 3;
+}
+
+/* Line from the pin to the popup (side-by-side layout only) */
+.region-map__leader {
+  display: none;
+}
+
+/* Hint and popup */
+.region-map__aside {
+  scroll-margin-block: 1rem 1.5rem;
+}
+
+.region-map__hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-family: var(--font-main);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.region-map__hint .material-symbols-outlined {
+  flex-shrink: 0;
+  color: var(--color-amber-text);
+}
+
+.region-map.is-open .region-map__hint {
+  display: none;
+}
+
+.region-popup {
+  position: relative;
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  background: var(--color-card);
+  box-shadow: 0 12px 32px rgba(9, 13, 26, 0.18);
+  outline: none;
+  transform-origin: top center;
+  animation: region-pop 300ms cubic-bezier(0.2, 1.3, 0.4, 1) backwards;
+}
+
+.region-popup[hidden] {
+  display: none;
+}
+
+.region-popup:focus-visible {
+  box-shadow: 0 0 0 2px var(--color-amber-primary), 0 12px 32px rgba(9, 13, 26, 0.18);
+}
+
+.region-popup__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.region-popup__close:hover {
+  background: var(--color-card-subtle);
+  color: var(--color-text-primary);
+}
+
+.region-popup__close:focus-visible {
+  outline: 2px solid var(--color-amber-primary);
+}
+
+/* The body is a copy of an office block; tighten it and promote the number */
+.region-popup__body > :first-child {
+  padding-right: 2rem;
+}
+
+.region-popup__body h3 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+
+.region-popup__body > :last-child {
+  margin-top: 1rem;
+  padding: 0;
+  background: none;
+}
+
+.region-popup__body a[href^="tel:"],
+.region-popup__body a[href^="https://wa.me/"] {
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  background: var(--color-amber-primary);
+}
+
+.region-popup__body a[href^="tel:"]:hover,
+.region-popup__body a[href^="https://wa.me/"]:hover {
+  background: var(--color-amber-bright);
+}
+
+.region-popup__body a[href^="tel:"] span,
+.region-popup__body a[href^="https://wa.me/"] span {
+  color: var(--color-primary-navy);
+  font-weight: 700;
+}
+
+.region-popup__body a[href^="mailto:"] span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Office details feed the popup; without JavaScript the linked one shows itself */
+.region-office,
+.region-map.is-interactive .region-offices {
+  display: none;
+}
+
+.region-office:target {
+  display: block;
+}
+
+.region-map:has(.region-office:target) .region-map__hint {
+  display: none;
+}
+
+@container (min-width: 560px) {
+  .region-map {
+    grid-template-columns: minmax(0, 1fr) 288px;
+    gap: 1.25rem;
+  }
+
+  .region-map__aside {
+    position: relative;
+  }
+
+  .region-map__hint {
+    position: absolute;
+    inset: 0;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .region-popup {
+    position: absolute;
+    inset-inline: 0;
+    top: var(--popup-top, 0);
+    transform-origin: left var(--popup-origin, 50%);
+    animation-delay: 140ms;
+  }
+
+  .region-map.is-open .region-map__leader {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .region-map__leader path {
+    fill: none;
+    stroke: var(--color-amber-text);
+    stroke-width: 2;
+    stroke-dasharray: 1;
+    animation: region-leader 220ms ease-out backwards;
+  }
+}
+
+@keyframes region-lift {
+  from { transform: scale(1); }
+}
+
+@keyframes region-pulse {
+  from { opacity: 0.55; transform: scale(1); }
+  to { opacity: 0; transform: scale(4); }
+}
+
+@keyframes region-leader {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes region-pop {
+  from { opacity: 0; transform: scale(0.8); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .region-map *,
+  .region-map *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
